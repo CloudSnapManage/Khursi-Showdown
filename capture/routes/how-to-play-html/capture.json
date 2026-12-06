@@ -1,0 +1,832 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 28,
+        "value": "#1d150d"
+      },
+      {
+        "count": 1,
+        "value": "#120d08"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 59,
+        "value": "16px"
+      },
+      {
+        "count": 27,
+        "value": "13px"
+      },
+      {
+        "count": 17,
+        "value": "15px"
+      },
+      {
+        "count": 11,
+        "value": "26px"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 89,
+        "value": "400"
+      },
+      {
+        "count": 23,
+        "value": "700"
+      },
+      {
+        "count": 10,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 82,
+        "value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+      },
+      {
+        "count": 27,
+        "value": "ui-monospace, SFMono-Regular, Menlo, monospace"
+      },
+      {
+        "count": 13,
+        "value": "\"Bebas Neue\", Impact, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "720px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 27,
+        "value": "6px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 129,
+        "value": "6px"
+      },
+      {
+        "count": 51,
+        "value": "8px"
+      },
+      {
+        "count": 40,
+        "value": "10px"
+      },
+      {
+        "count": 25,
+        "value": "16px"
+      },
+      {
+        "count": 11,
+        "value": "36px"
+      },
+      {
+        "count": 10,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "4px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 71,
+        "value": "#f4ead8"
+      },
+      {
+        "count": 44,
+        "value": "#c2b49c"
+      },
+      {
+        "count": 7,
+        "value": "#ffb43a"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "How to Play"
+    },
+    {
+      "level": 2,
+      "text": "Getting into a fight"
+    },
+    {
+      "level": 2,
+      "text": "Keyboard controls"
+    },
+    {
+      "level": 2,
+      "text": "Touch controls"
+    },
+    {
+      "level": 2,
+      "text": "Specials and combos"
+    },
+    {
+      "level": 2,
+      "text": "Super moves and blocking"
+    },
+    {
+      "level": 2,
+      "text": "Find Match (ranked)"
+    },
+    {
+      "level": 2,
+      "text": "Aaj ka Mudda (daily challenge)"
+    },
+    {
+      "level": 2,
+      "text": "Playing online with a friend"
+    },
+    {
+      "level": 2,
+      "text": "Operation Kohinoor (Chapter 2)"
+    },
+    {
+      "level": 2,
+      "text": "Install it as an app"
+    },
+    {
+      "level": 2,
+      "text": "Tips"
+    }
+  ],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 720,
+            "x": 353
+          },
+          "h": 3507,
+          "heading": "How to Play",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 720,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 688,
+          "y": 3322
+        }
+      ],
+      "page_h": 3507,
+      "page_w": 1425,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 720,
+            "x": 17
+          },
+          "h": 3507,
+          "heading": "How to Play",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 720,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 688,
+          "y": 3322
+        }
+      ],
+      "page_h": 3507,
+      "page_w": 753,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 4831,
+          "heading": "How to Play",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 358,
+          "y": 4647
+        }
+      ],
+      "page_h": 4831,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://fightkaro.com/about.html",
+      "text": "About"
+    },
+    {
+      "href": "https://fightkaro.com/fighters.html",
+      "text": "Fighters"
+    },
+    {
+      "href": "https://fightkaro.com/faq.html",
+      "text": "FAQ"
+    },
+    {
+      "href": "https://fightkaro.com/privacy.html",
+      "text": "Privacy"
+    },
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "Contact"
+    },
+    {
+      "href": "https://fightkaro.com/",
+      "text": "← Play the game"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 3507,
+        "w": 720,
+        "x": 353,
+        "y": 0
+      },
+      "color": "#f4ead8",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 688,
+        "x": 369,
+        "y": 32
+      },
+      "color": "#ffb43a",
+      "depth": 3,
+      "font": "44px 400",
+      "tag": "h1",
+      "text": "How to Play"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 688,
+        "x": 369,
+        "y": 84
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Sansad Showdown · keyboard on a laptop, touch controls on a phone"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 650,
+        "x": 388,
+        "y": 148
+      },
+      "color": "#c2b49c",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "The goal: empty your opponent's health bar before they empty yours. A match is best of three rounds. Land hits to fill your SHAKTI meter, and when it's full, fire your super move."
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 252
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Getting into a fight"
+    },
+    {
+      "box": {
+        "h": 142,
+        "w": 688,
+        "x": 369,
+        "y": 297
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 475
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Keyboard controls"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 983
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Touch controls"
+    },
+    {
+      "box": {
+        "h": 223,
+        "w": 688,
+        "x": 369,
+        "y": 1027
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1286
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Specials and combos"
+    },
+    {
+      "box": {
+        "h": 140,
+        "w": 688,
+        "x": 369,
+        "y": 1331
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1507
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Super moves and blocking"
+    },
+    {
+      "box": {
+        "h": 166,
+        "w": 688,
+        "x": 369,
+        "y": 1551
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1753
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Find Match (ranked)"
+    },
+    {
+      "box": {
+        "h": 420,
+        "w": 688,
+        "x": 369,
+        "y": 1797
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 2253
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Aaj ka Mudda (daily challenge)"
+    },
+    {
+      "box": {
+        "h": 166,
+        "w": 688,
+        "x": 369,
+        "y": 2298
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 2499
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Playing online with a friend"
+    },
+    {
+      "box": {
+        "h": 114,
+        "w": 688,
+        "x": 369,
+        "y": 2544
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 2694
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Operation Kohinoor (Chapter 2)"
+    },
+    {
+      "box": {
+        "h": 140,
+        "w": 688,
+        "x": 369,
+        "y": 2739
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 2915
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Install it as an app"
+    },
+    {
+      "box": {
+        "h": 166,
+        "w": 688,
+        "x": 369,
+        "y": 2960
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 3161
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Tips"
+    },
+    {
+      "box": {
+        "h": 89,
+        "w": 688,
+        "x": 369,
+        "y": 3206
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 688,
+        "x": 369,
+        "y": 3322
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 39,
+        "x": 369,
+        "y": 3339
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/about.html",
+      "tag": "a",
+      "text": "About"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 53,
+        "x": 425,
+        "y": 3339
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/fighters.html",
+      "tag": "a",
+      "text": "Fighters"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 27,
+        "x": 495,
+        "y": 3339
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/faq.html",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 47,
+        "x": 540,
+        "y": 3339
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/privacy.html",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 51,
+        "x": 605,
+        "y": 3339
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/contact.html",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 147,
+        "x": 369,
+        "y": 3408
+      },
+      "color": "#ffb43a",
+      "depth": 3,
+      "font": "22px 400",
+      "href": "https://fightkaro.com/",
+      "tag": "a",
+      "text": "← Play the game"
+    }
+  ],
+  "page": {
+    "h": 3507,
+    "w": 1425
+  },
+  "text": "How to Play Sansad Showdown · keyboard on a laptop, touch controls on a phone The goal: empty your opponent's health bar before they empty yours. A match is best of three rounds. Land hits to fill your SHAKTI meter, and when it's full, fire your super move. Getting into a fight Tap or click the title screen, then pick PLAY AS (your fighter) and FIGHT AGAINST (the computer's fighter). Choose a stage and a difficulty (easy, normal or hard), then press FIGHT. On a keyboard: ←/→ picks your fighter, ↑/↓ the computer's, T changes the stage, 1/2/3 sets the difficulty and Enter starts. Keyboard controls Move A/D or ←/→ Jump W or ↑ Crouch S or ↓ Block Hold back (away from your opponent) Punch J Kick K Grab I, or J + K together Super L or Space, when SHAKTI is full Pause Esc Music / sound M turns the music on or off, N mutes everything Touch controls The stick (left side) moves you. Push up to jump, down to crouch, and hold away from your opponent to block. The buttons (right side) are PUNCH, KICK, GRAB and SUPER. SUPER lights up when your SHAKTI meter is full. Turn your phone sideways: the game plays in landscape. Want the buttons somewhere else? ⚙️ Settings → Controls → Customise lets you drag the joystick, PUNCH, KICK, GRAB, SUPER and BUDGET wherever your thumbs like, make each one bigger or smaller, and make them more see-through. Specials and combos Specials: forward + punch, forward + kick, and down + kick for a sweep that knocks the opponent off their feet. Combos: punch, punch, punch · punch, punch, kick · punch, kick, kick · kick, kick. On a keyboard you can also chain down + punch into another punch or a kick. Every fighter names their moves: watch for the callouts as you land them. Super moves and blocking Each fighter has their own super, a short cinematic attack that does big damage. Supers can be blocked. If you're holding back on the ground when your opponent fires a super, it does nothing. Timing a block is the best defence against a full SHAKTI meter. Some bosses have their own defences. The Tel Tsar's S-400 radar can intercept an incoming super once per round: when you play as him, press SUPER while the opponent's super is on its way. Find Match (ranked) Ranked is for players signed in with Google (tap 👤 Sign in). Then, on the fighter select screen, press ⚔️ FIND MATCH. The game finds a player near your rank and region, usually within seconds. When a match is found, press ACCEPT within 12 seconds. Then you have 20 seconds to pick your fighter; the stage is drawn by lot. Wins raise your rank and losses lower it, from Karyakarta up to Kursi Samrat. Leaving a ranked fight counts as a loss. Declining a match, or leaving before the fight, means a one-minute wait before you can search again. Your first few matches move your rank a lot, so you quickly reach your level. Playing the same opponent again the same day counts less from the 3rd match, and from the 5th it's friendly. After a ranked fight, both players can press ↻ REMATCH to go again straight away. Tap your name in the top corner to open your Profile: your rank and stats, every match you've played (Match history) and the best players (🏆 Leaderboard). Tap any player there to see their profile. Aaj ka Mudda (daily challenge) Every day there's a new fight against the CPU with a twist: half health, double damage, no supers, one round only and more. Tap 📰 AAJ KA MUDDA on the fighter select screen. The fighters are picked for you, and everyone gets the same challenge that day. A new one comes at midnight, India time. Tries are unlimited. Win once in a day to keep your 🔥 streak going; miss a whole day and it starts again. Playing online with a friend On the fighter select screen, press 🌐 PLAY WITH A FRIEND, then HOST A ROOM. Send your friend the link on WhatsApp, or tell them the four-letter room code to type in. Both of you pick a fighter, and the match starts. For the least lag, play on the same Wi-Fi or a strong connection. Operation Kohinoor (Chapter 2) A story of five boss fights. Beat Missile Mama, Melodi, the Tel Tsar and the Vault Guardian to collect the four vault keys. Then face the Angrezi Rani and bring the Kohinoor home. Every boss you beat becomes playable, against the computer and in online rooms with friends. Install it as an app Tap 📲 INSTALL APP on the fighter select screen, under 📰 AAJ KA MUDDA. It's free, opens full screen from your home screen with no browser bar, and updates by itself. On Android, your browser asks \"Install app?\": tap Install. On iPhone, tap Share, then Add to Home Screen. On iPhone the app starts with its own fresh save: sign in with Google inside the app to get back the progress saved to your account. Tips Save your super for when your opponent isn't blocking, such as right after they attack. Grabs beat a player who blocks too much. The sweep is great against a jumping, aggressive opponent. About Fighters FAQ Privacy Contact ← Play the game",
+  "title": "How to Play · Sansad Showdown",
+  "url": "https://fightkaro.com/how-to-play",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

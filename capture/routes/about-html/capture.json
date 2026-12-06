@@ -1,0 +1,672 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 1,
+        "value": "#120d08"
+      },
+      {
+        "count": 1,
+        "value": "#1d150d"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 47,
+        "value": "16px"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 38,
+        "value": "400"
+      },
+      {
+        "count": 22,
+        "value": "700"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 53,
+        "value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+      },
+      {
+        "count": 7,
+        "value": "\"Bebas Neue\", Impact, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "720px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 1,
+        "value": "12px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 45,
+        "value": "6px"
+      },
+      {
+        "count": 17,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "36px"
+      },
+      {
+        "count": 5,
+        "value": "8px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "4px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 27,
+        "value": "#f4ead8"
+      },
+      {
+        "count": 25,
+        "value": "#c2b49c"
+      },
+      {
+        "count": 8,
+        "value": "#ffb43a"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "About Sansad Showdown"
+    },
+    {
+      "level": 2,
+      "text": "Satire, not politics"
+    },
+    {
+      "level": 2,
+      "text": "The fighters"
+    },
+    {
+      "level": 2,
+      "text": "The stages"
+    },
+    {
+      "level": 2,
+      "text": "Ways to play"
+    },
+    {
+      "level": 2,
+      "text": "Who makes it"
+    }
+  ],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 720,
+            "x": 353
+          },
+          "h": 1871,
+          "heading": "About Sansad Showdown",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 720,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 688,
+          "y": 1686
+        }
+      ],
+      "page_h": 1871,
+      "page_w": 1425,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 720,
+            "x": 17
+          },
+          "h": 1871,
+          "heading": "About Sansad Showdown",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 720,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 688,
+          "y": 1686
+        }
+      ],
+      "page_h": 1871,
+      "page_w": 753,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 2735,
+          "heading": "About Sansad Showdown",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 358,
+          "y": 2551
+        }
+      ],
+      "page_h": 2735,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "contact page"
+    },
+    {
+      "href": "https://fightkaro.com/how-to-play.html",
+      "text": "How to play"
+    },
+    {
+      "href": "https://fightkaro.com/fighters.html",
+      "text": "Fighters"
+    },
+    {
+      "href": "https://fightkaro.com/faq.html",
+      "text": "FAQ"
+    },
+    {
+      "href": "https://fightkaro.com/privacy.html",
+      "text": "Privacy"
+    },
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "Contact"
+    },
+    {
+      "href": "https://fightkaro.com/",
+      "text": "← Play the game"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 1871,
+        "w": 720,
+        "x": 353,
+        "y": 0
+      },
+      "color": "#f4ead8",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 688,
+        "x": 369,
+        "y": 32
+      },
+      "color": "#ffb43a",
+      "depth": 3,
+      "font": "44px 400",
+      "tag": "h1",
+      "text": "About Sansad Showdown"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 688,
+        "x": 369,
+        "y": 84
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "A free political satire fighting game, made by Shivam Builds"
+    },
+    {
+      "box": {
+        "h": 102,
+        "w": 650,
+        "x": 388,
+        "y": 148
+      },
+      "color": "#c2b49c",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "In short: Sansad Showdown is a 3D fighting game that plays in your browser, on a phone or a laptop, with nothing to install. Pick a parody neta, step into Parliament, a protest ground or a desi street"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 303
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Satire, not politics"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 348
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Every fighter is a parody: a made-up name, a made-up team and moves built from jokes, slogans and headlines. The game takes no side and isn't connected to or endorsed by any person or party. Everyone "
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 461
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "The fighters"
+    },
+    {
+      "box": {
+        "h": 507,
+        "w": 688,
+        "x": 369,
+        "y": 505
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1048
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "The stages"
+    },
+    {
+      "box": {
+        "h": 89,
+        "w": 688,
+        "x": 369,
+        "y": 1093
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1218
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Ways to play"
+    },
+    {
+      "box": {
+        "h": 197,
+        "w": 688,
+        "x": 369,
+        "y": 1262
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1475
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "The whole game is free. You can play as a guest, or sign in with Google to keep your progress safe."
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1563
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Who makes it"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1607
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Sansad Showdown is made by Shivam Builds, an independent developer in India. Ideas, bug reports and feedback are always welcome: see the contact page."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 96,
+        "x": 738,
+        "y": 1636
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://fightkaro.com/contact.html",
+      "tag": "a",
+      "text": "contact page"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 688,
+        "x": 369,
+        "y": 1686
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 76,
+        "x": 369,
+        "y": 1703
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/how-to-play.html",
+      "tag": "a",
+      "text": "How to play"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 53,
+        "x": 462,
+        "y": 1703
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/fighters.html",
+      "tag": "a",
+      "text": "Fighters"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 27,
+        "x": 533,
+        "y": 1703
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/faq.html",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 47,
+        "x": 577,
+        "y": 1703
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/privacy.html",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 51,
+        "x": 642,
+        "y": 1703
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/contact.html",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 147,
+        "x": 369,
+        "y": 1772
+      },
+      "color": "#ffb43a",
+      "depth": 3,
+      "font": "22px 400",
+      "href": "https://fightkaro.com/",
+      "tag": "a",
+      "text": "← Play the game"
+    }
+  ],
+  "page": {
+    "h": 1871,
+    "w": 1425
+  },
+  "text": "About Sansad Showdown A free political satire fighting game, made by Shivam Builds In short: Sansad Showdown is a 3D fighting game that plays in your browser, on a phone or a laptop, with nothing to install. Pick a parody neta, step into Parliament, a protest ground or a desi street, and settle the great kursi fight with punches, kicks, grabs and over-the-top super moves. Satire, not politics Every fighter is a parody: a made-up name, a made-up team and moves built from jokes, slogans and headlines. The game takes no side and isn't connected to or endorsed by any person or party. Everyone gets roasted equally, and nobody gets hurt outside the ring. The fighters MitraMan (Team Vaada): his super, Mitra Chakra, hurls a giant spinning chakra. Yatra Boy (Team Yatra): Aloo Se Sona turns his opponent into a potato, and the potato into gold. DeeDee (Team Dharna): Jadu Hobe stirs a bubbling pot and turns the opponent into a frog. Tariff Taau (Team Tariff): Tariff Tsunami whips crates into a vortex and slams a giant stamp. Dozer Dada (Team Dozer): Dozer Ka Dhamaka calls in a bulldozer. Toll Man (Team Highway): Gaddha Blast opens a pothole under the opponent. Sutti Babu (Team Viral): Time Is Money freezes time and sends a dragon of coins. Rail Raja (Team Kulhad): the Rail Raja Express thunders out of a tunnel of fire. Mbapu (Shanti Akhada): Manch Chhodo wraps the opponent in cloth and throws them across the stage. Ghar Mantri (Team Booth): Shah-Maat turns the floor into a chessboard for a checkmate. Fact Bhai (Team Doston): Doomscroll flattens the opponent with a giant phone. Cycle Bhaiya (Team Cycle): Cycle Rally starts with one tiny kid's cycle, then sends a whole line of riderless bicycles. Mass Anna (Team Whistle): Mass Entry is a slow-motion walk-in with hero wind and one punch through a film title screen. The stages Sansad Bhavan: Parliament at sunset. Jantar Mantar: the protest ground in New Delhi. Desi Sadak: gali, thela aur traffic. Ways to play Against the computer: easy, normal or hard, best of three rounds. Find Match (ranked): sign in, get matched with a player near your rank, climb from Karyakarta to Kursi Samrat and onto the leaderboard. Online with a friend: host a room, share the link or the four-letter code, and fight live. Operation Kohinoor (Chapter 2): a story mode. Beat Missile Mama, Melodi, the Tel Tsar and the Vault Guardian for the four vault keys, then take the Kohinoor back from the Angrezi Rani. Every boss you beat becomes a fighter you can play. The whole game is free. You can play as a guest, or sign in with Google to keep your progress safe. Who makes it Sansad Showdown is made by Shivam Builds, an independent developer in India. Ideas, bug reports and feedback are always welcome: see the contact page. How to play Fighters FAQ Privacy Contact ← Play the game",
+  "title": "About · Sansad Showdown",
+  "url": "https://fightkaro.com/about",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

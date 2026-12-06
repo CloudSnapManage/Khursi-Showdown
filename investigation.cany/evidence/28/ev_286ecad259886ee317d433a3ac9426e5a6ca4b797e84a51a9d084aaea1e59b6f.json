@@ -1,0 +1,255 @@
+{
+  "id": "ev_286ecad259886ee317d433a3ac9426e5a6ca4b797e84a51a9d084aaea1e59b6f",
+  "subject": {
+    "kind": "website",
+    "name": "https://fightkaro.com/how-to-play"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 12,
+      "images": 0,
+      "links": 6,
+      "outline": 32
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 28,
+          "value": "#1d150d"
+        },
+        {
+          "count": 1,
+          "value": "#120d08"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 59,
+          "value": "16px"
+        },
+        {
+          "count": 27,
+          "value": "13px"
+        },
+        {
+          "count": 17,
+          "value": "15px"
+        },
+        {
+          "count": 11,
+          "value": "26px"
+        },
+        {
+          "count": 6,
+          "value": "14px"
+        },
+        {
+          "count": 1,
+          "value": "44px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 89,
+          "value": "400"
+        },
+        {
+          "count": 23,
+          "value": "700"
+        },
+        {
+          "count": 10,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 82,
+          "value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+        },
+        {
+          "count": 27,
+          "value": "ui-monospace, SFMono-Regular, Menlo, monospace"
+        },
+        {
+          "count": 13,
+          "value": "\"Bebas Neue\", Impact, sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "720px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 27,
+          "value": "6px"
+        },
+        {
+          "count": 1,
+          "value": "12px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 129,
+          "value": "6px"
+        },
+        {
+          "count": 51,
+          "value": "8px"
+        },
+        {
+          "count": 40,
+          "value": "10px"
+        },
+        {
+          "count": 25,
+          "value": "16px"
+        },
+        {
+          "count": 11,
+          "value": "36px"
+        },
+        {
+          "count": 10,
+          "value": "20px"
+        },
+        {
+          "count": 2,
+          "value": "18px"
+        },
+        {
+          "count": 1,
+          "value": "32px"
+        },
+        {
+          "count": 1,
+          "value": "64px"
+        },
+        {
+          "count": 1,
+          "value": "4px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "28px"
+        },
+        {
+          "count": 1,
+          "value": "40px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 71,
+          "value": "#f4ead8"
+        },
+        {
+          "count": 44,
+          "value": "#c2b49c"
+        },
+        {
+          "count": 7,
+          "value": "#ffb43a"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/how-to-play-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 3507,
+        "noise_tiles": 0,
+        "sha256": "f27dd5eb0d785ae8e2afcde03b3ab4342c3d7365abeb4c63600d1b0f46cd1cad",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 3507,
+        "noise_tiles": 0,
+        "sha256": "fa6c54e744903520fd694d87753955183803cd5095bd3fa1ce505dc303243ee0",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 4831,
+        "noise_tiles": 0,
+        "sha256": "ce54542a75e40cb646b5c47aaba18613361709ceaa897e6e6da014c778375f68",
+        "width": 390
+      }
+    ],
+    "title": "How to Play · Sansad Showdown",
+    "url": "https://fightkaro.com/how-to-play"
+  },
+  "summary": "Captured https://fightkaro.com/how-to-play: 3 screenshot(s), 32 outline items, 12 headings, 0 images, 6 links, 0 forms → /Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/how-to-play-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://fightkaro.com/how-to-play"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/how-to-play-html"
+    }
+  ],
+  "links": []
+}

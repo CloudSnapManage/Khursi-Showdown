@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/about.html",
+    "slug": "about-html",
+    "url": "https://fightkaro.com/about.html"
+  },
+  {
+    "path": "/how-to-play.html",
+    "slug": "how-to-play-html",
+    "url": "https://fightkaro.com/how-to-play.html"
+  },
+  {
+    "path": "/fighters.html",
+    "slug": "fighters-html",
+    "url": "https://fightkaro.com/fighters.html"
+  },
+  {
+    "path": "/faq.html",
+    "slug": "faq-html",
+    "url": "https://fightkaro.com/faq.html"
+  }
+]

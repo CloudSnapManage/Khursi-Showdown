@@ -1,0 +1,243 @@
+{
+  "id": "ev_334584368783c03b8b750760e70e2d36cd011a542dcd816751c732f093f5f0b3",
+  "subject": {
+    "kind": "website",
+    "name": "https://fightkaro.com/fighters"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 23,
+      "images": 0,
+      "links": 7,
+      "outline": 56
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 1,
+          "value": "#120d08"
+        },
+        {
+          "count": 1,
+          "value": "#1d150d"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 95,
+          "value": "16px"
+        },
+        {
+          "count": 18,
+          "value": "21px"
+        },
+        {
+          "count": 18,
+          "value": "13px"
+        },
+        {
+          "count": 6,
+          "value": "14px"
+        },
+        {
+          "count": 4,
+          "value": "26px"
+        },
+        {
+          "count": 1,
+          "value": "44px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 77,
+          "value": "400"
+        },
+        {
+          "count": 66,
+          "value": "700"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 119,
+          "value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+        },
+        {
+          "count": 24,
+          "value": "\"Bebas Neue\", Impact, sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "720px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 1,
+          "value": "12px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 31,
+          "value": "16px"
+        },
+        {
+          "count": 19,
+          "value": "4px"
+        },
+        {
+          "count": 19,
+          "value": "24px"
+        },
+        {
+          "count": 19,
+          "value": "6px"
+        },
+        {
+          "count": 18,
+          "value": "2px"
+        },
+        {
+          "count": 4,
+          "value": "36px"
+        },
+        {
+          "count": 4,
+          "value": "8px"
+        },
+        {
+          "count": 2,
+          "value": "18px"
+        },
+        {
+          "count": 2,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "32px"
+        },
+        {
+          "count": 1,
+          "value": "64px"
+        },
+        {
+          "count": 1,
+          "value": "28px"
+        },
+        {
+          "count": 1,
+          "value": "40px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 88,
+          "value": "#f4ead8"
+        },
+        {
+          "count": 47,
+          "value": "#c2b49c"
+        },
+        {
+          "count": 8,
+          "value": "#ffb43a"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/fighters-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 3710,
+        "noise_tiles": 0,
+        "sha256": "9a1cda606bf653470cd098161924e6122c9c24f4a7f17b7e1a1dab04af709184",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 3710,
+        "noise_tiles": 0,
+        "sha256": "c68e798f24a41feb884bbf80dc944e94b71097690f63cbb3c8df84bbe2abeb96",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 5447,
+        "noise_tiles": 0,
+        "sha256": "0b193fceb5f33a63c98de60559138ab81a8152c90f8ab95b09d44816ee6c92d5",
+        "width": 390
+      }
+    ],
+    "title": "Fighters · Sansad Showdown",
+    "url": "https://fightkaro.com/fighters"
+  },
+  "summary": "Captured https://fightkaro.com/fighters: 3 screenshot(s), 56 outline items, 23 headings, 0 images, 7 links, 0 forms → /Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/fighters-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://fightkaro.com/fighters"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/fighters-html"
+    }
+  ],
+  "links": []
+}

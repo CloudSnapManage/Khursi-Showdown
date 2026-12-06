@@ -1,0 +1,235 @@
+{
+  "id": "ev_347a7f8a75c0e67d3ab0c12db0fa3878c5ab67b39503938b6f981b1b71111c85",
+  "subject": {
+    "kind": "website",
+    "name": "https://fightkaro.com/faq"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 27,
+      "images": 0,
+      "links": 11,
+      "outline": 64
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 1,
+          "value": "#120d08"
+        },
+        {
+          "count": 1,
+          "value": "#1d150d"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 33,
+          "value": "16px"
+        },
+        {
+          "count": 22,
+          "value": "21px"
+        },
+        {
+          "count": 6,
+          "value": "14px"
+        },
+        {
+          "count": 4,
+          "value": "26px"
+        },
+        {
+          "count": 1,
+          "value": "44px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 62,
+          "value": "400"
+        },
+        {
+          "count": 5,
+          "value": "700"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 39,
+          "value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+        },
+        {
+          "count": 28,
+          "value": "\"Bebas Neue\", Impact, sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "720px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 1,
+          "value": "12px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 27,
+          "value": "16px"
+        },
+        {
+          "count": 23,
+          "value": "4px"
+        },
+        {
+          "count": 23,
+          "value": "24px"
+        },
+        {
+          "count": 22,
+          "value": "2px"
+        },
+        {
+          "count": 5,
+          "value": "6px"
+        },
+        {
+          "count": 4,
+          "value": "36px"
+        },
+        {
+          "count": 4,
+          "value": "8px"
+        },
+        {
+          "count": 2,
+          "value": "18px"
+        },
+        {
+          "count": 1,
+          "value": "32px"
+        },
+        {
+          "count": 1,
+          "value": "64px"
+        },
+        {
+          "count": 1,
+          "value": "28px"
+        },
+        {
+          "count": 1,
+          "value": "40px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 31,
+          "value": "#f4ead8"
+        },
+        {
+          "count": 24,
+          "value": "#c2b49c"
+        },
+        {
+          "count": 12,
+          "value": "#ffb43a"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/faq-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 3219,
+        "noise_tiles": 0,
+        "sha256": "02119f9e1d07d3adb631f378aa60239d0e1964ddf055673cc9f33a8af89c7c95",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 3219,
+        "noise_tiles": 0,
+        "sha256": "66cc6007ef126f7b4e6fe5d2750d2557d3b718bf23f9a41eac360d50ddff97fe",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 4465,
+        "noise_tiles": 0,
+        "sha256": "b26b0812e33ef021d55550bbbd7d54819b5472f92f80519ef695cb3316937caf",
+        "width": 390
+      }
+    ],
+    "title": "Questions & Answers · Sansad Showdown",
+    "url": "https://fightkaro.com/faq"
+  },
+  "summary": "Captured https://fightkaro.com/faq: 3 screenshot(s), 64 outline items, 27 headings, 0 images, 11 links, 0 forms → /Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/faq-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://fightkaro.com/faq"
+    },
+    {
+      "kind": "path",
+      "value": "/Users/sugamdev/Documents/Craft Anything/fightkaro-com/capture/routes/faq-html"
+    }
+  ],
+  "links": []
+}

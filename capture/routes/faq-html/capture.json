@@ -1,0 +1,1313 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 1,
+        "value": "#120d08"
+      },
+      {
+        "count": 1,
+        "value": "#1d150d"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 33,
+        "value": "16px"
+      },
+      {
+        "count": 22,
+        "value": "21px"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 62,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 39,
+        "value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+      },
+      {
+        "count": 28,
+        "value": "\"Bebas Neue\", Impact, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "720px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 1,
+        "value": "12px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 27,
+        "value": "16px"
+      },
+      {
+        "count": 23,
+        "value": "4px"
+      },
+      {
+        "count": 23,
+        "value": "24px"
+      },
+      {
+        "count": 22,
+        "value": "2px"
+      },
+      {
+        "count": 5,
+        "value": "6px"
+      },
+      {
+        "count": 4,
+        "value": "36px"
+      },
+      {
+        "count": 4,
+        "value": "8px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 31,
+        "value": "#f4ead8"
+      },
+      {
+        "count": 24,
+        "value": "#c2b49c"
+      },
+      {
+        "count": 12,
+        "value": "#ffb43a"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Questions & Answers"
+    },
+    {
+      "level": 2,
+      "text": "The basics"
+    },
+    {
+      "level": 3,
+      "text": "What is Sansad Showdown?"
+    },
+    {
+      "level": 3,
+      "text": "Is it really free?"
+    },
+    {
+      "level": 3,
+      "text": "Do I have to download or install anything?"
+    },
+    {
+      "level": 3,
+      "text": "Which phones and computers does it work on?"
+    },
+    {
+      "level": 3,
+      "text": "Is this game connected to any political party?"
+    },
+    {
+      "level": 2,
+      "text": "Accounts and progress"
+    },
+    {
+      "level": 3,
+      "text": "Do I need an account?"
+    },
+    {
+      "level": 3,
+      "text": "Where is my progress kept?"
+    },
+    {
+      "level": 3,
+      "text": "What do you know about me if I sign in?"
+    },
+    {
+      "level": 3,
+      "text": "How do I delete my account?"
+    },
+    {
+      "level": 2,
+      "text": "Playing"
+    },
+    {
+      "level": 3,
+      "text": "How do I do a super move?"
+    },
+    {
+      "level": 3,
+      "text": "Can I block a super?"
+    },
+    {
+      "level": 3,
+      "text": "How do I play with a friend?"
+    },
+    {
+      "level": 3,
+      "text": "What is Find Match?"
+    },
+    {
+      "level": 3,
+      "text": "What is Aaj ka Mudda?"
+    },
+    {
+      "level": 3,
+      "text": "What is Operation Kohinoor?"
+    },
+    {
+      "level": 3,
+      "text": "How do I unlock the bosses as fighters?"
+    },
+    {
+      "level": 3,
+      "text": "Which fighter is the strongest?"
+    },
+    {
+      "level": 2,
+      "text": "Problems"
+    },
+    {
+      "level": 3,
+      "text": "An online match feels laggy. What can I do?"
+    },
+    {
+      "level": 3,
+      "text": "How do I turn the sound or music off?"
+    },
+    {
+      "level": 3,
+      "text": "Can I move the buttons on my phone?"
+    },
+    {
+      "level": 3,
+      "text": "I found Sansad Showdown on another website. Is that yours?"
+    },
+    {
+      "level": 3,
+      "text": "How do I report a bug or suggest an idea?"
+    }
+  ],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 720,
+            "x": 353
+          },
+          "h": 3219,
+          "heading": "Questions & Answers",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 720,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 688,
+          "y": 3034
+        }
+      ],
+      "page_h": 3219,
+      "page_w": 1425,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 21
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 720,
+            "x": 17
+          },
+          "h": 3219,
+          "heading": "Questions & Answers",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 720,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 688,
+          "y": 3034
+        }
+      ],
+      "page_h": 3219,
+      "page_w": 753,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 21
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 720,
+            "pad": [
+              16,
+              16
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 4465,
+          "heading": "Questions & Answers",
+          "pad": [
+            32,
+            16,
+            64,
+            16
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 45,
+          "pad": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 358,
+          "y": 4281
+        }
+      ],
+      "page_h": 4465,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 44,
+        "h2": 26,
+        "h3": 21
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://fightkaro.com/about.html",
+      "text": "About page"
+    },
+    {
+      "href": "https://fightkaro.com/privacy.html",
+      "text": "Privacy page"
+    },
+    {
+      "href": "https://fightkaro.com/fighters.html",
+      "text": "Fighters page"
+    },
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "Contact page"
+    },
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "Contact page"
+    },
+    {
+      "href": "https://fightkaro.com/about.html",
+      "text": "About"
+    },
+    {
+      "href": "https://fightkaro.com/how-to-play.html",
+      "text": "How to play"
+    },
+    {
+      "href": "https://fightkaro.com/fighters.html",
+      "text": "Fighters"
+    },
+    {
+      "href": "https://fightkaro.com/privacy.html",
+      "text": "Privacy"
+    },
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "Contact"
+    },
+    {
+      "href": "https://fightkaro.com/",
+      "text": "← Play the game"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 3219,
+        "w": 720,
+        "x": 353,
+        "y": 0
+      },
+      "color": "#f4ead8",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 688,
+        "x": 369,
+        "y": 32
+      },
+      "color": "#ffb43a",
+      "depth": 3,
+      "font": "44px 400",
+      "tag": "h1",
+      "text": "Questions & Answers"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 688,
+        "x": 369,
+        "y": 84
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Sansad Showdown · the things players ask most"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 650,
+        "x": 388,
+        "y": 148
+      },
+      "color": "#c2b49c",
+      "depth": 4,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "In short: Sansad Showdown is free, plays in your browser on a phone or a laptop, needs no account, and is a parody that takes no political side."
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 252
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "The basics"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 305
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "What is Sansad Showdown?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 332
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "A 3D fighting game with a desi sense of humour. You pick a parody neta, step onto a stage such as Sansad Bhavan, Jantar Mantar or a desi street, and win a best-of-three match with punches, kicks, grab"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 84,
+        "x": 774,
+        "y": 386
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://fightkaro.com/about.html",
+      "tag": "a",
+      "text": "About page"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 432
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Is it really free?"
+    },
+    {
+      "box": {
+        "h": 102,
+        "w": 688,
+        "x": 369,
+        "y": 460
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Yes. Every fighter, every stage, online play and the whole Operation Kohinoor story are free. Super Styles, another look for some fighters' supers, can be unlocked with coins you earn by playing or bu"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 586
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Do I have to download or install anything?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 613
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "No. Open fightkaro.com in your browser and the game loads there. If you like, the 📲 INSTALL APP button on the fighter select screen puts it on your home screen so it opens full screen, but that is op"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 714
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Which phones and computers does it work on?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 741
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Any recent phone, tablet or laptop with an up-to-date browser such as Chrome, Safari, Edge or Firefox. On a phone the game plays in landscape, so turn your phone sideways. A laptop uses the keyboard; "
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 842
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Is this game connected to any political party?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 869
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "No. It is satire and parody. Every fighter has a made-up name, a made-up team and moves built from jokes. The game is not connected to or endorsed by any person or party, takes no side, and roasts eve"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 982
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Accounts and progress"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1034
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Do I need an account?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1061
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "No. You can play everything except ranked matches as a guest. Signing in with Google is optional and saves your progress to your account."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1136
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Where is my progress kept?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1164
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "For guests, in your browser on your device. Clearing this site's data in your browser settings removes it, so sign in with Google if you want it kept safe in your account."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1239
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "What do you know about me if I sign in?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1266
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Very little: a random account ID, your first name and your game progress. We never get your email address or photo. The Privacy page explains everything in plain words."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 93,
+        "x": 575,
+        "y": 1294
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://fightkaro.com/privacy.html",
+      "tag": "a",
+      "text": "Privacy page"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1341
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "How do I delete my account?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1368
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Open the 👤 account button in the game and choose \"Delete account\". Your saved progress and username are removed from our server for good."
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 1455
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Playing"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1508
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "How do I do a super move?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 1535
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Land hits to fill your SHAKTI meter. When it is full, press L or Space on a keyboard, or the SUPER button on a phone."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1610
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Can I block a super?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 1637
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Yes. Hold back (away from your opponent) while you are on the ground and the super does nothing. Saving your own super for a moment when the opponent is not blocking is the heart of the game."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1738
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "How do I play with a friend?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 1765
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "On the fighter select screen, press 🌐 PLAY WITH A FRIEND, then HOST A ROOM. Send your friend the link, or tell them the four-letter room code. Both of you pick a fighter and the match starts."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1866
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "What is Find Match?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 1893
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Ranked play against other players. Sign in with Google, press ⚔️ FIND MATCH, and the game pairs you with someone near your rank. Wins move you up from Karyakarta towards Kursi Samrat and onto the lead"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 1994
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "What is Aaj ka Mudda?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 2021
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "A daily challenge: one fight against the computer with a twist, such as half health, double damage or no supers. Everyone gets the same challenge each day, and a new one arrives at midnight, India tim"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2122
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "What is Operation Kohinoor?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2149
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "The story mode, Chapter 2. Beat Missile Mama, Melodi, the Tel Tsar and the Vault Guardian to collect four vault keys, then face the Angrezi Rani and bring the Kohinoor home."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2224
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "How do I unlock the bosses as fighters?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2251
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Beat a boss in Operation Kohinoor and that boss becomes a fighter you can pick. The Fighters page introduces all of them."
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 679,
+        "x": 369,
+        "y": 2254
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://fightkaro.com/fighters.html",
+      "tag": "a",
+      "text": "Fighters page"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2326
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Which fighter is the strongest?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2353
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "None of them. Every fighter does the same damage, so the difference is speed, move timing and how well you block. Pick the one you enjoy."
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 688,
+        "x": 369,
+        "y": 2440
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "26px 400",
+      "tag": "h2",
+      "text": "Problems"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2493
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "An online match feels laggy. What can I do?"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 688,
+        "x": 369,
+        "y": 2520
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Online matches connect your device straight to the other player's, so the connection between the two of you matters most. Play on the same Wi-Fi as your friend if you can, or on a strong connection, a"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2621
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "How do I turn the sound or music off?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2648
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Use the 🎵 music and 🔊 sound buttons in the top corner. On a keyboard, M turns the music on or off and N mutes everything."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2723
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "Can I move the buttons on my phone?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2750
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Yes. Open ⚙️ Settings → Controls → Customise to drag the stick and every button where your thumbs like them, resize them and make them more see-through."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2826
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "I found Sansad Showdown on another website. Is that yours?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2853
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "The official game is only at fightkaro.com. If you see it anywhere else, please tell us through the Contact page."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 98,
+        "x": 396,
+        "y": 2881
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://fightkaro.com/contact.html",
+      "tag": "a",
+      "text": "Contact page"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 688,
+        "x": 369,
+        "y": 2928
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "font": "21px 400",
+      "tag": "h3",
+      "text": "How do I report a bug or suggest an idea?"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 688,
+        "x": 369,
+        "y": 2955
+      },
+      "color": "#c2b49c",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Write to us from the Contact page. For a bug, tell us what happened, which fighter and stage you were on, and your phone or browser. A screenshot helps a lot."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 98,
+        "x": 517,
+        "y": 2958
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://fightkaro.com/contact.html",
+      "tag": "a",
+      "text": "Contact page"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 688,
+        "x": 369,
+        "y": 3034
+      },
+      "color": "#f4ead8",
+      "depth": 3,
+      "display": "block",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 39,
+        "x": 369,
+        "y": 3051
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/about.html",
+      "tag": "a",
+      "text": "About"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 76,
+        "x": 425,
+        "y": 3051
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/how-to-play.html",
+      "tag": "a",
+      "text": "How to play"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 53,
+        "x": 519,
+        "y": 3051
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/fighters.html",
+      "tag": "a",
+      "text": "Fighters"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 47,
+        "x": 589,
+        "y": 3051
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/privacy.html",
+      "tag": "a",
+      "text": "Privacy"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 51,
+        "x": 654,
+        "y": 3051
+      },
+      "color": "#ffb43a",
+      "depth": 4,
+      "font": "14px 400",
+      "href": "https://fightkaro.com/contact.html",
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 147,
+        "x": 369,
+        "y": 3119
+      },
+      "color": "#ffb43a",
+      "depth": 3,
+      "font": "22px 400",
+      "href": "https://fightkaro.com/",
+      "tag": "a",
+      "text": "← Play the game"
+    }
+  ],
+  "page": {
+    "h": 3219,
+    "w": 1425
+  },
+  "text": "Questions & Answers Sansad Showdown · the things players ask most In short: Sansad Showdown is free, plays in your browser on a phone or a laptop, needs no account, and is a parody that takes no political side. The basics What is Sansad Showdown? A 3D fighting game with a desi sense of humour. You pick a parody neta, step onto a stage such as Sansad Bhavan, Jantar Mantar or a desi street, and win a best-of-three match with punches, kicks, grabs and a cinematic super move. The About page has the full picture. Is it really free? Yes. Every fighter, every stage, online play and the whole Operation Kohinoor story are free. Super Styles, another look for some fighters' supers, can be unlocked with coins you earn by playing or buy in packs. They don't change damage, so paying is never needed to play or to win. Do I have to download or install anything? No. Open fightkaro.com in your browser and the game loads there. If you like, the 📲 INSTALL APP button on the fighter select screen puts it on your home screen so it opens full screen, but that is optional. Which phones and computers does it work on? Any recent phone, tablet or laptop with an up-to-date browser such as Chrome, Safari, Edge or Firefox. On a phone the game plays in landscape, so turn your phone sideways. A laptop uses the keyboard; a phone uses an on-screen stick and buttons. Is this game connected to any political party? No. It is satire and parody. Every fighter has a made-up name, a made-up team and moves built from jokes. The game is not connected to or endorsed by any person or party, takes no side, and roasts everyone equally. Accounts and progress Do I need an account? No. You can play everything except ranked matches as a guest. Signing in with Google is optional and saves your progress to your account. Where is my progress kept? For guests, in your browser on your device. Clearing this site's data in your browser settings removes it, so sign in with Google if you want it kept safe in your account. What do you know about me if I sign in? Very little: a random account ID, your first name and your game progress. We never get your email address or photo. The Privacy page explains everything in plain words. How do I delete my account? Open the 👤 account button in the game and choose \"Delete account\". Your saved progress and username are removed from our server for good. Playing How do I do a super move? Land hits to fill your SHAKTI meter. When it is full, press L or Space on a keyboard, or the SUPER button on a phone. Can I block a super? Yes. Hold back (away from your opponent) while you are on the ground and the super does nothing. Saving your own super for a moment when the opponent is not blocking is the heart of the game. How do I play with a friend? On the fighter select screen, press 🌐 PLAY WITH A FRIEND, then HOST A ROOM. Send your friend the link, or tell them the four-letter room code. Both of you pick a fighter and the match starts. What is Find Match? Ranked play against other players. Sign in with Google, press ⚔️ FIND MATCH, and the game pairs you with someone near your rank. Wins move you up from Karyakarta towards Kursi Samrat and onto the leaderboard. What is Aaj ka Mudda? A daily challenge: one fight against the computer with a twist, such as half health, double damage or no supers. Everyone gets the same challenge each day, and a new one arrives at midnight, India time. Win once a day to keep your 🔥 streak. What is Operation Kohinoor? The story mode, Chapter 2. Beat Missile Mama, Melodi, the Tel Tsar and the Vault Guardian to collect four vault keys, then face the Angrezi Rani and bring the Kohinoor home. How do I unlock the bosses as fighters? Beat a boss in Operation Kohinoor and that boss becomes a fighter you can pick. The Fighters page introduces all of them. Which fighter is the strongest? None of them. Every fighter does the same damage, so the difference is speed, move timing and how well you block. Pick the one you enjoy. Problems An online match feels laggy. What can I do? Online matches connect your device straight to the other player's, so the connection between the two of you matters most. Play on the same Wi-Fi as your friend if you can, or on a strong connection, and close other apps that are using the internet. How do I turn the sound or music off? Use the 🎵 music and 🔊 sound buttons in the top corner. On a keyboard, M turns the music on or off and N mutes everything. Can I move the buttons on my phone? Yes. Open ⚙️ Settings → Controls → Customise to drag the stick and every button where your thumbs like them, resize them and make them more see-through. I found Sansad Showdown on another website. Is that yours? The official game is only at fightkaro.com. If you see it anywhere else, please tell us through the Contact page. How do I report a bug or suggest an idea? Write to us from the Contact page. For a bug, tell us what happened, which fighter and stage you were on, and your phone or browser. A screenshot helps a lot. About How to play Fighters Privacy Contact ← Play the game",
+  "title": "Questions & Answers · Sansad Showdown",
+  "url": "https://fightkaro.com/faq",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

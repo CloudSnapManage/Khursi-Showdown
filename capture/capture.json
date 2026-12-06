@@ -1,0 +1,677 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {},
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": [
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 0,
+        "w": 0
+      }
+    ]
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 3,
+        "value": "#120a06"
+      },
+      {
+        "count": 2,
+        "value": "#050302"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff26"
+      },
+      {
+        "count": 1,
+        "value": "#0a0400c7"
+      },
+      {
+        "count": 1,
+        "value": "#ffe3a038"
+      },
+      {
+        "count": 1,
+        "value": "#00000073"
+      },
+      {
+        "count": 1,
+        "value": "#1d120b"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 18,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "170px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "19px"
+      },
+      {
+        "count": 1,
+        "value": "34px"
+      },
+      {
+        "count": 1,
+        "value": "17.25px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 19,
+        "value": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Noto Sans\", Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif"
+      },
+      {
+        "count": 7,
+        "value": "Teko, \"Bebas Neue\", Impact, sans-serif"
+      },
+      {
+        "count": 2,
+        "value": "\"Bebas Neue\", Impact, sans-serif"
+      },
+      {
+        "count": 2,
+        "value": "\"Bebas Neue\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Noto Sans\", Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "660px"
+      },
+      {
+        "count": 1,
+        "value": "340px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 3,
+        "value": "4px"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      },
+      {
+        "count": 1,
+        "value": "50%"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "8px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.6) 0px 8px 30px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 184, 74, 0.55) 0px 0px 6px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 11,
+        "value": "7.5px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "2.25px"
+      },
+      {
+        "count": 4,
+        "value": "5px"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "-4px"
+      },
+      {
+        "count": 1,
+        "value": "10.2px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "6.9px"
+      },
+      {
+        "count": 1,
+        "value": "4px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 16,
+        "value": "#fff3dc"
+      },
+      {
+        "count": 4,
+        "value": "#ffd23f"
+      },
+      {
+        "count": 3,
+        "value": "#ffd6d0"
+      },
+      {
+        "count": 2,
+        "value": "#3a0a00"
+      },
+      {
+        "count": 2,
+        "value": "#00000000"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#ffe3a0"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "action": "",
+      "fields": [
+        {
+          "label": "Room code",
+          "name": "",
+          "placeholder": "CODE",
+          "required": false,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "button",
+          "type": "submit"
+        }
+      ],
+      "method": "get"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": ""
+    },
+    {
+      "level": 2,
+      "text": "ROTATE YOUR PHONE"
+    },
+    {
+      "level": 2,
+      "text": "SWIPE UP FOR FULL SCREEN"
+    },
+    {
+      "level": 1,
+      "text": "SANSAD SHOWDOWN"
+    },
+    {
+      "level": 1,
+      "text": "PLAY WITH A FRIEND"
+    },
+    {
+      "level": 1,
+      "text": "SELECT YOUR NETA"
+    },
+    {
+      "level": 2,
+      "text": "HOW TO PLAY"
+    },
+    {
+      "level": 1,
+      "text": "CHAI BREAK ☕"
+    },
+    {
+      "level": 2,
+      "text": "SATIRE NOTICE · व्यंग्य सूचना"
+    },
+    {
+      "level": 3,
+      "text": "व्यंग्य सूचना"
+    }
+  ],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 16,
+        "h1": 0,
+        "h2": 34,
+        "h3": 17
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [],
+      "page_h": 900,
+      "page_w": 768,
+      "type": {
+        "body": 16,
+        "h1": 0,
+        "h2": 34,
+        "h3": 17
+      },
+      "width": 768
+    },
+    {
+      "blocks": [],
+      "page_h": 900,
+      "page_w": 390,
+      "type": {
+        "body": 16,
+        "h1": 0,
+        "h2": 22,
+        "h3": 15
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://fightkaro.com/about.html",
+      "text": "About"
+    },
+    {
+      "href": "https://fightkaro.com/how-to-play.html",
+      "text": "How to play"
+    },
+    {
+      "href": "https://fightkaro.com/fighters.html",
+      "text": "Fighters"
+    },
+    {
+      "href": "https://fightkaro.com/faq.html",
+      "text": "FAQ"
+    },
+    {
+      "href": "https://fightkaro.com/privacy.html",
+      "text": "Privacy"
+    },
+    {
+      "href": "https://fightkaro.com/contact.html",
+      "text": "Contact"
+    },
+    {
+      "href": "https://www.instagram.com/shivmbuilds/",
+      "text": "@shivmbuilds"
+    },
+    {
+      "href": "mailto:shivmbuilds@gmail.com",
+      "text": "shivmbuilds@gmail.com"
+    },
+    {
+      "href": "mailto:shivmbuilds@gmail.com",
+      "text": "shivmbuilds@gmail.com"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 23,
+        "w": 112,
+        "x": 664,
+        "y": 592
+      },
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Loading neta assets…"
+    },
+    {
+      "background": "#00000073",
+      "box": {
+        "h": 44,
+        "w": 44,
+        "x": 1382,
+        "y": 12
+      },
+      "color": "#ffe3a0",
+      "depth": 2,
+      "font": "19px 400",
+      "id": "settings-btn",
+      "tag": "button",
+      "text": "⚙️"
+    },
+    {
+      "background": "#120a06",
+      "box": {
+        "h": 900,
+        "w": 1440,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#fff3dc",
+      "depth": 2,
+      "font": "15px 400",
+      "id": "legal",
+      "role": "alertdialog",
+      "tag": "div",
+      "text": "SATIRE NOTICE · व्यंग्य सूचना यह एक व्यंग्यात्मक खेल है। इसमें दिखाए गए पात्र, संवाद और घटनाएं मनोरंजन, हास्य और सामाजिक टिप्पणी के उद्देश्य से काल्पनिक एवं अतिरंजित रूप में प्रस्तुत किए गए हैं। इन्हे"
+    },
+    {
+      "box": {
+        "h": 49,
+        "w": 626,
+        "x": 407,
+        "y": 29
+      },
+      "color": "#ffd23f",
+      "depth": 4,
+      "font": "34px 400",
+      "id": "legal-title",
+      "tag": "h2",
+      "text": "SATIRE NOTICE · व्यंग्य सूचना"
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 605,
+        "x": 407,
+        "y": 88
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 600",
+      "tag": "p",
+      "text": "यह एक व्यंग्यात्मक खेल है। इसमें दिखाए गए पात्र, संवाद और घटनाएं मनोरंजन, हास्य और सामाजिक टिप्पणी के उद्देश्य से काल्पनिक एवं अतिरंजित रूप में प्रस्तुत किए गए हैं। इन्हें वास्तविक घटनाओं या तथ्यों के"
+    },
+    {
+      "box": {
+        "h": 87,
+        "w": 605,
+        "x": 407,
+        "y": 161
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "SANSAD SHOWDOWN / FIGHTKARO is a political satire and parody game created for entertainment, humour and social commentary. It is intended as an expression of creative freedom under Article 19(1)(a) of"
+    },
+    {
+      "box": {
+        "h": 294,
+        "w": 605,
+        "x": 407,
+        "y": 256
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "display": "block",
+      "font": "15px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 165,
+        "x": 425,
+        "y": 529
+      },
+      "color": "#ffd23f",
+      "depth": 7,
+      "font": "15px 400",
+      "href": "mailto:shivmbuilds@gmail.com",
+      "tag": "a",
+      "text": "shivmbuilds@gmail.com"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 605,
+        "x": 407,
+        "y": 557
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "By continuing, you acknowledge that this is a work of political satire and parody."
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 605,
+        "x": 407,
+        "y": 604
+      },
+      "color": "#ffd23f",
+      "depth": 5,
+      "font": "17.25px 700",
+      "tag": "h3",
+      "text": "व्यंग्य सूचना"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 605,
+        "x": 407,
+        "y": 636
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "यह खेल मनोरंजन और सामाजिक टिप्पणी के उद्देश्य से बनाया गया एक राजनीतिक व्यंग्य और पैरोडी है। इसमें दिखाए गए संवाद, परिस्थितियां और घटनाएं काल्पनिक एवं अतिरंजित हैं।"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 605,
+        "x": 407,
+        "y": 687
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "सभी पात्रों के चित्रण और संवाद व्यंग्यात्मक हैं। इन्हें वास्तविक तथ्य या आरोप न समझें। यह खेल किसी राजनीतिक दल, नेता या सरकारी संस्था से संबद्ध नहीं है।"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 605,
+        "x": 407,
+        "y": 738
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "इस खेल का उद्देश्य किसी भी प्रकार की नफरत फैलाना, किसी धर्म या समुदाय के साथ भेदभाव करना या किसी चुनाव को प्रभावित करना नहीं है।"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 605,
+        "x": 407,
+        "y": 789
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "इसमें काल्पनिक कार्टून हिंसा और अतिरंजित लड़ाई दिखाई गई है। कृपया इसकी नकल वास्तविक जीवन में न करें।"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 605,
+        "x": 407,
+        "y": 818
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "वास्तविक व्यक्तियों या घटनाओं से कोई भी समानता व्यंग्य के संदर्भ में है और इसे वास्तविक तथ्यों के रूप में न समझें।"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 605,
+        "x": 407,
+        "y": 869
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "शिकायत, आपत्ति या सामग्री हटाने के अनुरोध के लिए हमसे संपर्क करें: shivmbuilds@gmail.com"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 165,
+        "x": 782,
+        "y": 870
+      },
+      "color": "#ffd23f",
+      "depth": 6,
+      "font": "15px 400",
+      "href": "mailto:shivmbuilds@gmail.com",
+      "tag": "a",
+      "text": "shivmbuilds@gmail.com"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 605,
+        "x": 407,
+        "y": 898
+      },
+      "color": "#fff3dc",
+      "depth": 5,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "आगे बढ़ने का अर्थ है कि आप समझते हैं कि यह एक व्यंग्यात्मक खेल है।"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 340,
+        "x": 550,
+        "y": 827
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "24px 400",
+      "id": "legal-ok",
+      "tag": "button",
+      "text": "I UNDERSTAND · CONTINUE"
+    }
+  ],
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "text": "PRESS B FOR NIRMALA'S BUDGET! 📕 BUDGET B SKIP › SANSAD SHOWDOWN Loading neta assets… ⚙️ SATIRE NOTICE · व्यंग्य सूचना यह एक व्यंग्यात्मक खेल है। इसमें दिखाए गए पात्र, संवाद और घटनाएं मनोरंजन, हास्य और सामाजिक टिप्पणी के उद्देश्य से काल्पनिक एवं अतिरंजित रूप में प्रस्तुत किए गए हैं। इन्हें वास्तविक घटनाओं या तथ्यों के रूप में न लें। SANSAD SHOWDOWN / FIGHTKARO is a political satire and parody game created for entertainment, humour and social commentary. It is intended as an expression of creative freedom under Article 19(1)(a) of the Constitution of India, subject to applicable laws. All fictional dialogues, scenarios and headlines are satirical interpretations. They are not intended to represent factual statements or allegations. This game is independently created and is not affiliated with, endorsed, sponsored by or connected to any political leader, political party, government body or news organisation. The game does not intend to promote hatred, discriminate against any religion or community, or influence any election. The game contains fictional cartoon-style fighting and exaggerated violence. Please do not imitate it in real life. Any resemblance to real persons or events is used in a satirical context and should not be interpreted as a factual representation. For complaints, concerns or removal requests, please contact: shivmbuilds@gmail.com By continuing, you acknowledge that this is a work of political satire and parody. व्यंग्य सूचना यह खेल मनोरंजन और सामाजिक टिप्पणी के उद्देश्य से बनाया गया एक राजनीतिक व्यंग्य और पैरोडी है। इसमें दिखाए गए संवाद, परिस्थितियां और घटनाएं काल्पनिक एवं अतिरंजित हैं। सभी पात्रों के चित्रण और संवाद व्यंग्यात्मक हैं। इन्हें वास्तविक तथ्य या आरोप न समझें। यह खेल किसी राजनीतिक दल, नेता या सरकारी संस्था से संबद्ध नहीं है। इस खेल का उद्देश्य किसी भी प्रकार की नफरत फैलाना, किसी धर्म या समुदाय के साथ भेदभाव करना या किसी चुनाव को प्रभावित करना नहीं है। इसमें काल्पनिक कार्टून हिंसा और अतिरंजित लड़ाई दिखाई गई है। कृपया इसकी नकल वास्तविक जीवन में न करें। वास्तविक व्यक्तियों या घटनाओं से कोई भी समानता व्यंग्य के संदर्भ में है और इसे वास्तविक तथ्यों के रूप में न समझें। शिकायत, आपत्ति या सामग्री हटाने के अनुरोध के लिए हमसे संपर्क करें: shivmbuilds@gmail.com आगे बढ़ने का अर्थ है कि आप समझते हैं कि यह एक व्यंग्यात्मक खेल है। I UNDERSTAND · CONTINUE",
+  "title": "Sansad Showdown — Political Satire Fighter",
+  "url": "https://fightkaro.com/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

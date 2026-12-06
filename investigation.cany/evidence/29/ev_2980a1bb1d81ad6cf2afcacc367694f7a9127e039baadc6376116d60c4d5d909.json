@@ -1,0 +1,57 @@
+{
+  "id": "ev_2980a1bb1d81ad6cf2afcacc367694f7a9127e039baadc6376116d60c4d5d909",
+  "subject": {
+    "kind": "website",
+    "name": "https://fightkaro.com/about"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://fightkaro.com/about",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/143.0.7499.192",
+    "facts": {
+      "forms": 0,
+      "height": 1871,
+      "images": 0,
+      "lang": "en",
+      "links": 7,
+      "ready": "complete",
+      "title": "About · Sansad Showdown",
+      "url": "https://fightkaro.com/about",
+      "width": 1425
+    },
+    "health": null,
+    "title": "About · Sansad Showdown",
+    "url": "https://fightkaro.com/about"
+  },
+  "summary": "Opened https://fightkaro.com/about: \"About · Sansad Showdown\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "macos-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://fightkaro.com/about"
+    }
+  ],
+  "links": []
+}

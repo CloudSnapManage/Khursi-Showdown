@@ -1,0 +1,13 @@
+{
+  "id": "unk_1c52d791522c12a9",
+  "revision": 1,
+  "question": "What does the original game menu and character-select screen look like behind the mandatory satire notice?",
+  "severity": "medium",
+  "domain": "general",
+  "status": "open",
+  "probes": [
+    "Capture the home page after dismissing the satire notice at 1440 and 390."
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}
