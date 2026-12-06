@@ -1,0 +1,10 @@
+{
+  "name": "sansad-showdown-nepal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sansad Showdown: Nepal — an original political-satire fighting game for the browser.",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "python3 tests/test_engine.py"
+  }
+}

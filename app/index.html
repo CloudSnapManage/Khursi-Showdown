@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120a06">
+<meta name="description" content="Sansad Showdown: Nepal — a free, original political-satire fighting game in your browser. Eight fictional netas, SHAKTI supers, three Himalayan stages, CPU or local two-player.">
+<title>Sansad Showdown: Nepal — Political Satire Fighter</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="game-body">
+<div id="app">
+  <div class="ticker" aria-label="News ticker">
+    <span class="tag">Live · Himalaya</span>
+    <div class="rail"><div class="rail-inner" id="tickerRail">
+      <span><b>BREAKING:</b> Parliament adjourned after a chair moved on its own.</span>
+      <span><b>WEATHER:</b> Strong gusts expected over Phewa Lake; hold on to your topi.</span>
+      <span><b>ECONOMY:</b> Coalition value rises and falls with the tea break.</span>
+      <span><b>SPORT:</b> Local neta wins by unanimous decision over a microphone.</span>
+      <span><b>TRAFFIC:</b> Maitighar roundabout now a roundabout within a roundabout.</span>
+      <span><b>PRESS B FOR THE BUDGET!</b> 📕 BUDGET IS LOADING · SKIP ›</span>
+    </div></div>
+    <button class="skip" id="tickerSkip" type="button" aria-label="Skip the headline ticker">SKIP ›</button>
+  </div>
+
+  <div class="stage-wrap">
+    <div class="stage-frame" id="stageFrame">
+      <canvas id="game" width="1280" height="720" tabindex="0" aria-label="Sansad Showdown: Nepal fight arena">Your browser needs canvas to run Sansad Showdown: Nepal.</canvas>
+
+      <div class="util" aria-label="Quick controls">
+        <button id="muteBtn" type="button" aria-label="Mute sound" aria-pressed="false" title="Mute (M)">🔊</button>
+        <button id="fsBtn" type="button" aria-label="Enter full screen" title="Full screen (F)">⛶</button>
+        <button id="settingsBtn" type="button" aria-label="Open settings" title="Settings">⚙️</button>
+      </div>
+
+      <!-- TITLE -->
+      <section class="screen home-screen open" id="homeScreen" aria-labelledby="homeTitle">
+        <div class="home-inner">
+          <span class="kicker">Kathmandu · 8 netas · 3 stages</span>
+          <div class="title-stack">
+            <h1 class="game-title" id="homeTitle">Sansad Showdown<span class="nepal">Nepal</span></h1>
+          </div>
+          <div class="title-rule">The floor is yours</div>
+          <p class="tagline">A cartoon political-satire fighter. Invented netas, real chaos. 99 seconds. Best of three.</p>
+          <div class="home-buttons">
+            <button class="btn primary wide" type="button" data-mode="cpu">▶ Play vs CPU</button>
+            <button class="btn" type="button" data-mode="local">👥 Play with a friend</button>
+            <button class="btn ghost" type="button" id="homeHelp">How to play</button>
+            <button class="btn ghost" type="button" id="homeChai">Chai break ☕</button>
+          </div>
+          <div class="home-badge">Satire, not politics <b>·</b> fictional netas <b>·</b> no accounts</div>
+          <div class="home-links">
+            <a href="about.html">About</a>
+            <a href="how-to-play.html">How to play</a>
+            <a href="fighters.html">Fighters</a>
+            <a href="faq.html">FAQ</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <p class="home-note">Press <b>Enter</b> to start. Keyboard: A/D move · W jump · S crouch · J punch · K kick · L grab · U parry · I SHAKTI. Every fighter, party and headline here is invented.</p>
+        </div>
+      </section>
+
+      <!-- CHARACTER SELECT -->
+      <section class="screen subscreen roster-screen" id="rosterScreen" aria-labelledby="rosterTitle">
+        <div class="sub-inner">
+          <div class="sub-head">
+            <div>
+              <h2 id="rosterTitle">Select your neta</h2>
+              <p id="rosterHelp">Pick a fighter for player one, then player two. Three colour variants each.</p>
+            </div>
+            <div class="sub-actions">
+              <button class="btn small ghost" type="button" id="rosterBack">← Back</button>
+              <button class="btn small ghost" type="button" id="rosterRandom">🎲 Random</button>
+            </div>
+          </div>
+
+          <div class="slot-row" aria-live="polite">
+            <div class="slot p1" id="slot1">
+              <div class="side"><span>1</span></div>
+              <div class="portrait" id="slot1Portrait"></div>
+              <div class="meta">
+                <div class="who">Player one</div>
+                <div class="name" id="slot1Name">Choose a neta</div>
+                <div class="team" id="slot1Team">Team —</div>
+              </div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="slot p2" id="slot2">
+              <div class="side"><span>2</span></div>
+              <div class="portrait" id="slot2Portrait"></div>
+              <div class="meta">
+                <div class="who" id="slot2Who">Player two</div>
+                <div class="name" id="slot2Name">Choose a neta</div>
+                <div class="team" id="slot2Team">Team —</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="roster-grid" id="rosterGrid" role="listbox" aria-label="Fighters"></div>
+
+          <div class="roster-controls">
+            <div class="difficulty" id="difficultyWrap">
+              <label for="difficultySeg">CPU difficulty</label>
+              <div class="seg" id="difficultySeg" role="group" aria-label="CPU difficulty">
+                <button type="button" data-diff="easy" aria-pressed="false">Easy</button>
+                <button type="button" data-diff="normal" aria-pressed="true">Normal</button>
+                <button type="button" data-diff="hard" aria-pressed="false">Hard</button>
+              </div>
+              <span class="hint">Applies to the computer's fighter</span>
+            </div>
+            <div class="sub-actions">
+              <span class="hint" id="pickHint">Now choosing: player two</span>
+              <button class="btn primary" type="button" id="toStages" disabled>Choose stage →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE SELECT -->
+      <section class="screen subscreen stage-screen" id="stageScreen" aria-labelledby="stageTitle">
+        <div class="sub-inner">
+          <div class="sub-head">
+            <div>
+              <h2 id="stageTitle">Pick the battleground</h2>
+              <p>Each stage has one mild, telegraphed hazard. You can switch hazards off in Settings.</p>
+            </div>
+            <div class="sub-actions">
+              <button class="btn small ghost" type="button" id="stageBack">← Back</button>
+            </div>
+          </div>
+          <div class="stage-grid" id="stageGrid" role="listbox" aria-label="Stages"></div>
+          <div class="stage-options">
+            <label class="toggle"><input type="checkbox" id="hazardToggle" checked> Stage hazards</label>
+            <label class="toggle"><input type="checkbox" id="reducedToggle"> Reduced motion</label>
+            <span class="hint" id="stageHint">Hazards are dodgeable and never cause gore.</span>
+          </div>
+          <div class="roster-controls">
+            <div class="hint" id="matchupLine">Satta Saab vs Andolan Anna · best of 3</div>
+            <button class="btn primary wide" type="button" id="startFight">Fight! →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VS SPLASH -->
+      <div class="vs-overlay" id="vsOverlay" aria-hidden="true">
+        <div class="vs-burst"></div>
+        <div class="vs-cards">
+          <div class="vs-fighter p1" id="vsFighter1"><canvas width="360" height="360"></canvas><div class="n"></div><div class="t"></div></div>
+          <div class="vs-mark">VS</div>
+          <div class="vs-fighter p2" id="vsFighter2"><canvas width="360" height="360"></canvas><div class="n"></div><div class="t"></div></div>
+        </div>
+        <div class="vs-stage" id="vsStage">Sansad Bhawan · best of 3</div>
+      </div>
+
+      <!-- NEWSPAPER RESULT -->
+      <section class="screen newspaper-screen" id="resultScreen" aria-labelledby="paperTitle">
+        <div class="paper-wrap">
+          <article class="paper">
+            <div class="paper-top"><span>Late city edition</span><span>Kathmandu · 50 paisa</span></div>
+            <h1 id="paperTitle">The Himalayan Herald</h1>
+            <div class="paper-sub">Satire · Politics · Sport · Weather · Cartoons</div>
+            <div class="dateline"><span id="paperDate">Sunday, December 6</span><span id="paperEdition">Vol. 8 · No. 99</span></div>
+            <h2 class="headline" id="paperHeadline">COALITION COLLAPSES AFTER ONE ROUND</h2>
+            <p class="deck" id="paperDeck">A night of high drama at Sansad Bhawan ends with a chair, a microphone and a very long speech.</p>
+            <div class="paper-grid">
+              <div>
+                <figure class="paper-photo" style="margin:0"><canvas id="paperPhoto" width="800" height="500"></canvas><figcaption class="paper-cap" id="paperCaption">The winner addresses the press, briefly.</figcaption></figure>
+                <div class="score-strip"><span id="paperScore">2 – 0</span><span class="pips" id="paperPips">● ●</span></div>
+              </div>
+              <div class="paper-body">
+                <p id="paperLead">KATHMANDU — The ring at Parliament was barely standing when the final bell rang on Sunday evening, and the only thing left in the budget was confetti.</p>
+                <p id="paperBody">The bout was decided by a combination of clean jabs, one spectacular SHAKTI special and an argument about who had actually won the previous round. Officials from the fictional Election Commission said turnout was excellent and the tea was hot.</p>
+                <div class="paper-aside">
+                  <h2>Match stats</h2>
+                  <div id="paperStats"></div>
+                </div>
+              </div>
+            </div>
+            <div class="paper-buttons">
+              <button class="btn primary" type="button" id="rematchBtn">Rematch</button>
+              <button class="btn" type="button" id="changeBtn">Change fighters</button>
+              <button class="btn ghost" type="button" id="homeBtn">Title screen</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TOUCH CONTROLS -->
+      <div class="touch-controls" id="touchControls" aria-label="Touch controls">
+        <div class="touch-left">
+          <button class="tbtn dir up" type="button" data-touch="up" aria-label="Jump">▲</button>
+          <button class="tbtn dir left" type="button" data-touch="left" aria-label="Move left">◀</button>
+          <button class="tbtn dir right" type="button" data-touch="right" aria-label="Move right">▶</button>
+          <button class="tbtn dir down" type="button" data-touch="down" aria-label="Crouch">▼</button>
+        </div>
+        <div class="touch-right">
+          <button class="tbtn act light" type="button" data-touch="light" aria-label="Punch">Punch</button>
+          <button class="tbtn act heavy" type="button" data-touch="heavy" aria-label="Kick">Kick</button>
+          <button class="tbtn act throw" type="button" data-touch="throw" aria-label="Grab">Grab</button>
+          <button class="tbtn act parry" type="button" data-touch="parry" aria-label="Parry">Parry</button>
+          <button class="tbtn super" type="button" data-touch="super" aria-label="SHAKTI special" id="touchSuper">SHAKTI</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAUSE -->
+<div class="modal" id="pauseModal" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
+  <div class="modal-card">
+    <div class="modal-head"><h2 id="pauseTitle">Chai break</h2><button class="x" type="button" data-close="pause" aria-label="Resume fight">✕</button></div>
+    <div class="modal-body">
+      <p>The match is paused. Take a sip. The other neta will wait, mostly.</p>
+      <div class="modal-actions">
+        <button class="btn primary" type="button" id="resumeBtn">Resume</button>
+        <button class="btn" type="button" id="pauseSettings">Settings</button>
+        <button class="btn" type="button" id="pauseHelp">Controls</button>
+        <button class="btn ghost" type="button" id="quitBtn">Quit to title</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SETTINGS -->
+<div class="modal" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="modal-card wide">
+    <div class="modal-head"><h2 id="settingsTitle">Settings</h2><button class="x" type="button" data-close="settings" aria-label="Close settings">✕</button></div>
+    <div class="settings-tabs" role="tablist" aria-label="Settings sections">
+      <button type="button" role="tab" aria-selected="true" data-tab="game">Game</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="controls">Controls</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="audio">Audio</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="access">Access</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="about">About</button>
+    </div>
+    <div class="modal-body">
+      <div class="panel active" data-panel="game" role="tabpanel">
+        <div class="field"><div class="label">Stage hazards<span class="sub">Swinging mics, falling chairs, traffic and wind</span></div><label class="toggle"><input type="checkbox" id="setHazards" checked> On</label></div>
+        <div class="field"><div class="label">Default CPU difficulty<span class="sub">Easy, normal or hard. You can change it on the select screen.</span></div><select id="setDifficulty"><option value="easy">Easy</option><option value="normal">Normal</option><option value="hard">Hard</option></select></div>
+        <div class="field"><div class="label">Hitbox debug overlay<span class="sub">Show AABB boxes while fighting · F3</span></div><label class="toggle"><input type="checkbox" id="setDebug"> On</label></div>
+        <div class="field"><div class="label">Satire notice<span class="sub">Read the parody and not-real-persons notice again</span></div><button class="btn small ghost" type="button" id="reopenLegal">Show notice</button></div>
+        <div class="field"><div class="label">Reset progress<span class="sub">Clears settings, records and unlocked colour variants on this device</span></div><button class="btn small ghost" type="button" id="resetSave">Reset</button></div>
+        <div class="caution"><b>Keep it clean room.</b> This is an original parody. Study how a reference page looks and feels — “just look inside” — never copy its code, artwork, character names or sounds.</div>
+        <div class="caution"><b>About real people.</b> The roster uses broad archetypes, not real politicians. If you ever add a real name, face or party logo, make sure you own or have permission for the image and keep the satire disclaimer prominent. Craft Anything cannot copy real logos, photos or text without your confirmation.</div>
+      </div>
+      <div class="panel" data-panel="controls" role="tabpanel">
+        <p>Click a key, then press the key you want. Player one is on the left of the keyboard; player two uses the arrows and number row. Touch actions are fixed to the on-screen buttons.</p>
+        <div class="keybind-list" id="keybindList"></div>
+        <div class="modal-actions"><button class="btn small ghost" type="button" id="resetKeys">Reset keys</button></div>
+      </div>
+      <div class="panel" data-panel="audio" role="tabpanel">
+        <div class="field"><div class="label">Music volume<span class="sub">A small procedural newsroom loop</span></div><div><input type="range" id="musicVol" min="0" max="100" value="35" aria-label="Music volume"><span class="value" id="musicVal">35</span></div></div>
+        <div class="field"><div class="label">Sound effects<span class="sub">Punches, parries, crowd, SHAKTI</span></div><div><input type="range" id="sfxVol" min="0" max="100" value="70" aria-label="Sound effects volume"><span class="value" id="sfxVal">70</span></div></div>
+        <div class="field"><div class="label">Mute everything<span class="sub">Also available with M or the speaker button</span></div><label class="toggle"><input type="checkbox" id="setMute"> Muted</label></div>
+      </div>
+      <div class="panel" data-panel="access" role="tabpanel">
+        <div class="field"><div class="label">Reduced motion<span class="sub">Less shake, fewer flashes and particles</span></div><label class="toggle"><input type="checkbox" id="setReduced"> On</label></div>
+        <div class="field"><div class="label">Colourblind-safe team markers<span class="sub">Adds circle and diamond shapes plus P1/P2 labels</span></div><label class="toggle"><input type="checkbox" id="setMarkers" checked> On</label></div>
+        <div class="field"><div class="label">Larger touch buttons<span class="sub">Bigger d-pad and action circles on phones</span></div><label class="toggle"><input type="checkbox" id="setTouchBig"> On</label></div>
+        <div class="field"><div class="label">Touch button opacity<span class="sub">Lower makes them more see-through</span></div><div><input type="range" id="touchOpacity" min="30" max="100" value="62" aria-label="Touch button opacity"><span class="value" id="touchVal">62</span></div></div>
+      </div>
+      <div class="panel" data-panel="about" role="tabpanel">
+        <p><strong>Sansad Showdown: Nepal</strong> is an original browser fighting game made as political satire and parody. Every fighter, party, move, headline and stage is invented. It is not affiliated with any real political leader, party, government body or news organisation.</p>
+        <p>The game is dependency-free: vanilla JavaScript, canvas vector art and WebAudio synthesised sound. No external assets are loaded.</p>
+        <div class="caution"><b>Satire, not facts.</b> Nothing in the game should be read as a factual claim or allegation about a real person. If a real person or image is ever used, permission and prominent disclaimers are required.</div>
+        <div class="modal-actions"><button class="btn small ghost" type="button" id="aboutLegal">Open satire notice</button><a class="btn small ghost" href="faq.html">FAQ</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTROLS / HELP -->
+<div class="modal" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+  <div class="modal-card">
+    <div class="modal-head"><h2 id="helpTitle">How to play</h2><button class="x" type="button" data-close="help" aria-label="Close help">✕</button></div>
+    <div class="modal-body">
+      <h3>Move and guard</h3>
+      <p><kbd>A</kbd>/<kbd>D</kbd> move · <kbd>W</kbd> jump · <kbd>S</kbd> crouch. Hold away from your opponent to block. Tap <kbd>U</kbd> just before a hit for a 3-frame parry.</p>
+      <h3>Attack</h3>
+      <p><kbd>J</kbd> light · <kbd>K</kbd> heavy · <kbd>L</kbd> throw · <kbd>I</kbd> SHAKTI when the meter is full. Down + heavy is a sweep; forward + heavy launches.</p>
+      <h3>Player two</h3>
+      <p>Arrow keys move. <kbd>1</kbd> light · <kbd>2</kbd> heavy · <kbd>3</kbd> throw · <kbd>4</kbd> parry · <kbd>5</kbd> SHAKTI.</p>
+      <h3>Pause and sound</h3>
+      <p><kbd>Esc</kbd> or <kbd>P</kbd> pause · <kbd>M</kbd> mute · <kbd>F</kbd> full screen · <kbd>F3</kbd> hitboxes.</p>
+      <div class="modal-actions"><button class="btn primary" type="button" data-close="help">Got it</button><a class="btn ghost" href="how-to-play.html">Full guide</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAI BREAK -->
+<div class="modal" id="chaiModal" role="dialog" aria-modal="true" aria-labelledby="chaiTitle">
+  <div class="modal-card">
+    <div class="modal-head"><h2 id="chaiTitle">Chai break ☕</h2><button class="x" type="button" data-close="chai" aria-label="Close chai break">✕</button></div>
+    <div class="modal-body">
+      <p>The kettle is on. While it boils, here are three things every neta knows:</p>
+      <ul>
+        <li><strong>Never trust a chair.</strong> It may be yours today and someone else's after the tea break.</li>
+        <li><strong>The microphone is always on.</strong> Especially the one swinging from the ceiling.</li>
+        <li><strong>Every coalition has a timer.</strong> Ours is 99 seconds, visible at the top of the screen.</li>
+      </ul>
+      <p>Chai Break training is available from the title screen. No timer, no loser, all moves.</p>
+      <div class="modal-actions"><button class="btn primary" type="button" data-close="chai">Back to the kettle</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ROTATE HINT -->
+<div class="rotate-hint" id="rotateHint" role="dialog" aria-label="Rotate your phone">
+  <div class="phone" aria-hidden="true"></div>
+  <h2>Rotate your phone</h2>
+  <p>Swipe up for full screen · play in landscape</p>
+  <button class="btn ghost" type="button" id="rotateDismiss">Play in portrait</button>
+</div>
+
+<!-- SATIRE NOTICE -->
+<div id="legal" role="alertdialog" aria-modal="true" aria-labelledby="legalTitle">
+  <div class="legal-card">
+    <div class="legal-meta"><span>Public notice</span><span>Parody / व्यंग्य</span></div>
+    <h2 id="legalTitle">Satire Notice · व्यंग्य सूचना</h2>
+    <p class="lead ne">यो एक व्यंग्यात्मक खेल हो। यसमा देखाइएका पात्र, संवाद र घटनाहरू मनोरञ्जन, हास्य र सामाजिक टिप्पणीका लागि काल्पनिक र अतिरञ्जित रूपमा प्रस्तुत गरिएका छन्। यिनलाई वास्तविक घटना वा तथ्यको रूपमा नलिनुहोस्।</p>
+    <p><strong>SANSAD SHOWDOWN: NEPAL</strong> is a political satire and parody game created for entertainment, humour and social commentary. It is an expression of creative freedom, subject to applicable laws. All fictional dialogues, scenarios and headlines are satirical interpretations, not statements of fact or allegations.</p>
+    <ul>
+      <li>Every fighter, party, move and headline is invented. The game is not affiliated with, endorsed by, sponsored by or connected to any real political leader, party, government body, news organisation or platform.</li>
+      <li>The game does not intend to promote hatred, discriminate against any religion, community, caste or region, or influence any election.</li>
+      <li>It contains fictional cartoon-style fighting, mild stage hazards and exaggerated violence. There is no gore. Please do not imitate it in real life.</li>
+      <li>Any resemblance to real persons, places or events is used in a satirical, fictional context and must not be read as a factual representation.</li>
+      <li>For complaints, corrections, concerns or removal requests, contact the satire desk at <a href="mailto:desk@himalayanherald.example">desk@himalayanherald.example</a>.</li>
+      <li>If real names, faces, logos or photographs are ever added, the project must own or have permission for them and keep this notice prominent.</li>
+    </ul>
+    <p>By continuing, you acknowledge that this is a work of political satire and parody, and that all eight netas are fictional.</p>
+    <hr>
+    <h3>व्यंग्य सूचना</h3>
+    <p>यो खेल मनोरञ्जन र सामाजिक टिप्पणीका उद्देश्यले बनाइएको राजनीतिक व्यंग्य र प्यारोडी हो। यसमा देखाइएका संवाद, परिस्थिति र घटनाहरू काल्पनिक र अतिरञ्जित छन्।</p>
+    <p>सबै पात्र, दल, चाल र समाचार शीर्षक काल्पनिक हुन्। यिनलाई वास्तविक तथ्य वा आरोप नसम्झनुहोस्। यो खेल कुनै राजनीतिक दल, नेता, सरकारी निकाय वा समाचार संस्थासँग सम्बन्धित छैन।</p>
+    <p>यस खेलको उद्देश्य कुनै पनि प्रकारको घृणा फैलाउनु, कुनै धर्म वा समुदायसँग भेदभाव गर्नु वा कुनै निर्वाचनलाई प्रभावित गर्नु होइन। यसमा काल्पनिक कार्टुन हिंसा र अतिरञ्जित लडाइँ देखाइएको छ; यसको नक्कल वास्तविक जीवनमा नगर्नुहोस्।</p>
+    <p>वास्तविक व्यक्ति वा घटनासँगको कुनै पनि समानता व्यंग्यको सन्दर्भमा मात्र हो। शिकायत, आपत्ति वा सामग्री हटाउने अनुरोधका लागि हामीलाई सम्पर्क गर्नुहोस्: <a href="mailto:desk@himalayanherald.example">desk@himalayanherald.example</a>।</p>
+    <p>अगाडि बढ्नुको अर्थ तपाईं यो व्यंग्यात्मक खेल हो भनी बुझ्नुहुन्छ।</p>
+    <div class="legal-actions"><button class="understand" id="legalOk" type="button">I understand · continue</button></div>
+  </div>
+</div>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
