@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/arena_definition.gd" id="1_arena"]
+[ext_resource type="Texture2D" path="res://arenas/maitighar/background.png" id="2_background"]
+
+[resource]
+script = ExtResource("1_arena")
+id = &"maitighar"
+display_name = "Maitighar Mandala"
+description = "A Kathmandu crossroads lined with flags, banners, and an afternoon crowd."
+sort_order = 1
+background = ExtResource("2_background")
+floor_y = 612.0

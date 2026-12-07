@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/move_definition.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = &"super"
+display_name = "People's War Rush"
+animation = &"super"
+sound = &"super"
+startup_frames = 11
+active_frames = 10
+recovery_frames = 25
+damage = 223.0
+reach = 112.0
+hit_bottom = 10.0
+hit_top = 148.0
+hitstun_frames = 32
+blockstun_frames = 17
+knockback = 350.0
+launch_speed = 155.0
+meter_gain = 0.0
+meter_cost = 100.0
+chip_scale = 1.25
+lunge_speed = 570.0

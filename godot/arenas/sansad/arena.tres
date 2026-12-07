@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/arena_definition.gd" id="1_arena"]
+[ext_resource type="Texture2D" path="res://arenas/sansad/background.png" id="2_background"]
+
+[resource]
+script = ExtResource("1_arena")
+id = &"sansad"
+display_name = "Sansad Bhawan"
+description = "The parliament floor in New Baneshwor, between the red benches and the microphones."
+sort_order = 0
+background = ExtResource("2_background")
+floor_y = 612.0

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/move_definition.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = &"kick"
+display_name = "Pothole Kick"
+animation = &"kick"
+sound = &"kick"
+startup_frames = 8
+active_frames = 4
+recovery_frames = 16
+damage = 78.0
+reach = 113.0
+hit_bottom = 59.0
+hit_top = 113.0
+hitstun_frames = 19
+blockstun_frames = 13
+knockback = 241.0
+meter_gain = 12.0
+lunge_speed = 40.0
