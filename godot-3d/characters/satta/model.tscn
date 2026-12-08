@@ -1,0 +1,807 @@
+[gd_scene load_steps=28 format=4]
+
+[ext_resource type="Script" path="res://presentation/humanoid_model_3d.gd" id="1_ntt1l"]
+[ext_resource type="AnimationLibrary" path="res://presentation/animations/fighter_animations.tres" id="2_animations"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fob6g"]
+resource_local_to_scene = true
+resource_name = "Outfit"
+albedo_color = Color(0.14117648, 0.19607843, 0.2901961, 1)
+roughness = 0.7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5k4ps"]
+resource_local_to_scene = true
+resource_name = "Trim"
+albedo_color = Color(0.9137255, 0.29411766, 0.23529412, 1)
+roughness = 0.7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lqo71"]
+resource_local_to_scene = true
+resource_name = "Accent"
+albedo_color = Color(1, 0.8235294, 0.24705882, 1)
+metallic = 0.16
+roughness = 0.43
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vmooh"]
+resource_name = "Skin"
+albedo_color = Color(0.77254903, 0.54509807, 0.35686275, 1)
+roughness = 0.73
+
+[sub_resource type="SphereMesh" id="SphereMesh_7tejp"]
+resource_name = "Rounded Form"
+radial_segments = 16
+rings = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gohyq"]
+resource_name = "Hair"
+albedo_color = Color(0.22745098, 0.16470589, 0.1254902, 1)
+roughness = 0.74
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gnctc"]
+resource_name = "Warm Skin Shade"
+albedo_color = Color(0.61960787, 0.43529412, 0.28627452, 1)
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dcl5y"]
+resource_name = "Ivory"
+albedo_color = Color(1, 0.9529412, 0.87058824, 1)
+roughness = 0.53
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ythhw"]
+resource_name = "Iris"
+albedo_color = Color(0.4627451, 0.2784314, 0.17254902, 1)
+roughness = 0.4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vvnc"]
+resource_name = "Pupil and Lip Outline"
+albedo_color = Color(0.12941177, 0.08235294, 0.105882354, 1)
+roughness = 0.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nniyr"]
+resource_name = "Leather and Hardware"
+albedo_color = Color(0.13725491, 0.12156863, 0.15294118, 1)
+roughness = 0.64
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kwka8"]
+resource_name = "Round Trim"
+height = 1.0
+radial_segments = 10
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qkdv1"]
+resource_name = "Dhaka Fabric"
+albedo_color = Color(0.87058824, 0.83137256, 0.7607843, 1)
+roughness = 0.95
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8b6sn"]
+_surfaces = [{
+"aabb": AABB(-0.156, 0.269, -0.141, 0.312, 0.157, 0.282),
+"format": 34359742471,
+"index_count": 480,
+"index_data": PackedByteArray("AAAQAAEAAQAQABEAAQARAAIAAgARABIAAgASAAMAAwASABMAAwATAAQABAATABQABAAUAAUABQAUABUABQAVAAYABgAVABYABgAWAAcABwAWABcABwAXAAgACAAXABgACAAYAAkACQAYABkACQAZAAoACgAZABoACgAaAAsACwAaABsACwAbAAwADAAbABwADAAcAA0ADQAcAB0ADQAdAA4ADgAdAB4ADgAeAA8ADwAeAB8ADwAfAAAAAAAfABAAEAAgABEAEQAgACEAEQAhABIAEgAhACIAEgAiABMAEwAiACMAEwAjABQAFAAjACQAFAAkABUAFQAkACUAFQAlABYAFgAlACYAFgAmABcAFwAmACcAFwAnABgAGAAnACgAGAAoABkAGQAoACkAGQApABoAGgApACoAGgAqABsAGwAqACsAGwArABwAHAArACwAHAAsAB0AHQAsAC0AHQAtAB4AHgAtAC4AHgAuAB8AHwAuAC8AHwAvABAAEAAvACAAIAAwACEAIQAwADEAIQAxACIAIgAxADIAIgAyACMAIwAyADMAIwAzACQAJAAzADQAJAA0ACUAJQA0ADUAJQA1ACYAJgA1ADYAJgA2ACcAJwA2ADcAJwA3ACgAKAA3ADgAKAA4ACkAKQA4ADkAKQA5ACoAKgA5ADoAKgA6ACsAKwA6ADsAKwA7ACwALAA7ADwALAA8AC0ALQA8AD0ALQA9AC4ALgA9AD4ALgA+AC8ALwA+AD8ALwA/ACAAIAA/ADAAMABAADEAMQBAAEEAMQBBADIAMgBBAEIAMgBCADMAMwBCAEMAMwBDADQANABDAEQANABEADUANQBEAEUANQBFADYANgBFAEYANgBGADcANwBGAEcANwBHADgAOABHAEgAOABIADkAOQBIAEkAOQBJADoAOgBJAEoAOgBKADsAOwBKAEsAOwBLADwAPABLAEwAPABMAD0APQBMAE0APQBNAD4APgBNAE4APgBOAD8APwBOAE8APwBPADAAMABPAEAAUABRAFIAUABSAFMAUABTAFQAUABUAFUAUABVAFYAUABWAFcAUABXAFgAUABYAFkAUABZAFoAUABaAFsAUABbAFwAUABcAF0AUABdAF4AUABeAF8AUABfAGAAUABgAFEAYQBjAGIAYQBkAGMAYQBlAGQAYQBmAGUAYQBnAGYAYQBoAGcAYQBpAGgAYQBqAGkAYQBrAGoAYQBsAGsAYQBtAGwAYQBuAG0AYQBvAG4AYQBwAG8AYQBxAHAAYQBiAHEA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 114,
+"vertex_data": PackedByteArray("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Ed3A0pa7rKl22z/m/7AthJ/U//8aSHeJiCQ/5idDUpPtIsDSN0eLn2slAMFNVEmqay1qrRhr/qwAQWqlG4VlqMFS7KIpjvmiP2aIpESFOJn/f0/eySl/ulyL/tc5IQ3BFJTy1kUnQsdgmjXa+yiYy3meheE6JS3OyKWd5aIb3M8Lqenr8xCu0f+novRNAnfQrqH///8KGqv/V6L0+BINqvNW6eslGBWsNlqd5Xkc3q+FYYXhOiXQsZ5lNdrmLLCy6mvy1uMw47OidP7XHzAytv9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_p3rck"]
+_surfaces = [{
+"aabb": AABB(-0.156, 0.271, -0.143, 0.312, 0.01699999, 0.286),
+"format": 34359742471,
+"index_count": 192,
+"index_data": PackedByteArray("AAAQAAEAAQAQABEAAQARAAIAAgARABIAAgASAAMAAwASABMAAwATAAQABAATABQABAAUAAUABQAUABUABQAVAAYABgAVABYABgAWAAcABwAWABcABwAXAAgACAAXABgACAAYAAkACQAYABkACQAZAAoACgAZABoACgAaAAsACwAaABsACwAbAAwADAAbABwADAAcAA0ADQAcAB0ADQAdAA4ADgAdAB4ADgAeAA8ADwAeAB8ADwAfAAAAAAAfABAAIAAhACIAIAAiACMAIAAjACQAIAAkACUAIAAlACYAIAAmACcAIAAnACgAIAAoACkAIAApACoAIAAqACsAIAArACwAIAAsAC0AIAAtAC4AIAAuAC8AIAAvADAAIAAwACEAMQAzADIAMQA0ADMAMQA1ADQAMQA2ADUAMQA3ADYAMQA4ADcAMQA5ADgAMQA6ADkAMQA7ADoAMQA8ADsAMQA9ADwAMQA+AD0AMQA/AD4AMQBAAD8AMQBBAEAAMQAyAEEA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 66,
+"vertex_data": PackedByteArray("AAAAAIPAij4pXA8+t9JvPYPAij6HcgQ+UpHdPYPAij7dvco9/b4QPoPAij4scls9CKwcPoPAij6eIh4j/b4QPoPAij4sclu9UpHdPYPAij7dvcq9t9JvPYPAij6HcgS+t9GsI4PAij4pXA++t9JvvYPAij6HcgS+UpHdvYPAij7dvcq9/b4QvoPAij4sclu9CKwcvoPAij7tM+2j/b4QvoPAij4scls9UpHdvYPAij7dvco9t9JvvYPAij6HcgQ+AAAAALx0kz6YbhI+iYZ0Pbx0kz4ZSQc+gunhPbx0kz4NFs89j5UTPrx0kz7+JWA9d74fPrx0kz4bhiEjj5UTPrx0kz7+JWC9gunhPbx0kz4NFs+9iYZ0Pbx0kz4ZSQe+NDWwI7x0kz6YbhK+iYZ0vbx0kz4ZSQe+gunhvbx0kz4NFs+9j5UTvrx0kz7+JWC9d74fvrx0kz4oSfKjj5UTvrx0kz7+JWA9gunhvbx0kz4NFs89iYZ0vbx0kz4ZSQc+AAAAAIPAij4AAAAAAAAAAIPAij4pXA8+t9JvPYPAij6HcgQ+UpHdPYPAij7dvco9/b4QPoPAij4scls9CKwcPoPAij6eIh4j/b4QPoPAij4sclu9UpHdPYPAij7dvcq9t9JvPYPAij6HcgS+t9GsI4PAij4pXA++t9JvvYPAij6HcgS+UpHdvYPAij7dvcq9/b4QvoPAij4sclu9CKwcvoPAij7tM+2j/b4QvoPAij4scls9UpHdvYPAij7dvco9t9JvvYPAij6HcgQ+AAAAALx0kz4AAAAAAAAAALx0kz6YbhI+iYZ0Pbx0kz4ZSQc+gunhPbx0kz4NFs89j5UTPrx0kz7+JWA9d74fPrx0kz4bhiEjj5UTPrx0kz7+JWC9gunhPbx0kz4NFs+9iYZ0Pbx0kz4ZSQe+NDWwI7x0kz6YbhK+iYZ0vbx0kz4ZSQe+gunhvbx0kz4NFs+9j5UTvrx0kz7+JWC9d74fvrx0kz4oSfKjj5UTvrx0kz7+JWA9gunhvbx0kz4NFs89iYZ0vbx0kz4ZSQc+/3/MbP5ppoHxnphwk1lUkV+2zHFiUwikv83xcCld1bHL7MxssnyltvHwv03ym5Wyy/FfNtOiQqeY8PIeKJm/mMvsAACyfACLZg/yHlJgh5wzDl82BlRTrg0Pv02EWIq/MxPMbLJ8Wck/MvFwsad0v59JzHETsaapDWGYcMClsJD/f8xs/mmmgfyemXCRWVqRbLbMcWNTEqTJzfFwMV3ascvszGyyfKW28PDKTeubmLLL8Ww21KJKp5jw/B4vmcaYy+wAALJ8AItmD/weSmCOnDMObDYDVF2uDg/KTYpYkb8zE8xssnxZyTUy8XCnp32/kknMcRSxtKkCYZlwxKW4kP9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p77mk"]
+resource_name = "Dhaka Pattern"
+albedo_color = Color(0.5921569, 0.32941177, 0.2901961, 1)
+roughness = 0.91
+
+[sub_resource type="BoxMesh" id="BoxMesh_wjvdh"]
+resource_name = "Unit Cube"
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_25rvj"]
+resource_name = "Tailored Torso"
+_surfaces = [{
+"aabb": AABB(-0.212, -0.105, -0.112, 0.424, 0.47, 0.224),
+"format": 34359742471,
+"index_count": 768,
+"index_data": PackedByteArray("AAAQAAEAAQAQABEAAQARAAIAAgARABIAAgASAAMAAwASABMAAwATAAQABAATABQABAAUAAUABQAUABUABQAVAAYABgAVABYABgAWAAcABwAWABcABwAXAAgACAAXABgACAAYAAkACQAYABkACQAZAAoACgAZABoACgAaAAsACwAaABsACwAbAAwADAAbABwADAAcAA0ADQAcAB0ADQAdAA4ADgAdAB4ADgAeAA8ADwAeAB8ADwAfAAAAAAAfABAAEAAgABEAEQAgACEAEQAhABIAEgAhACIAEgAiABMAEwAiACMAEwAjABQAFAAjACQAFAAkABUAFQAkACUAFQAlABYAFgAlACYAFgAmABcAFwAmACcAFwAnABgAGAAnACgAGAAoABkAGQAoACkAGQApABoAGgApACoAGgAqABsAGwAqACsAGwArABwAHAArACwAHAAsAB0AHQAsAC0AHQAtAB4AHgAtAC4AHgAuAB8AHwAuAC8AHwAvABAAEAAvACAAIAAwACEAIQAwADEAIQAxACIAIgAxADIAIgAyACMAIwAyADMAIwAzACQAJAAzADQAJAA0ACUAJQA0ADUAJQA1ACYAJgA1ADYAJgA2ACcAJwA2ADcAJwA3ACgAKAA3ADgAKAA4ACkAKQA4ADkAKQA5ACoAKgA5ADoAKgA6ACsAKwA6ADsAKwA7ACwALAA7ADwALAA8AC0ALQA8AD0ALQA9AC4ALgA9AD4ALgA+AC8ALwA+AD8ALwA/ACAAIAA/ADAAMABAADEAMQBAAEEAMQBBADIAMgBBAEIAMgBCADMAMwBCAEMAMwBDADQANABDAEQANABEADUANQBEAEUANQBFADYANgBFAEYANgBGADcANwBGAEcANwBHADgAOABHAEgAOABIADkAOQBIAEkAOQBJADoAOgBJAEoAOgBKADsAOwBKAEsAOwBLADwAPABLAEwAPABMAD0APQBMAE0APQBNAD4APgBNAE4APgBOAD8APwBOAE8APwBPADAAMABPAEAAQABQAEEAQQBQAFEAQQBRAEIAQgBRAFIAQgBSAEMAQwBSAFMAQwBTAEQARABTAFQARABUAEUARQBUAFUARQBVAEYARgBVAFYARgBWAEcARwBWAFcARwBXAEgASABXAFgASABYAEkASQBYAFkASQBZAEoASgBZAFoASgBaAEsASwBaAFsASwBbAEwATABbAFwATABcAE0ATQBcAF0ATQBdAE4ATgBdAF4ATgBeAE8ATwBeAF8ATwBfAEAAQABfAFAAUABgAFEAUQBgAGEAUQBhAFIAUgBhAGIAUgBiAFMAUwBiAGMAUwBjAFQAVABjAGQAVABkAFUAVQBkAGUAVQBlAFYAVgBlAGYAVgBmAFcAVwBmAGcAVwBnAFgAWABnAGgAWABoAFkAWQBoAGkAWQBpAFoAWgBpAGoAWgBqAFsAWwBqAGsAWwBrAFwAXABrAGwAXABsAF0AXQBsAG0AXQBtAF4AXgBtAG4AXgBuAF8AXwBuAG8AXwBvAFAAUABvAGAAYABwAGEAYQBwAHEAYQBxAGIAYgBxAHIAYgByAGMAYwByAHMAYwBzAGQAZABzAHQAZAB0AGUAZQB0AHUAZQB1AGYAZgB1AHYAZgB2AGcAZwB2AHcAZwB3AGgAaAB3AHgAaAB4AGkAaQB4AHkAaQB5AGoAagB5AHoAagB6AGsAawB6AHsAawB7AGwAbAB7AHwAbAB8AG0AbQB8AH0AbQB9AG4AbgB9AH4AbgB+AG8AbwB+AH8AbwB/AGAAYAB/AHAAgACBAIIAgACCAIMAgACDAIQAgACEAIUAgACFAIYAgACGAIcAgACHAIgAgACIAIkAgACJAIoAgACKAIsAgACLAIwAgACMAI0AgACNAI4AgACOAI8AgACPAJAAgACQAIEAkQCTAJIAkQCUAJMAkQCVAJQAkQCWAJUAkQCXAJYAkQCYAJcAkQCZAJgAkQCaAJkAkQCbAJoAkQCcAJsAkQCdAJwAkQCeAJ0AkQCfAJ4AkQCgAJ8AkQChAKAAkQCSAKEA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 162,
+"vertex_data": PackedByteArray("AAAAAD0K172amZk9/WNxPT0K171s6I09DQTfPT0K170kOVk9LrERPj0K173nHus8LbIdPj0K1708bqkiLrERPj0K173nHuu8DQTfPT0K170kOVm9/WNxPT0K171s6I294fKtIz0K172amZm9/WNxvT0K171s6I29DQTfvT0K170kOVm9LrERvj0K173nHuu8LbIdvj0K171aJX6jLrERvj0K173nHus8DQTfvT0K170kOVk9/WNxvT0K171s6I09AAAAAJqZmb3NzMw9RYGLPZqZmb3lNb09wuIAPpqZmb3D0JA9umUoPpqZmb1Evxw9okU2PpqZmb1Q6OEiumUoPpqZmb1Evxy9wuIAPpqZmb3D0JC9RYGLPZqZmb3lNb29wg7JI5qZmb3NzMy9RYGLvZqZmb3lNb29wuIAvpqZmb3D0JC9umUovpqZmb1Evxy9okU2vpqZmb08bqmjumUovpqZmb1Evxw9wuIAvpqZmb3D0JA9RYGLvZqZmb3lNb09AAAAAM3MzDwSg8A9/1CBPc3MzDyf27E9DvLuPc3MzDxlIIg9RBkcPs3MzDyhVxM9w/UoPs3MzDxfWtQiRBkcPs3MzDyhVxO9DvLuPc3MzDxlIIi9/1CBPc3MzDyf27G9qF+6I83MzDwSg8C9/1CBvc3MzDyf27G9DvLuvc3MzDxlIIi9RBkcvs3MzDyhVxO9w/Uovs3MzDzHQ5+jRBkcvs3MzDyhVxM9DvLuvc3MzDxlIIg9/1CBvc3MzDyf27E9AAAAAOF6FD7NzMw9uF6IPeF6FD7lNb09mvr7PeF6FD7D0JA9+JwkPuF6FD5Evxw9Di0yPuF6FD5Q6OEi+JwkPuF6FD5Evxy9mvr7PeF6FD7D0JC9uF6IPeF6FD7lNb29HIrEI+F6FD7NzMy9uF6IveF6FD7lNb29mvr7veF6FD7D0JC9+JwkvuF6FD5Evxy9Di0yvuF6FD48bqmj+JwkvuF6FD5Evxw9mvr7veF6FD7D0JA9uF6IveF6FD7lNb09AAAAAE5ikD5CYOU95yamPU5ikD5y6tM9IIEZPk5ikD5+MaI9K5BIPk5ikD6Kji89hxZZPk5ikD4wBP0iK5BIPk5ikD6Kji+9IIEZPk5ikD5+MaK95yamPU5ikD5y6tO9P3bvI05ikD5CYOW95yamvU5ikD5y6tO9IIEZvk5ikD5+MaK9K5BIvk5ikD6Kji+9hxZZvk5ikD4kw72jK5BIvk5ikD6Kji89IIEZvk5ikD5+MaI95yamvU5ikD5y6tM9AAAAAItspz4X2c49FnOhPYtspz5HGr898SgVPotspz59Q5I9CONCPotspz6KUB49qvFSPotspz6jKuQiCONCPotspz6KUB698SgVPotspz59Q5K9FnOhPYtspz5HGr+9SK/oI4tspz4X2c69FnOhvYtspz5HGr+98SgVvotspz59Q5K9CONCvotspz6KUB69qvFSvotspz76H6ujCONCvotspz6KUB498SgVvotspz59Q5I9FnOhvYtspz5HGr89AAAAAKJFtj7jpZs95uBZPaJFtj7NzI89I0vJPaJFtj6YHlw9VoADPqJFtj5xQe48BFYOPqJFtj6OsKsiVoADPqJFtj5xQe68I0vJPaJFtj6YHly95uBZPaJFtj7NzI+9dAGdI6JFtj7jpZu95uBZvaJFtj7NzI+9I0vJvaJFtj6YHly9VoADvqJFtj5xQe68BFYOvqJFtj5qxICjVoADvqJFtj5xQe48I0vJvaJFtj6YHlw95uBZvaJFtj7NzI89AAAAAEjhuj4j23k9ilAePUjhuj481mY9fUOSPUjhuj7FrDA9Rxq/PUjhuj5EO788F9nOPUjhuj62zYkiRxq/PUjhuj5EO7+8fUOSPUjhuj7FrDC9ilAePUjhuj481ma9oypkI0jhuj4j23m9ilAevUjhuj481ma9fUOSvUjhuj7FrDC9Rxq/vUjhuj5EO7+8F9nOvUjhuj6QtE6jRxq/vUjhuj5EO788fUOSvUjhuj7FrDA9ilAevUjhuj481mY9AAAAAD0K170AAAAAAAAAAD0K172amZk9/WNxPT0K171s6I09DQTfPT0K170kOVk9LrERPj0K173nHus8LbIdPj0K1708bqkiLrERPj0K173nHuu8DQTfPT0K170kOVm9/WNxPT0K171s6I294fKtIz0K172amZm9/WNxvT0K171s6I29DQTfvT0K170kOVm9LrERvj0K173nHuu8LbIdvj0K171aJX6jLrERvj0K173nHus8DQTfvT0K170kOVk9/WNxvT0K171s6I09AAAAAEjhuj4AAAAAAAAAAEjhuj4j23k9ilAePUjhuj481mY9fUOSPUjhuj7FrDA9Rxq/PUjhuj5EO788F9nOPUjhuj62zYkiRxq/PUjhuj5EO7+8fUOSPUjhuj7FrDC9ilAePUjhuj481ma9oypkI0jhuj4j23m9ilAevUjhuj481ma9fUOSvUjhuj7FrDC9Rxq/vUjhuj5EO7+8F9nOvUjhuj6QtE6jRxq/vUjhuj5EO788fUOSvUjhuj7FrDA9ilAevUjhuj481mY9/3/RRaIylJGyjKVLaDQLlIGa7lBmNxCYvazLUg1AX6IbxxxHbF4Dq8rSvSw1eoOi7tCBGgF0U5+ly7IMNmd1otDFAADVXK2mWTSyDPtTfqsQL4EayUlKszQtvSxhRJHE4zgcR2xe+tRBU8tSjFu23n1l7lB/Ml+LTHOlS2ky1o7/f61vom0rgaeVunI0YMeLVKqtdYdXdZrvxMR3plbCrQL2A3Yofwm7w/fwRGel2K6t9VQqiaG9nrryqBXYkiaSrO8AAKd9LolEDagVImlRlFEKVCoCWsyhOwjwRIFVAbT8CQN2KH/1xA87xHfxrNCyqlWtdUKqFJxXarpyXp64iv9//3//fwCAZ5gqgKJohI48rpeAkFlonmXJO4GlVnKxtf1IgvR/I8HD/pi2yKlIsWb/wdG5piWe0/+X52uXY47//////38AgCsAl+eXaGGOmADB0W9ZA547AZi20FaOsEkCSIL0f9q+mTY7gbiot7DCUZeAQqZGnpdnKoBYl4GO/3+edxJ3SoAXlxp4PmUmjE6rqnaPV0qbDMNfc2xWiqw07DVsenxftl/zDEOvohWuqfZOK1eiHJ8a+BgXU5UGkZ73AABpf3WE5AcYFwZp9pFVCU4ruFneoZ8MDEN1VHa2yhM1bHp8nsnyPF9zoq66tLBUqnY/quuc52gaeIGa+Yv/f0x/S38AgJyW832UaaSMUapseqVZtZqzwTd10lW+q9vs22y4fKy2N/WzQV6kSq1s+lEqGaM8nfP9nRaqlTCOS/8AAP5/WYALAp0WHmpQjpIFUSoDW5WexwqzQZJU7rMjE9tsuHxSyUs+N3WcriCyrVVsen+np5tiafN9gZazjP9/46lrbtuaB4/xpldgiaLVnFioyE9Yr+6r8q4VRFnFbsCPv+lVVNUL0RDUOU1P3qbXKOPAtB2BDdn28L9OP4Mb1v//R0rJiPEm9vBjRNKOWCgo41w+a5bzLhDUOD5+opA/j7/pVaqqEFTyrnF2WqMpY1ioGoGGmvdw8aaZeniX/3+jwSBTv6vii52/GEVks9SUD8WYLea/uptBz4UwKsoCovvdQiqDz72wQ+TrGlLU7rop60QAIalgwBv0rh1pmVu+//9/KG+Wnj8b9H4nRJoQRSnrvCJtoUFPQ+R7ID2q/F373UIqe7BEZEHPSDxRsCprD8XBTF+tHHSdv+1Va6r/f//PsT49tAWK5s1AMfq625A50+kmwcM+lS3ctCQMyYKYfOcAHbjL0aO/6qUUl8/ErCPvwQiv0hiy+PUZCx+m/6///4IXpqDmTfj1uBncojpTI+8KGL6oLVy/6mkXe698Z3znAB1GtMBqLdzEKZC0I28504M2lLP5debNqz9zsv9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ru76"]
+resource_name = "Shirt and Fabric"
+albedo_color = Color(0.9529412, 0.91764706, 0.84705883, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wew4t"]
+resource_name = "Varnished Wood"
+albedo_color = Color(0.40392157, 0.24705882, 0.16078432, 1)
+roughness = 0.57
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7uetu"]
+_surfaces = [{
+"aabb": AABB(-0.048255578, -0.28, -0.045105245, 0.096511155, 0.235, 0.09310524),
+"format": 34359742471,
+"index_count": 216,
+"index_data": PackedByteArray("AAAJAAEAAQAJAAoAAQAKAAIAAgAKAAsAAgALAAMAAwALAAwAAwAMAAQABAAMAA0ABAANAAUABQANAA4ABQAOAAYABgAOAA8ABgAPAAcABwAPABAABwAQAAgACAAQABEACAARAAAAAAARAAkACQASAAoACgASABMACgATAAsACwATABQACwAUAAwADAAUABUADAAVAA0ADQAVABYADQAWAA4ADgAWABcADgAXAA8ADwAXABgADwAYABAAEAAYABkAEAAZABEAEQAZABoAEQAaAAkACQAaABIAEgAbABMAEwAbABwAEwAcABQAFAAcAB0AFAAdABUAFQAdAB4AFQAeABYAFgAeAB8AFgAfABcAFwAfACAAFwAgABgAGAAgACEAGAAhABkAGQAhACIAGQAiABoAGgAiACMAGgAjABIAEgAjABsAJAAlACYAJAAmACcAJAAnACgAJAAoACkAJAApACoAJAAqACsAJAArACwAJAAsAC0AJAAtACUALgAwAC8ALgAxADAALgAyADEALgAzADIALgA0ADMALgA1ADQALgA2ADUALgA3ADYALgAvADcA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 56,
+"vertex_data": PackedByteArray("AAAAAClcj770/VQ8H8H8Oylcj75OKSM8/55BPClcj75U8RM7fEQqPClcj770/dS74HyGOylcj76jJUi84HyGuylcj76jJUi8fEQqvClcj770/dS7/55BvClcj75U8RM7H8H8uylcj75OKSM8AAAAANnOd77jpRs9xcStPNnOd75xd+48Tx0FPdnOd75TOdg7Kx7qPNnOd77jpZu8tOs4PNnOd77jQhK9tOs4vNnOd77jQhK9Kx7qvNnOd77jpZu8Tx0FvdnOd75TOdg7xcStvNnOd75xd+48AAAAAClcj72mm0Q9kgIBPSlcj71InBY9pKdFPSlcj73/jwg8lNAtPSlcj72mm8S8JEqJPClcj71HwDi9JEqJvClcj71HwDi9lNAtvSlcj72mm8S8pKdFvSlcj73/jwg8kgIBvSlcj71InBY9AAAAAOxROL0xCCw9AW3iPOxROL2+yAM9xXMtPexROL3+++47BYgYPexROL0xCKy8EvVwPOxROL0+qCG9EvVwvOxROL0+qCG9BYgYvexROL0xCKy8xXMtvexROL3+++47AW3ivOxROL2+yAM9AAAAAClcj74AAAAAAAAAAClcj770/VQ8H8H8Oylcj75OKSM8/55BPClcj75U8RM7fEQqPClcj770/dS74HyGOylcj76jJUi84HyGuylcj76jJUi8fEQqvClcj770/dS7/55BvClcj75U8RM7H8H8uylcj75OKSM8AAAAAOxROL0AAAAAAAAAAOxROL0xCCw9AW3iPOxROL2+yAM9xXMtPexROL3+++47BYgYPexROL0xCKy8EvVwPOxROL0+qCG9EvVwvOxROL0+qCG9BYgYvexROL0xCKy8xXMtvexROL3+++47AW3ivOxROL2+yAM9/380TTg9P42GqlBZB0N4nizKP1b0YOysuNmHOqKF5qaC1S4YCHsTm3wqLhhQUgGtRiaHOhpS1cjSNT9WqnN31XhVUFn1vGee/3+2bSlrfIEhuDlymlNQpSjg4m6XboO2U/F7S5GdyLF08YIhJpslmooOgiGbXuSdqw57S0BX173WH+Jucozqx91HOXL+sD6r/39zfWZ9BoBuuBZ9r1VrpQLou3pmbcS7GPwUTk2lXrOn/QYhBZ5wlVcCBiGHYbuV5gMUToNYE7b8F7t6I5P6wJBHFn1nq3Wm/3/FmFB6rY5AsaWSp1PxrdvZ6ZV0awrJ6eyLu0yu0Ly/67zjXaj/jT8UvOMnVWmQFROLu9lXJK0jJumVv4q5s75OpZJHn9+k/38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/vw==")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jw5t7"]
+resource_name = "Trousers"
+albedo_color = Color(0.09019608, 0.14509805, 0.21568628, 1)
+roughness = 0.8
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4s5ga"]
+resource_name = "Tapered Shin"
+_surfaces = [{
+"aabb": AABB(-0.073, -0.339, -0.074, 0.146, 0.36999997, 0.148),
+"format": 34359742471,
+"index_count": 432,
+"index_data": PackedByteArray("AAAMAAEAAQAMAA0AAQANAAIAAgANAA4AAgAOAAMAAwAOAA8AAwAPAAQABAAPABAABAAQAAUABQAQABEABQARAAYABgARABIABgASAAcABwASABMABwATAAgACAATABQACAAUAAkACQAUABUACQAVAAoACgAVABYACgAWAAsACwAWABcACwAXAAAAAAAXAAwADAAYAA0ADQAYABkADQAZAA4ADgAZABoADgAaAA8ADwAaABsADwAbABAAEAAbABwAEAAcABEAEQAcAB0AEQAdABIAEgAdAB4AEgAeABMAEwAeAB8AEwAfABQAFAAfACAAFAAgABUAFQAgACEAFQAhABYAFgAhACIAFgAiABcAFwAiACMAFwAjAAwADAAjABgAGAAkABkAGQAkACUAGQAlABoAGgAlACYAGgAmABsAGwAmACcAGwAnABwAHAAnACgAHAAoAB0AHQAoACkAHQApAB4AHgApACoAHgAqAB8AHwAqACsAHwArACAAIAArACwAIAAsACEAIQAsAC0AIQAtACIAIgAtAC4AIgAuACMAIwAuAC8AIwAvABgAGAAvACQAJAAwACUAJQAwADEAJQAxACYAJgAxADIAJgAyACcAJwAyADMAJwAzACgAKAAzADQAKAA0ACkAKQA0ADUAKQA1ACoAKgA1ADYAKgA2ACsAKwA2ADcAKwA3ACwALAA3ADgALAA4AC0ALQA4ADkALQA5AC4ALgA5ADoALgA6AC8ALwA6ADsALwA7ACQAJAA7ADAAMAA8ADEAMQA8AD0AMQA9ADIAMgA9AD4AMgA+ADMAMwA+AD8AMwA/ADQANAA/AEAANABAADUANQBAAEEANQBBADYANgBBAEIANgBCADcANwBCAEMANwBDADgAOABDAEQAOABEADkAOQBEAEUAOQBFADoAOgBFAEYAOgBGADsAOwBGAEcAOwBHADAAMABHADwASABJAEoASABKAEsASABLAEwASABMAE0ASABNAE4ASABOAE8ASABPAFAASABQAFEASABRAFIASABSAFMASABTAFQASABUAEkAVQBXAFYAVQBYAFcAVQBZAFgAVQBaAFkAVQBbAFoAVQBcAFsAVQBdAFwAVQBeAF0AVQBfAF4AVQBgAF8AVQBhAGAAVQBWAGEA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 98,
+"vertex_data": PackedByteArray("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")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_21l08"]
+resource_name = "Charcoal"
+albedo_color = Color(0.07058824, 0.08627451, 0.12941177, 1)
+roughness = 0.78
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8h7pe"]
+resource_name = "Tapered Thigh"
+_surfaces = [{
+"aabb": AABB(-0.084, -0.386, -0.084, 0.168, 0.432, 0.168),
+"format": 34359742471,
+"index_count": 432,
+"index_data": PackedByteArray("AAAMAAEAAQAMAA0AAQANAAIAAgANAA4AAgAOAAMAAwAOAA8AAwAPAAQABAAPABAABAAQAAUABQAQABEABQARAAYABgARABIABgASAAcABwASABMABwATAAgACAATABQACAAUAAkACQAUABUACQAVAAoACgAVABYACgAWAAsACwAWABcACwAXAAAAAAAXAAwADAAYAA0ADQAYABkADQAZAA4ADgAZABoADgAaAA8ADwAaABsADwAbABAAEAAbABwAEAAcABEAEQAcAB0AEQAdABIAEgAdAB4AEgAeABMAEwAeAB8AEwAfABQAFAAfACAAFAAgABUAFQAgACEAFQAhABYAFgAhACIAFgAiABcAFwAiACMAFwAjAAwADAAjABgAGAAkABkAGQAkACUAGQAlABoAGgAlACYAGgAmABsAGwAmACcAGwAnABwAHAAnACgAHAAoAB0AHQAoACkAHQApAB4AHgApACoAHgAqAB8AHwAqACsAHwArACAAIAArACwAIAAsACEAIQAsAC0AIQAtACIAIgAtAC4AIgAuACMAIwAuAC8AIwAvABgAGAAvACQAJAAwACUAJQAwADEAJQAxACYAJgAxADIAJgAyACcAJwAyADMAJwAzACgAKAAzADQAKAA0ACkAKQA0ADUAKQA1ACoAKgA1ADYAKgA2ACsAKwA2ADcAKwA3ACwALAA3ADgALAA4AC0ALQA4ADkALQA5AC4ALgA5ADoALgA6AC8ALwA6ADsALwA7ACQAJAA7ADAAMAA8ADEAMQA8AD0AMQA9ADIAMgA9AD4AMgA+ADMAMwA+AD8AMwA/ADQANAA/AEAANABAADUANQBAAEEANQBBADYANgBBAEIANgBCADcANwBCAEMANwBDADgAOABDAEQAOABEADkAOQBEAEUAOQBFADoAOgBFAEYAOgBGADsAOwBGAEcAOwBHADAAMABHADwASABJAEoASABKAEsASABLAEwASABMAE0ASABNAE4ASABOAE8ASABPAFAASABQAFEASABRAFIASABSAFMASABTAFQASABUAEkAVQBXAFYAVQBYAFcAVQBZAFgAVQBaAFkAVQBbAFoAVQBcAFsAVQBdAFwAVQBeAF0AVQBfAF4AVQBgAF8AVQBhAGAAVQBWAGEA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 98,
+"vertex_data": PackedByteArray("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")
+}]
+
+[node name="SattaSaab" type="Node3D"]
+script = ExtResource("1_ntt1l")
+outfit_material = SubResource("StandardMaterial3D_fob6g")
+trim_material = SubResource("StandardMaterial3D_5k4ps")
+accent_material = SubResource("StandardMaterial3D_lqo71")
+alternate_outfit = Color(0.18431373, 0.34901962, 0.27450982, 1)
+alternate_trim = Color(0.18431373, 0.6392157, 0.41960785, 1)
+alternate_accent = Color(1, 0.8784314, 0.5411765, 1)
+
+[node name="Pelvis" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+
+[node name="Torso" type="Node3D" parent="Pelvis"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+
+[node name="Head" type="Node3D" parent="Pelvis/Torso"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+
+[node name="Facial Features" type="Node3D" parent="Pelvis/Torso/Head"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Head Shape" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.308, 0, 0, 0, 0.35, 0, 0, 0, 0.28, 0, 0.166, 0.002)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Jaw" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.246, 0, 0, 0, 0.183, 0, 0, 0, 0.239, 0, 0.09, 0.025)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Back Hair" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.305, 0, 0, 0, 0.263, 0, 0, 0, 0.222, 0, 0.237, -0.05)
+material_override = SubResource("StandardMaterial3D_gohyq")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Ear" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.07228577, 0.01562883, 0, -0.010186647, 0.110904194, 0, 0, 0, 0.081, -0.15, 0.17, -0.004)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Inner Ear" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.031483, 0.010025657, 0, -0.005728947, 0.055095248, 0, 0, 0, 0.033, -0.173, 0.174, 0.024)
+material_override = SubResource("StandardMaterial3D_gnctc")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Cheek" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.125, 0, 0, 0, 0.115, 0, 0, 0, 0.118, -0.083, 0.147, 0.083)
+material_override = SubResource("StandardMaterial3D_vmooh")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Eye" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.06958694, 0.0046546557, -0.010696619, -0.007188006, 0.0477602, 0, 0.017029086, 0.001139072, 0.04371021, -0.06, 0.203, 0.131)
+material_override = SubResource("StandardMaterial3D_dcl5y")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Iris" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.035, 0, 0, 0, 0.034, 0, 0, 0, 0.013, -0.057, 0.202, 0.154)
+material_override = SubResource("StandardMaterial3D_ythhw")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Pupil" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.019, 0, 0, 0, 0.024, 0, 0, 0, 0.01, -0.056, 0.202, 0.162)
+material_override = SubResource("StandardMaterial3D_5vvnc")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Catchlight" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.009, 0, 0, 0, 0.009, 0, 0, 0, 0.005, -0.06, 0.208, 0.168)
+material_override = SubResource("StandardMaterial3D_dcl5y")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Brow" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.08028757, 0.0044440483, -0.0043707252, -0.022672173, 0.016384106, 0, 0.016275095, 0.00090085313, 0.021561464, -0.06, 0.245, 0.139)
+material_override = SubResource("StandardMaterial3D_gohyq")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Ear" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.07228577, -0.01562883, 0, 0.010186647, 0.110904194, 0, 0, 0, 0.081, 0.15, 0.17, -0.004)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Inner Ear" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.031483, -0.010025657, 0, 0.005728947, 0.055095248, 0, 0, 0, 0.033, 0.173, 0.174, 0.024)
+material_override = SubResource("StandardMaterial3D_gnctc")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Cheek" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.125, 0, 0, 0, 0.115, 0, 0, 0, 0.118, 0.083, 0.147, 0.083)
+material_override = SubResource("StandardMaterial3D_vmooh")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Eye" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.06958694, -0.0046546557, 0.010696619, 0.007188006, 0.0477602, 0, -0.017029086, 0.001139072, 0.04371021, 0.06, 0.203, 0.131)
+material_override = SubResource("StandardMaterial3D_dcl5y")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Iris" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.035, 0, 0, 0, 0.034, 0, 0, 0, 0.013, 0.057, 0.202, 0.154)
+material_override = SubResource("StandardMaterial3D_ythhw")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Pupil" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.019, 0, 0, 0, 0.024, 0, 0, 0, 0.01, 0.056, 0.202, 0.162)
+material_override = SubResource("StandardMaterial3D_5vvnc")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Catchlight" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.009, 0, 0, 0, 0.009, 0, 0, 0, 0.005, 0.052, 0.208, 0.168)
+material_override = SubResource("StandardMaterial3D_dcl5y")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Right Brow" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.08028757, -0.0044440483, 0.0043707252, 0.022672173, 0.016384106, 0, -0.016275095, 0.00090085313, 0.021561464, 0.06, 0.245, 0.139)
+material_override = SubResource("StandardMaterial3D_gohyq")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Nose Bridge" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.065, 0, 0, 0, 0.08445237, -0.014919854, 0, 0.016241865, 0.077578336, 0, 0.179, 0.137)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Nose Tip" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.079, 0, 0, 0, 0.052, 0, 0, 0, 0.064, 0.002, 0.16, 0.172)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Mouth" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.08781984, -0.0017268207, 0, 0.005628156, 0.026944723, 0, 0, 0, 0.013, 0.006, 0.098, 0.147)
+material_override = SubResource("StandardMaterial3D_5vvnc")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Mustache -1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.066037826, -0.005743147, -0.009648755, 0.015958427, 0.025315326, 0, 0.016862225, -0.0014664662, 0.037787586, -0.033, 0.127, 0.145)
+material_override = SubResource("StandardMaterial3D_gohyq")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Mustache 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.066037826, 0.005743147, 0.009648755, -0.015958427, 0.025315326, 0, -0.016862225, -0.0014664662, 0.037787586, 0.033, 0.127, 0.145)
+material_override = SubResource("StandardMaterial3D_gohyq")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Rim -1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0, 0.08, 0, -0.012, 0, 0, 0, 0, 0.012, -0.064, 0.176, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Left Rim 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0, 0.08, 0, -0.012, 0, 0, 0, 0, 0.012, -0.064, 0.234, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Left Side -1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.011, 0, 0, 0, 0.05399999, 0, 0, 0, 0.011, -0.104, 0.205, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Left Side 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.011, 0, 0, 0, 0.05399999, 0, 0, 0, 0.011, -0.024, 0.205, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Left Temple Arm" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.009062345, -0.045999996, -0.0030168022, 0.0029618915, -0.009999988, 0.0095295645, -0.0030168022, -0.148, 0.00029376565, -0.12799999, 0.207, 0.094)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Right Rim -1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0, 0.08, 0, -0.012, 0, 0, 0, 0, 0.012, 0.064, 0.176, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Right Rim 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0, 0.08, 0, -0.012, 0, 0, 0, 0, 0.012, 0.064, 0.234, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Right Side -1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.011, 0, 0, 0, 0.05399999, 0, 0, 0, 0.011, 0.024, 0.205, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Right Side 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.011, 0, 0, 0, 0.05399999, 0, 0, 0, 0.011, 0.104, 0.205, 0.17)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Right Temple Arm" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0.009062345, 0.045999996, 0.0030168022, -0.0029618915, -0.009999988, 0.0095295645, 0.0030168022, -0.148, 0.00029376565, 0.12799999, 0.207, 0.094)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Nose Bridge Frame" type="MeshInstance3D" parent="Pelvis/Torso/Head/Facial Features"]
+transform = Transform3D(0, 0.052, 0, -0.012, 0, 0, 0, 0, 0.012, 0, 0.215, 0.171)
+material_override = SubResource("StandardMaterial3D_nniyr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Headwear" type="Node3D" parent="Pelvis/Torso/Head"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Dhaka Topi" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+material_override = SubResource("StandardMaterial3D_qkdv1")
+mesh = SubResource("ArrayMesh_8b6sn")
+
+[node name="Woven Band" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+material_override = SubResource("StandardMaterial3D_5k4ps")
+mesh = SubResource("ArrayMesh_p3rck")
+
+[node name="Dhaka Stitch 0 0" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.007728604, -0.008280647, -0.0037493838, 0.009899495, 0.010606601, 0, 0.0061861677, -0.0066280365, 0.0046842415, -0.09061011, 0.313, 0.106956854)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 0 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.0089139715, -0.009550683, -0.002609793, 0.009899495, 0.010606601, 0, 0.004305939, -0.0046135057, 0.005402683, -0.06307, 0.313, 0.12336125)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 0 2" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.009649969, -0.010339252, -0.0013386381, 0.009899495, 0.010606601, 0, 0.00220864, -0.0023664, 0.0058487644, -0.03235042, 0.313, 0.1335468)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 0 3" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.009899495, -0.010606601, 0, 0.009899495, 0.010606601, 0, 0, 0, 0.006, 0, 0.313, 0.137)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 0 4" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.009649969, -0.010339252, 0.0013386381, 0.009899495, 0.010606601, 0, -0.00220864, 0.0023664, 0.0058487644, 0.03235042, 0.313, 0.1335468)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 0 5" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.0089139715, -0.009550683, 0.002609793, 0.009899495, 0.010606601, 0, -0.004305939, 0.0046135057, 0.005402683, 0.06307, 0.313, 0.12336125)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 0 6" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.007728604, -0.008280647, 0.0037493838, 0.009899495, 0.010606601, 0, -0.0061861677, 0.0066280365, 0.0046842415, 0.09061011, 0.313, 0.106956854)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 0" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.00830758, -0.008900979, -0.0032630088, 0.009899495, 0.010606601, 0, 0.00538369, -0.0057682386, 0.005035154, -0.071786195, 0.36, 0.1082558)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 1" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.0092993155, -0.009963552, -0.0020573868, 0.009899495, 0.010606601, 0, 0.0033945153, -0.0036369804, 0.005636236, -0.04526251, 0.36, 0.12117908)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 2" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.009822256, -0.010523845, -0.00074804836, 0.009899495, 0.010606601, 0, 0.0012342168, -0.0013223751, 0.005953186, -0.016457064, 0.36, 0.1279935)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 3" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.009850039, -0.010553612, 0.00059900054, 0.009899495, 0.010606601, 0, -0.0009883004, 0.0010588933, 0.005970025, 0.013178011, 0.36, 0.12835553)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 4" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.0093812635, -0.010051354, 0.0019158528, 0.009899495, 0.010606601, 0, -0.0031609957, 0.003386781, 0.0056859045, 0.04214876, 0.36, 0.12224694)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 5" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.008439562, -0.009042388, 0.0031361235, 0.009899495, 0.010606601, 0, -0.00517434, 0.0055439356, 0.005115147, 0.068994716, 0.36, 0.109975666)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Dhaka Stitch 1 6" type="MeshInstance3D" parent="Pelvis/Torso/Head/Headwear"]
+transform = Transform3D(0.0070724078, -0.007577579, 0.004198296, 0.009899495, 0.010606601, 0, -0.0069268355, 0.007421609, 0.0042865262, 0.09236252, 0.36, 0.092160314)
+material_override = SubResource("StandardMaterial3D_p77mk")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Jacket" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1.04, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("ArrayMesh_25rvj")
+
+[node name="Neck" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.125, 0, 0, 0, 0.117, 0, 0, 0, 0.105, 0, 0.382, 0.007)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Collar Base" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.18, 0, 0, 0, 0.073, 0, 0, 0, 0.164, 0, 0.349, 0.035)
+material_override = SubResource("StandardMaterial3D_7ru76")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Left Lapel" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(-0.026204713, 0.07427998, -0.0029811198, -0.014663025, -0.13800003, -0.00076413684, -0.007701226, 0.009999996, 0.011598664, -0.048139997, 0.257, 0.114439994)
+material_override = SubResource("StandardMaterial3D_7ru76")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Left Lapel Piping" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(-0.006740376, 0.08260001, -0.0036206678, -0.004738998, -0.13200001, -0.0010900844, -0.0036206678, 0.019000005, 0.008167158, -0.065299995, 0.25, 0.11494)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Left Pocket" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.058553845, 0, -0.0026187554, 0, 0.012, 0, 0.013093777, 0, 0.0117107695, -0.106079996, 0.043, 0.10544)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Right Lapel" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(-0.026204713, -0.07427998, 0.0029811198, 0.014663025, -0.13800003, -0.00076413684, 0.007701226, 0.009999996, 0.011598664, 0.048139997, 0.257, 0.114439994)
+material_override = SubResource("StandardMaterial3D_7ru76")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Right Lapel Piping" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(-0.006740376, -0.08260001, 0.0036206678, 0.004738998, -0.13200001, -0.0010900844, 0.0036206678, 0.019000005, 0.008167158, 0.065299995, 0.25, 0.11494)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Right Pocket" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.058553845, 0, 0.0026187554, 0, 0.012, 0, -0.013093777, 0, 0.0117107695, 0.106079996, 0.043, 0.10544)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Diagonal Sash" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(-0.027457003, 0.26519996, -0.0013794758, -0.024682093, -0.29600003, -0.0005282336, -0.0024305051, 0.009999997, 0.020947983, -0.014039997, 0.136, 0.10844)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Sash Edge" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(-0.0045177983, 0.2652, -0.0012558957, -0.003928385, -0.30600005, -0.00046907554, -0.00039659868, 0.009999998, 0.018952643, -0.028599996, 0.12900001, 0.10643999)
+material_override = SubResource("StandardMaterial3D_lqo71")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wjvdh")
+
+[node name="Button 1" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.02, 0, 0, 0, 0.021, 0, 0, 0, 0.013, 0.021, 0.157, 0.12444)
+material_override = SubResource("StandardMaterial3D_lqo71")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Button 2" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.02, 0, 0, 0, 0.021, 0, 0, 0, 0.013, 0.021, 0.097, 0.12444)
+material_override = SubResource("StandardMaterial3D_lqo71")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Button 3" type="MeshInstance3D" parent="Pelvis/Torso"]
+transform = Transform3D(0.02, 0, 0, 0, 0.021, 0, 0, 0, 0.013, 0.021, 0.037, 0.12444)
+material_override = SubResource("StandardMaterial3D_lqo71")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="UpperArmL" type="Node3D" parent="Pelvis/Torso"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22359999, 0.309, 0)
+
+[node name="ForearmL" type="Node3D" parent="Pelvis/Torso/UpperArmL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.235, 0)
+
+[node name="Elbow" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL/ForearmL"]
+transform = Transform3D(0.12896, 0, 0, 0, 0.119, 0, 0, 0, 0.124, 0, 0.008, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Lower Arm" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL/ForearmL"]
+transform = Transform3D(0.1248, 0, 0, 0, 0.218, 0, 0, 0, 0.117, 0, -0.074, 0.004)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Cuff" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL/ForearmL"]
+transform = Transform3D(0.10919999, 0, 0, 0, 0.027, 0, 0, 0, 0.108, 0, -0.143, 0.005)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hand" type="Node3D" parent="Pelvis/Torso/UpperArmL/ForearmL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.195, 0.007)
+
+[node name="Knuckles" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL/ForearmL/Hand"]
+transform = Transform3D(0.12533069, 0.009886641, 0, -0.011253812, 0.10900748, -0.012678845, -0.0011291476, 0.010937231, 0.12636553, 0, -0.007, 0.009)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Thumb" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL/ForearmL/Hand"]
+transform = Transform3D(0.055898707, -0.022938905, 0, 0.015470423, 0.0828843, 0, 0, 0, 0.064, 0.035, -0.009, 0.047)
+material_override = SubResource("StandardMaterial3D_vmooh")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Shoulder" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL"]
+transform = Transform3D(0.16328, 0, 0, 0, 0.172, 0, 0, 0, 0.17887999, 0, -0.041, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Upper Sleeve" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmL"]
+transform = Transform3D(0.14039999, 0, 0, 0, 0.254, 0, 0, 0, 0.14143999, 0, -0.13, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="UpperArmR" type="Node3D" parent="Pelvis/Torso"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22359999, 0.309, 0)
+
+[node name="ForearmR" type="Node3D" parent="Pelvis/Torso/UpperArmR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.235, 0)
+
+[node name="Elbow" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR"]
+transform = Transform3D(0.12896, 0, 0, 0, 0.119, 0, 0, 0, 0.124, 0, 0.008, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Lower Arm" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR"]
+transform = Transform3D(0.1248, 0, 0, 0, 0.218, 0, 0, 0, 0.117, 0, -0.074, 0.004)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Cuff" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR"]
+transform = Transform3D(0.10919999, 0, 0, 0, 0.027, 0, 0, 0, 0.108, 0, -0.143, 0.005)
+material_override = SubResource("StandardMaterial3D_5k4ps")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hand" type="Node3D" parent="Pelvis/Torso/UpperArmR/ForearmR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.195, 0.007)
+
+[node name="Knuckles" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Hand"]
+transform = Transform3D(0.12533069, -0.009886641, 0, 0.011253812, 0.10900748, -0.012678845, 0.0011291476, 0.010937231, 0.12636553, 0, -0.007, 0.009)
+material_override = SubResource("StandardMaterial3D_vmooh")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Thumb" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Hand"]
+transform = Transform3D(0.055898707, 0.022938905, 0, -0.015470423, 0.0828843, 0, 0, 0, 0.064, -0.035, -0.009, 0.047)
+material_override = SubResource("StandardMaterial3D_vmooh")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Folded Umbrella" type="Node3D" parent="Pelvis/Torso/UpperArmR/ForearmR"]
+transform = Transform3D(0.8910065, -0.45399052, 0, 0.45399052, 0.8910065, 0, 0, 0, 1, 0.027, -0.188, 0.074)
+
+[node name="Shaft" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0.022, 0, 0, 0, 0.39999998, 0, 0, 0, 0.022, 0, -0.089999996, 0.005)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Umbrella Fabric" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+material_override = SubResource("StandardMaterial3D_5k4ps")
+mesh = SubResource("ArrayMesh_7uetu")
+
+[node name="Umbrella Fastener" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0.094, 0, 0, 0, 0.023, 0, 0, 0, 0.094, 0, -0.132, 0)
+material_override = SubResource("StandardMaterial3D_nniyr")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 1" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0.021448413, 0.0033670592, 0, -0.0048954617, 0.014752046, 0, 0, 0, 0.022, 0.0026835278, 0.096376024, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 2" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0.017200295, 0.009434287, 0, -0.013716773, 0.011830226, 0, 0, 0, 0.022, 0.009084201, 0.10966716, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 3" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0.0095454445, 0.013632941, 0, -0.019821314, 0.0065652807, 0, 0, 0, 0.022, 0.020617817, 0.11886491, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 4" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0, 0.015131423, 0, -0.022, 0, 0, 0, 0, 0.022, 0.035, 0.12214755, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 5" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(-0.009545444, 0.013632944, 0, -0.019821314, -0.006565281, 0, 0, 0, 0.022, 0.049382184, 0.11886491, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 6" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(-0.017200295, 0.009434282, 0, -0.013716768, -0.011830224, 0, 0, 0, 0.022, 0.060915798, 0.10966716, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook 7" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(-0.021448411, 0.0033670596, 0, -0.004895462, -0.014752045, 0, 0, 0, 0.022, 0.06731647, 0.096376024, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("CylinderMesh_kwka8")
+
+[node name="Hook End" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR/ForearmR/Folded Umbrella"]
+transform = Transform3D(0.022, 0, 0, 0, 0.022, 0, 0, 0, 0.022, 0.069000006, 0.089, 0.006)
+material_override = SubResource("StandardMaterial3D_wew4t")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Shoulder" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR"]
+transform = Transform3D(0.16328, 0, 0, 0, 0.172, 0, 0, 0, 0.17887999, 0, -0.041, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Upper Sleeve" type="MeshInstance3D" parent="Pelvis/Torso/UpperArmR"]
+transform = Transform3D(0.14039999, 0, 0, 0, 0.254, 0, 0, 0, 0.14143999, 0, -0.13, 0)
+material_override = SubResource("StandardMaterial3D_fob6g")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Hips" type="MeshInstance3D" parent="Pelvis"]
+transform = Transform3D(0.35152, 0, 0, 0, 0.168, 0, 0, 0, 0.21215999, 0, 0.035, 0)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="ThighL" type="Node3D" parent="Pelvis"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11232, 0, 0)
+
+[node name="ShinL" type="Node3D" parent="Pelvis/ThighL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38, 0)
+
+[node name="Lower Leg Fabric" type="MeshInstance3D" parent="Pelvis/ThighL/ShinL"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1.04, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+mesh = SubResource("ArrayMesh_4s5ga")
+
+[node name="Foot" type="Node3D" parent="Pelvis/ThighL/ShinL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.34, 0.034)
+
+[node name="Toe" type="MeshInstance3D" parent="Pelvis/ThighL/ShinL/Foot"]
+transform = Transform3D(0.16224, 0, 0, 0, 0.111, 0, 0, 0, 0.253, 0, -0.001, 0.018)
+material_override = SubResource("StandardMaterial3D_nniyr")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Sole" type="MeshInstance3D" parent="Pelvis/ThighL/ShinL/Foot"]
+transform = Transform3D(0.16848, 0, 0, 0, 0.032, 0, 0, 0, 0.258, 0, -0.042, 0.023)
+material_override = SubResource("StandardMaterial3D_21l08")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Tongue" type="MeshInstance3D" parent="Pelvis/ThighL/ShinL/Foot"]
+transform = Transform3D(0.118559994, 0, 0, 0, 0.091, 0, 0, 0, 0.133, 0, 0.013, -0.007)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Upper Leg Fabric" type="MeshInstance3D" parent="Pelvis/ThighL"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1.04, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+mesh = SubResource("ArrayMesh_8h7pe")
+
+[node name="ThighR" type="Node3D" parent="Pelvis"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11232, 0, 0)
+
+[node name="ShinR" type="Node3D" parent="Pelvis/ThighR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38, 0)
+
+[node name="Lower Leg Fabric" type="MeshInstance3D" parent="Pelvis/ThighR/ShinR"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1.04, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+mesh = SubResource("ArrayMesh_4s5ga")
+
+[node name="Foot" type="Node3D" parent="Pelvis/ThighR/ShinR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.34, 0.034)
+
+[node name="Toe" type="MeshInstance3D" parent="Pelvis/ThighR/ShinR/Foot"]
+transform = Transform3D(0.16224, 0, 0, 0, 0.111, 0, 0, 0, 0.253, 0, -0.001, 0.018)
+material_override = SubResource("StandardMaterial3D_nniyr")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Sole" type="MeshInstance3D" parent="Pelvis/ThighR/ShinR/Foot"]
+transform = Transform3D(0.16848, 0, 0, 0, 0.032, 0, 0, 0, 0.258, 0, -0.042, 0.023)
+material_override = SubResource("StandardMaterial3D_21l08")
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Tongue" type="MeshInstance3D" parent="Pelvis/ThighR/ShinR/Foot"]
+transform = Transform3D(0.118559994, 0, 0, 0, 0.091, 0, 0, 0, 0.133, 0, 0.013, -0.007)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7tejp")
+
+[node name="Upper Leg Fabric" type="MeshInstance3D" parent="Pelvis/ThighR"]
+transform = Transform3D(1.04, 0, 0, 0, 1, 0, 0, 0, 1.04, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_jw5t7")
+mesh = SubResource("ArrayMesh_8h7pe")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+root_node = NodePath("..")
+libraries = {
+&"": ExtResource("2_animations")
+}

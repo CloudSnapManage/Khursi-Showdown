@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/arena_definition.gd" id="1_arena"]
+[ext_resource type="PackedScene" path="res://arenas/maitighar/maitighar.tscn" id="2_scene"]
+
+[resource]
+script = ExtResource("1_arena")
+id = &"maitighar"
+display_name = "Maitighar Mandala"
+description = "An evening rally beneath the lights of a Kathmandu crossroads."
+sort_order = 1
+arena_scene = ExtResource("2_scene")
+floor_height = 0.0

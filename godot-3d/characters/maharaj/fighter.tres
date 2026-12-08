@@ -1,0 +1,72 @@
+[gd_resource type="Resource" script_class="FighterDefinition" format=3 uid="uid://fv6rxjyul7fm"]
+
+[ext_resource type="Script" uid="uid://bo3tac6tg4kj0" path="res://data/fighter_definition.gd" id="1_fighter"]
+[ext_resource type="Script" uid="uid://c7c030tbl681g" path="res://data/audio_cue.gd" id="2_audio"]
+[ext_resource type="Script" uid="uid://ncd43htqlmkm" path="res://data/move_definition.gd" id="3_move"]
+[ext_resource type="Texture2D" uid="uid://csj2wfbe8rb4l" path="res://characters/maharaj/visuals/portrait.png" id="4_portrait"]
+[ext_resource type="PackedScene" path="res://characters/maharaj/model.tscn" id="5_model"]
+[ext_resource type="Resource" path="res://characters/maharaj/moves/punch.tres" id="character_move"]
+[ext_resource type="Resource" path="res://characters/maharaj/moves/super.tres" id="character_super"]
+[ext_resource type="AudioStream" uid="uid://d3h33krwkywqg" path="res://characters/maharaj/audio/hurt.wav" id="hurt"]
+[ext_resource type="AudioStream" uid="uid://vnvws4lc7qt" path="res://characters/maharaj/audio/intro.wav" id="intro"]
+[ext_resource type="AudioStream" uid="uid://drhen06fsat5s" path="res://characters/maharaj/audio/super.wav" id="super"]
+[ext_resource type="AudioStream" uid="uid://c4gs3r7cgcxu0" path="res://characters/maharaj/audio/win.wav" id="win"]
+
+[sub_resource type="Resource" id="AudioCue_intro"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("intro")])
+volume_db = -12.0
+pitch_min = 0.98
+pitch_max = 1.03
+
+[sub_resource type="Resource" id="AudioCue_super"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("super")])
+volume_db = -9.0
+pitch_min = 0.99
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_win"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("win")])
+volume_db = -12.0
+pitch_min = 0.98
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_hurt"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("hurt")])
+volume_db = -17.0
+pitch_min = 0.95
+pitch_max = 1.06
+
+[resource]
+script = ExtResource("1_fighter")
+id = &"maharaj"
+display_name = "Maharaj Mama"
+team = "Team Rajpath"
+style = "Zoner"
+description = "An elderly kingmaker with a walking stick, a long memory and a phone book full of alliances."
+sort_order = 2
+primary_color = Color(0.831373, 0.654902, 0.172549, 1)
+accent_color = Color(1, 0.886275, 0.541176, 1)
+walk_speed = 198.0
+jump_speed = 750.0
+body_width = 49.0
+body_height = 145.0
+power_scale = 0.992
+reach_scale = 1.14
+weight = 0.96
+moves = Dictionary[StringName, ExtResource("3_move")]({
+&"punch": ExtResource("character_move"),
+&"super": ExtResource("character_super")
+})
+portrait = ExtResource("4_portrait")
+model_scene = ExtResource("5_model")
+super_animation = &"alliance_flip"
+sounds = Dictionary[StringName, ExtResource("2_audio")]({
+&"hurt": SubResource("AudioCue_hurt"),
+&"intro": SubResource("AudioCue_intro"),
+&"super": SubResource("AudioCue_super"),
+&"win": SubResource("AudioCue_win")
+})

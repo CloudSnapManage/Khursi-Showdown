@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/move_definition.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = &"launcher"
+display_name = "Launcher"
+animation = &"launcher"
+sound = &"kick"
+startup_frames = 9
+active_frames = 4
+recovery_frames = 20
+damage = 72.0
+reach = 75.0
+hit_bottom = 52.0
+hit_top = 151.0
+hitstun_frames = 26
+blockstun_frames = 12
+knockback = 90.0
+launch_speed = 520.0
+meter_gain = 10.0
+lunge_speed = 40.0

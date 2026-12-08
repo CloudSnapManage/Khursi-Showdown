@@ -1,0 +1,149 @@
+[gd_resource type="Animation" format=3 uid="uid://dg8kcqxry4fhj"]
+
+[resource]
+resource_name = "Grab"
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pelvis:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.15, 0.191667, 0.21, 0.266667, 0.375, 0.42, 0.55, 0.675, 0.9, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.807968, 0), Vector3(0, 0.807968, 0.028), Vector3(-0.000295, 0.793976, 0.061093), Vector3(-0.000376, 0.749915, 0.09992), Vector3(0, 0.759, 0.111), Vector3(0.002725, 0.764004, 0.108215), Vector3(0.013428, 0.738292, 0.037484), Vector3(0.02, 0.735, 0.025), Vector3(0.046, 0.784886, 0.065), Vector3(0.045947, 0.785831, 0.066194), Vector3(0.008091, 0.804816, 0.01177), Vector3(0, 0.807968, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pelvis:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(7, 0, 0), Vector3(7, 0, 0), Vector3(4, -15, 6), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Pelvis/Torso:rotation_degrees")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(5, -7, 0), Vector3(17, 0, 0), Vector3(26, 0, 0), Vector3(-10, 19, 6), Vector3(16, -37, 10), Vector3(5, -7, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Pelvis/Torso/Head:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-3, 6, 0), Vector3(-3, 6, 0), Vector3(-9, 0, 0), Vector3(10, -13, -2), Vector3(-4, 35, -3), Vector3(-3, 6, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Pelvis/Torso/UpperArmL:rotation_degrees")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-32, -10, -20), Vector3(-61, -9, -31), Vector3(-108, -7, -14), Vector3(-67, 0, -17), Vector3(-87, -12, -36), Vector3(-32, -10, -20)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Pelvis/Torso/UpperArmL/ForearmL:rotation_degrees")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-72, 4, 10), Vector3(-43, 0, 20), Vector3(-12, 0, 9), Vector3(-97, 6, 5), Vector3(-13, 0, 5), Vector3(-72, 4, 10)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Pelvis/Torso/UpperArmR:rotation_degrees")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-25, 8, 19), Vector3(-56, 9, 30), Vector3(-108, 7, 14), Vector3(-63, 0, 17), Vector3(-103, -6, 21), Vector3(-25, 8, 19)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Pelvis/Torso/UpperArmR/ForearmR:rotation_degrees")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-77, -5, -9), Vector3(-49, 0, -21), Vector3(-12, 0, -9), Vector3(-100, -6, -5), Vector3(-9, 0, -8), Vector3(-77, -5, -9)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Pelvis/ThighL:rotation_degrees")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-15, 0, -8), Vector3(-31, 0, -10), Vector3(-37, 0, -13), Vector3(-37, 0, -13), Vector3(-15, 0, -8), Vector3(-15, 0, -8)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Pelvis/ThighL/ShinL:rotation_degrees")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(13, 0, 0), Vector3(35, 0, 0), Vector3(33, 0, 0), Vector3(33, 0, 0), Vector3(13, 0, 0), Vector3(13, 0, 0)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Pelvis/ThighR:rotation_degrees")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(7, 0, 8), Vector3(7, 0, 8), Vector3(25, 0, 13), Vector3(25, 0, 13), Vector3(7, 0, 8), Vector3(7, 0, 8)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Pelvis/ThighR/ShinR:rotation_degrees")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.11, 0.21, 0.42, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(14, 0, 0), Vector3(14, 0, 0), Vector3(14, 0, 0), Vector3(14, 0, 0), Vector3(14, 0, 0), Vector3(14, 0, 0)]
+}

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/move_definition.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = &"kick"
+display_name = "Decree Kick"
+animation = &"kick"
+sound = &"kick"
+startup_frames = 10
+active_frames = 4
+recovery_frames = 16
+damage = 88.0
+reach = 102.0
+hit_bottom = 59.0
+hit_top = 113.0
+hitstun_frames = 22
+blockstun_frames = 13
+knockback = 253.0
+meter_gain = 11.0
+lunge_speed = 40.0

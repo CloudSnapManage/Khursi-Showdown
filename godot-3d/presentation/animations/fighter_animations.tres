@@ -1,0 +1,73 @@
+[gd_resource type="AnimationLibrary" format=3 uid="uid://cgcmaudeq7iif"]
+
+[ext_resource type="Animation" uid="uid://citudj5tdb64i" path="res://presentation/animations/air_kick.tres" id="air_kick"]
+[ext_resource type="Animation" uid="uid://b037vuyyb6owb" path="res://presentation/animations/air_punch.tres" id="air_punch"]
+[ext_resource type="Animation" path="res://presentation/animations/airborne_thrown.tres" id="airborne_thrown"]
+[ext_resource type="Animation" uid="uid://dcboip2x63hfu" path="res://presentation/animations/alliance_flip.tres" id="alliance_flip"]
+[ext_resource type="Animation" uid="uid://dfgh6s60fx5qk" path="res://presentation/animations/block.tres" id="block"]
+[ext_resource type="Animation" uid="uid://cpd5l0oa3d6w8" path="res://presentation/animations/breaking_news_barrage.tres" id="breaking_news_barrage"]
+[ext_resource type="Animation" uid="uid://dnh70d7ibnefw" path="res://presentation/animations/bulldozer_development.tres" id="bulldozer_development"]
+[ext_resource type="Animation" path="res://presentation/animations/carried.tres" id="carried"]
+[ext_resource type="Animation" uid="uid://drx5tfdmg42br" path="res://presentation/animations/coalition_collapse.tres" id="coalition_collapse"]
+[ext_resource type="Animation" uid="uid://hfdtk3g2elm6" path="res://presentation/animations/crouch.tres" id="crouch"]
+[ext_resource type="Animation" uid="uid://ct6fid3huydig" path="res://presentation/animations/crouch_punch.tres" id="crouch_punch"]
+[ext_resource type="Animation" uid="uid://c6pd26wcrroea" path="res://presentation/animations/forward_punch.tres" id="forward_punch"]
+[ext_resource type="Animation" uid="uid://c0gd5mti3rni0" path="res://presentation/animations/gen_z_satyagraha.tres" id="gen_z_satyagraha"]
+[ext_resource type="Animation" uid="uid://dg8kcqxry4fhj" path="res://presentation/animations/grab.tres" id="grab"]
+[ext_resource type="Animation" uid="uid://b8ao6k2bc1sts" path="res://presentation/animations/hurt.tres" id="hurt"]
+[ext_resource type="Animation" uid="uid://6xmw0fcmqqu5" path="res://presentation/animations/idle.tres" id="idle"]
+[ext_resource type="Animation" uid="uid://ba8n2d4meqogj" path="res://presentation/animations/intro.tres" id="intro"]
+[ext_resource type="Animation" uid="uid://cnshty8krvedq" path="res://presentation/animations/jump.tres" id="jump"]
+[ext_resource type="Animation" uid="uid://my684ododkm2" path="res://presentation/animations/kick.tres" id="kick"]
+[ext_resource type="Animation" path="res://presentation/animations/knockdown.tres" id="knockdown"]
+[ext_resource type="Animation" uid="uid://b8gbaagntgnpw" path="res://presentation/animations/ko.tres" id="ko"]
+[ext_resource type="Animation" uid="uid://cxuwc7aju63a5" path="res://presentation/animations/launcher.tres" id="launcher"]
+[ext_resource type="Animation" uid="uid://dr4e0okfprchl" path="res://presentation/animations/parry.tres" id="parry"]
+[ext_resource type="Animation" uid="uid://crpasifatbyd2" path="res://presentation/animations/peoples_war_rush.tres" id="peoples_war_rush"]
+[ext_resource type="Animation" uid="uid://bu5wsw5he60kx" path="res://presentation/animations/punch.tres" id="punch"]
+[ext_resource type="Animation" path="res://presentation/animations/reset.tres" id="RESET"]
+[ext_resource type="Animation" uid="uid://we3yjssv4fsd" path="res://presentation/animations/royal_decree.tres" id="royal_decree"]
+[ext_resource type="Animation" path="res://presentation/animations/sky_throw_ko.tres" id="sky_throw_ko"]
+[ext_resource type="Animation" uid="uid://uppmcjh6do8c" path="res://presentation/animations/super.tres" id="super"]
+[ext_resource type="Animation" uid="uid://pk8ppo1wbrvk" path="res://presentation/animations/sweep.tres" id="sweep"]
+[ext_resource type="Animation" uid="uid://cg2o55gtqexuk" path="res://presentation/animations/terai_thunder.tres" id="terai_thunder"]
+[ext_resource type="Animation" uid="uid://c1rcotoh4nr5u" path="res://presentation/animations/walk.tres" id="walk"]
+[ext_resource type="Animation" uid="uid://b0rr50wcrcsm8" path="res://presentation/animations/win.tres" id="win"]
+
+[resource]
+resource_name = "Fighter Animations"
+_data = {
+&"RESET": ExtResource("RESET"),
+&"air_kick": ExtResource("air_kick"),
+&"air_punch": ExtResource("air_punch"),
+&"airborne_thrown": ExtResource("airborne_thrown"),
+&"alliance_flip": ExtResource("alliance_flip"),
+&"block": ExtResource("block"),
+&"breaking_news_barrage": ExtResource("breaking_news_barrage"),
+&"bulldozer_development": ExtResource("bulldozer_development"),
+&"carried": ExtResource("carried"),
+&"coalition_collapse": ExtResource("coalition_collapse"),
+&"crouch": ExtResource("crouch"),
+&"crouch_punch": ExtResource("crouch_punch"),
+&"forward_punch": ExtResource("forward_punch"),
+&"gen_z_satyagraha": ExtResource("gen_z_satyagraha"),
+&"grab": ExtResource("grab"),
+&"hurt": ExtResource("hurt"),
+&"idle": ExtResource("idle"),
+&"intro": ExtResource("intro"),
+&"jump": ExtResource("jump"),
+&"kick": ExtResource("kick"),
+&"knockdown": ExtResource("knockdown"),
+&"ko": ExtResource("ko"),
+&"launcher": ExtResource("launcher"),
+&"parry": ExtResource("parry"),
+&"peoples_war_rush": ExtResource("peoples_war_rush"),
+&"punch": ExtResource("punch"),
+&"royal_decree": ExtResource("royal_decree"),
+&"sky_throw_ko": ExtResource("sky_throw_ko"),
+&"super": ExtResource("super"),
+&"sweep": ExtResource("sweep"),
+&"terai_thunder": ExtResource("terai_thunder"),
+&"walk": ExtResource("walk"),
+&"win": ExtResource("win")
+}
