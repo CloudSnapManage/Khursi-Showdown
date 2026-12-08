@@ -1,0 +1,114 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+resource_name = "Pistol_Shoot"
+length = 0.633333
+step = 0.033333335
+tracks/0/type = "value"
+tracks/0/path = NodePath("Pelvis:position")
+tracks/0/interp = 1
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.002486, 0.774359, -0.030744), Vector3(0.002486, 0.774359, -0.030744)]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Pelvis:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-5.567688, -13.324283, 0), Vector3(-5.567688, -13.324283, 0)]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Pelvis/Torso:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(17.451528, -25.858621, -8.213926), Vector3(17.451528, -25.858621, -8.213926)]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Pelvis/Torso/Head:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.1, 0.133333, 0.166667, 0.2, 0.3, 0.333333, 0.366667, 0.466667, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(4.954116, 36.696721, 6.86052), Vector3(4.17235, 36.631658, 6.166243), Vector3(0.754057, 36.588688, 3.144062), Vector3(-0.015803, 36.633438, 2.462475), Vector3(0.08824, 36.508891, 2.779626), Vector3(0.382185, 36.195794, 3.598852), Vector3(2.09441, 35.03896, 7.080984), Vector3(2.781275, 34.837286, 7.912078), Vector3(3.420768, 34.818766, 8.238218), Vector3(4.59505, 35.516618, 7.809381), Vector3(4.933003, 36.435908, 7.078107), Vector3(4.954116, 36.696721, 6.86052)]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Pelvis/Torso/UpperArmL:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.2, 0.333333, 0.366667, 0.4, 0.433333, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-1.05414, 122.091131, -91.609459), Vector3(-9.299438, 110.949153, -83.291796), Vector3(-9.102343, 111.208576, -83.505985), Vector3(-8.560577, 111.9101, -84.086417), Vector3(-7.742425, 112.935748, -84.942111), Vector3(-5.566872, 115.488504, -87.116762), Vector3(-0.55542, 120.598864, -91.779219), Vector3(0.428529, 121.552158, -92.675602), Vector3(1.069334, 122.253206, -93.278214), Vector3(1.211384, 122.626806, -93.456877), Vector3(-0.749355, 122.182731, -91.871613), Vector3(-1.05414, 122.091131, -91.609459)]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Pelvis/Torso/UpperArmL/ForearmL:rotation_degrees")
+tracks/5/interp = 1
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.2, 0.333333, 0.366667, 0.4, 0.433333, 0.466667, 0.533333, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-28.200874, -50.123755, -0.000055), Vector3(-47.208171, -40.485434, -0.000045), Vector3(-46.703257, -40.708402, -0.000067), Vector3(-45.331772, -41.318469, -0.000035), Vector3(-43.300073, -42.231145, 0.000003), Vector3(-38.094432, -44.616369, -0.000035), Vector3(-26.840232, -49.95706, -0.000054), Vector3(-24.707339, -51.007596, -0.000045), Vector3(-23.32266, -51.722824, -0.000062), Vector3(-23.013843, -51.95704, -0.000049), Vector3(-23.962712, -51.638282, -0.000045), Vector3(-26.597367, -50.679414, -0.000039), Vector3(-27.471361, -50.373621, -0.000048), Vector3(-28.200874, -50.123755, -0.000055)]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Pelvis/ThighL:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(13.230435, -1.509168, -13.352294), Vector3(13.230435, -1.509168, -13.352294)]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Pelvis/ThighL/ShinL:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(14.124916, -42.35509, -0.002645), Vector3(14.124916, -42.35509, -0.002645)]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Pelvis/Torso/UpperArmR:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.133333, 0.3, 0.366667, 0.4, 0.466667, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-16.186022, -61.076038, 72.471423), Vector3(-21.465343, -54.215079, 63.88783), Vector3(-21.369559, -54.349022, 64.062807), Vector3(-20.700839, -55.273538, 65.262402), Vector3(-17.727626, -59.179338, 70.171014), Vector3(-16.772862, -60.364101, 71.613784), Vector3(-16.452927, -60.75375, 72.084023), Vector3(-16.186022, -61.076038, 72.471423), Vector3(-16.186022, -61.076038, 72.471423)]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Pelvis/Torso/UpperArmR/ForearmR:rotation_degrees")
+tracks/9/interp = 1
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.2, 0.3, 0.366667, 0.4, 0.466667, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-58.583336, 27.170596, 0.000043), Vector3(-74.198752, 19.457435, -0.000132), Vector3(-73.915904, 19.611641, -0.000022), Vector3(-73.131689, 20.035909, -0.000043), Vector3(-71.936855, 20.672483, -0.000009), Vector3(-68.673532, 22.356341, -0.000097), Vector3(-63.112991, 25.070692, -0.00004), Vector3(-60.301087, 26.384339, -0.000061), Vector3(-59.363489, 26.814901, -0.000004), Vector3(-58.583336, 27.170596, 0.000043), Vector3(-58.583336, 27.170596, 0.000043)]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Pelvis/ThighR:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-13.095828, -1.561963, 13.153684), Vector3(-13.095828, -1.561963, 13.153684)]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Pelvis/ThighR/ShinR:rotation_degrees")
+tracks/11/interp = 1
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.633333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(21.107853, 13.077274, -0.004627), Vector3(21.107853, 13.077274, -0.004627)]
+}

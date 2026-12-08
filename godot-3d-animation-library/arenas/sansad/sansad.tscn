@@ -1,0 +1,2276 @@
+[gd_scene load_steps=55 format=3]
+
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/DistantPeaks.obj" id="DistantPeaks"]
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/Foothills.obj" id="Foothills"]
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/Pediment.obj" id="Pediment"]
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/Tympanum.obj" id="Tympanum"]
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/FlagTrim.obj" id="FlagTrim"]
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/FlagField.obj" id="FlagField"]
+[ext_resource type="ArrayMesh" path="res://arenas/sansad/geometry/FlagSymbols.obj" id="FlagSymbols"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyGradient"]
+sky_top_color = Color(0.25098, 0.18824, 0.34902, 1)
+sky_horizon_color = Color(0.80784, 0.47451, 0.3451, 1)
+sky_curve = 0.48
+ground_bottom_color = Color(0.46275, 0.3098, 0.40784, 1)
+ground_horizon_color = Color(0.80784, 0.47451, 0.3451, 1)
+sun_angle_max = 8.0
+sun_curve = 0.22
+
+[sub_resource type="Sky" id="StageSky"]
+sky_material = SubResource("SkyGradient")
+
+[sub_resource type="Environment" id="StageEnvironment"]
+background_mode = 2
+sky = SubResource("StageSky")
+ambient_light_source = 2
+ambient_light_color = Color(0.76863, 0.65098, 0.7098, 1)
+ambient_light_energy = 0.64
+ambient_light_sky_contribution = 0.12
+reflected_light_source = 1
+fog_enabled = true
+fog_light_color = Color(0.46275, 0.3098, 0.40784, 1)
+fog_density = 0.008
+fog_sky_affect = 0.0
+
+[sub_resource type="StandardMaterial3D" id="Sandstone"]
+albedo_color = Color(0.71765, 0.63137, 0.57255, 1)
+roughness = 0.78
+
+[sub_resource type="StandardMaterial3D" id="Limestone"]
+albedo_color = Color(0.88235, 0.77255, 0.64314, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="Moulding"]
+albedo_color = Color(0.9451, 0.83922, 0.69412, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="BrickBeige"]
+albedo_color = Color(0.60392, 0.42745, 0.34902, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="Terracotta"]
+albedo_color = Color(0.52157, 0.36471, 0.32941, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="Copper"]
+albedo_color = Color(0.54902, 0.33725, 0.26667, 1)
+roughness = 0.84
+metallic = 0.21
+
+[sub_resource type="StandardMaterial3D" id="WeatheredRoof"]
+albedo_color = Color(0.39608, 0.34118, 0.35686, 1)
+roughness = 0.84
+metallic = 0.13
+
+[sub_resource type="StandardMaterial3D" id="Bronze"]
+albedo_color = Color(0.65882, 0.43922, 0.21961, 1)
+roughness = 0.84
+metallic = 0.18
+
+[sub_resource type="StandardMaterial3D" id="StoneShadow"]
+albedo_color = Color(0.72549, 0.60784, 0.50196, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="Timber"]
+albedo_color = Color(0.31765, 0.22745, 0.23922, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="Windows"]
+albedo_color = Color(0.8902, 0.63922, 0.4, 1)
+roughness = 0.34
+emission_enabled = true
+emission = Color(0.8902, 0.63922, 0.4, 1)
+emission_energy_multiplier = 0.43
+
+[sub_resource type="StandardMaterial3D" id="Iron"]
+albedo_color = Color(0.19216, 0.16078, 0.18824, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="LanternGlass"]
+albedo_color = Color(0.91765, 0.63922, 0.38039, 1)
+roughness = 0.84
+emission_enabled = true
+emission = Color(0.91765, 0.63922, 0.38039, 1)
+emission_energy_multiplier = 0.38
+
+[sub_resource type="StandardMaterial3D" id="GroundStone"]
+albedo_color = Color(0.39216, 0.34902, 0.38431, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="TileTone0"]
+albedo_color = Color(0.4549, 0.39216, 0.40392, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="TileTone1"]
+albedo_color = Color(0.4549, 0.38039, 0.41569, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="TileTone2"]
+albedo_color = Color(0.47059, 0.41176, 0.40392, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="TileTone3"]
+albedo_color = Color(0.47059, 0.40784, 0.39608, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="TileTone4"]
+albedo_color = Color(0.41961, 0.36863, 0.39608, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="PavingInlay"]
+albedo_color = Color(0.6549, 0.5098, 0.46667, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="SlateCurb"]
+albedo_color = Color(0.23529, 0.20392, 0.23529, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="RunnerFabric"]
+albedo_color = Color(0.49412, 0.20784, 0.27059, 1)
+roughness = 0.95
+
+[sub_resource type="StandardMaterial3D" id="RunnerTrim"]
+albedo_color = Color(0.74118, 0.57255, 0.4, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="GardenDark"]
+albedo_color = Color(0.28235, 0.28627, 0.31765, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="GardenMid"]
+albedo_color = Color(0.34118, 0.31765, 0.35294, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="FarHills"]
+albedo_color = Color(0.46667, 0.37255, 0.46275, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="NearHills"]
+albedo_color = Color(0.38824, 0.32549, 0.39608, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="SunDisc"]
+albedo_color = Color(1, 0.81961, 0.63137, 1)
+roughness = 0.84
+emission_enabled = true
+emission = Color(1, 0.81961, 0.63137, 1)
+emission_energy_multiplier = 0.49
+
+[sub_resource type="SphereMesh" id="UnitSphere"]
+radius = 0.5
+height = 1.0
+radial_segments = 16
+rings = 8
+
+[sub_resource type="BoxMesh" id="UnitBox"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="TorusMesh" id="TorusRim937"]
+inner_radius = 0.937
+outer_radius = 1.0
+rings = 32
+ring_segments = 8
+
+[sub_resource type="TorusMesh" id="TorusRim940"]
+inner_radius = 0.94
+outer_radius = 1.0
+rings = 32
+ring_segments = 8
+
+[sub_resource type="CylinderMesh" id="Cylinder12Top81"]
+top_radius = 0.405
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder12Top100"]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder6Top100"]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder24Top100"]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder10Top32"]
+top_radius = 0.16
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder8Top100"]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="FlagBlue"]
+albedo_color = Color(0.14118, 0.28627, 0.53333, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="FlagCrimson"]
+albedo_color = Color(0.84706, 0.16863, 0.28235, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="FlagWhite"]
+albedo_color = Color(0.98431, 0.93333, 0.85098, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="CylinderMesh" id="Cylinder6Top85"]
+top_radius = 0.425
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder6Top32"]
+top_radius = 0.16
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder8Top112"]
+top_radius = 0.56
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[node name="SansadBhawan" type="Node3D"]
+
+[node name="Lighting" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Lighting"]
+environment = SubResource("StageEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="Lighting"]
+rotation_degrees = Vector3(-39, -41, 0)
+light_color = Color(1, 0.81961, 0.67059, 1)
+light_energy = 0.77
+shadow_enabled = true
+directional_shadow_max_distance = 27.0
+directional_shadow_blend_splits = true
+directional_shadow_mode = 1
+
+[node name="SkyFill" type="DirectionalLight3D" parent="Lighting"]
+rotation_degrees = Vector3(-18, 149, 0)
+light_color = Color(0.76863, 0.65098, 0.7098, 1)
+light_energy = 0.22
+
+[node name="Horizon" type="Node3D" parent="."]
+
+[node name="DistantPeaks" type="MeshInstance3D" parent="Horizon"]
+cast_shadow = 0
+material_override = SubResource("FarHills")
+mesh = ExtResource("DistantPeaks")
+
+[node name="Foothills" type="MeshInstance3D" parent="Horizon"]
+cast_shadow = 0
+material_override = SubResource("NearHills")
+mesh = ExtResource("Foothills")
+
+[node name="SettingSun" type="MeshInstance3D" parent="Horizon"]
+position = Vector3(13.1, 7.8, -34)
+scale = Vector3(4.7, 4.7, 0.3)
+cast_shadow = 0
+material_override = SubResource("SunDisc")
+mesh = SubResource("UnitSphere")
+
+[node name="Forecourt" type="Node3D" parent="."]
+
+[node name="TerraceFoundation" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, -0.28, -2.8)
+scale = Vector3(44, 0.5, 20.3)
+material_override = SubResource("SlateCurb")
+mesh = SubResource("UnitBox")
+
+[node name="Paving" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, -0.09, -2.8)
+scale = Vector3(43, 0.17, 20.12)
+cast_shadow = 0
+material_override = SubResource("GroundStone")
+mesh = SubResource("UnitBox")
+
+[node name="Paver" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-11.05, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver2" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-9.35, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver3" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-7.65, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver4" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.95, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver5" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-4.25, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver6" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-2.55, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver7" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.85, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver8" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0.85, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver9" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(2.55, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver10" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(4.25, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver11" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(5.95, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver12" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(7.65, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver13" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(9.35, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver14" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(11.05, -0.025, -2.75)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver15" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-10.66, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver16" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-8.96, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver17" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-7.26, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver18" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.56, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver19" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-3.86, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver20" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-2.16, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver21" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.46, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver22" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(1.24, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver23" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(2.94, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver24" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(4.64, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver25" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(6.34, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver26" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(8.04, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver27" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(9.74, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver28" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(11.44, -0.025, -1.33)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver29" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-11.05, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver30" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-9.35, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver31" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-7.65, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver32" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.95, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver33" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-4.25, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver34" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-2.55, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver35" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.85, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver36" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0.85, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver37" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(2.55, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver38" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(4.25, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver39" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(5.95, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver40" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(7.65, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver41" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(9.35, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver42" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(11.05, -0.025, 0.09)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver43" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-10.66, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver44" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-8.96, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver45" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-7.26, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver46" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.56, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver47" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-3.86, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver48" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-2.16, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver49" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.46, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver50" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(1.24, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver51" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(2.94, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver52" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(4.64, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver53" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(6.34, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver54" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(8.04, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver55" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(9.74, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver56" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(11.44, -0.025, 1.51)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver57" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-11.05, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver58" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-9.35, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver59" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-7.65, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver60" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.95, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver61" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-4.25, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver62" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-2.55, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver63" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.85, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver64" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0.85, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver65" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(2.55, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver66" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(4.25, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver67" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(5.95, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver68" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(7.65, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver69" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(9.35, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver70" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(11.05, -0.025, 2.93)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver71" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-10.66, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver72" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-8.96, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver73" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-7.26, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver74" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.56, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone3")
+mesh = SubResource("UnitBox")
+
+[node name="Paver75" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-3.86, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone1")
+mesh = SubResource("UnitBox")
+
+[node name="Paver76" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-2.16, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver77" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.46, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver78" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(1.24, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver79" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(2.94, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver80" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(4.64, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone2")
+mesh = SubResource("UnitBox")
+
+[node name="Paver81" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(6.34, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver82" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(8.04, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="Paver83" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(9.74, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone4")
+mesh = SubResource("UnitBox")
+
+[node name="Paver84" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(11.44, -0.025, 4.35)
+scale = Vector3(1.675, 0.05, 1.385)
+cast_shadow = 0
+material_override = SubResource("TileTone0")
+mesh = SubResource("UnitBox")
+
+[node name="FightingLaneEdge" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, 0.004, -1.18)
+scale = Vector3(16, 0.009, 0.045)
+cast_shadow = 0
+material_override = SubResource("PavingInlay")
+mesh = SubResource("UnitBox")
+
+[node name="FightingLaneEdge2" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, 0.004, 1.12)
+scale = Vector3(16, 0.009, 0.045)
+cast_shadow = 0
+material_override = SubResource("PavingInlay")
+mesh = SubResource("UnitBox")
+
+[node name="LaneEndMarker" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-5.5, 0.004, 0)
+scale = Vector3(0.062, 0.01, 2.24)
+cast_shadow = 0
+material_override = SubResource("PavingInlay")
+mesh = SubResource("UnitBox")
+
+[node name="LaneEndMarker2" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(5.5, 0.004, 0)
+scale = Vector3(0.062, 0.01, 2.24)
+cast_shadow = 0
+material_override = SubResource("PavingInlay")
+mesh = SubResource("UnitBox")
+
+[node name="Runner" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, 0.012, -3.45)
+scale = Vector3(2, 0.02, 9.9)
+cast_shadow = 0
+material_override = SubResource("RunnerFabric")
+mesh = SubResource("UnitBox")
+
+[node name="RunnerStitch" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-0.94, 0.024, -3.45)
+scale = Vector3(0.042, 0.004, 9.9)
+cast_shadow = 0
+material_override = SubResource("RunnerTrim")
+mesh = SubResource("UnitBox")
+
+[node name="RunnerStitch2" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0.94, 0.024, -3.45)
+scale = Vector3(0.042, 0.004, 9.9)
+cast_shadow = 0
+material_override = SubResource("RunnerTrim")
+mesh = SubResource("UnitBox")
+
+[node name="CenterSeal" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, 0.018, 0)
+scale = Vector3(0.6, 0.09, 0.6)
+cast_shadow = 0
+material_override = SubResource("RunnerTrim")
+mesh = SubResource("TorusRim937")
+
+[node name="CenterSealInner" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(0, 0.018, 0)
+scale = Vector3(0.4, 0.064, 0.4)
+cast_shadow = 0
+material_override = SubResource("RunnerTrim")
+mesh = SubResource("TorusRim940")
+
+[node name="TerraceRetainingWall" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(-10.2, 0.16, -0.06)
+scale = Vector3(0.38, 0.42, 9.3)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="TerraceRetainingWall2" type="MeshInstance3D" parent="Forecourt"]
+position = Vector3(10.2, 0.16, -0.06)
+scale = Vector3(0.38, 0.42, 9.3)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="Parliament" type="Node3D" parent="."]
+position = Vector3(0, 0, -3.05)
+scale = Vector3(0.94, 0.76, 1)
+
+[node name="MainBlock" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 2.7, -9.64)
+scale = Vector3(12.9, 5.4, 4.1)
+material_override = SubResource("BrickBeige")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoBack" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 2.68, -7.45)
+scale = Vector3(10.9, 4.7, 0.36)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="Wing" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.8, 1.81, -9.5)
+scale = Vector3(5.25, 3.65, 4.6)
+material_override = SubResource("Terracotta")
+mesh = SubResource("UnitBox")
+
+[node name="WingCornice" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.8, 3.7, -9.5)
+scale = Vector3(5.48, 0.23, 4.76)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="WingCoping" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.8, 3.86, -9.5)
+scale = Vector3(5.56, 0.14, 4.85)
+material_override = SubResource("WeatheredRoof")
+mesh = SubResource("UnitBox")
+
+[node name="WingStoneBand" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.8, 1.14, -7.17)
+scale = Vector3(5.28, 0.145, 0.14)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-6.05, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-6.05, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-6.05, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.5, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.5, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-7.5, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-8.91, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-8.91, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-8.91, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-10.1, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-10.1, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-10.1, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="Wing2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.8, 1.81, -9.5)
+scale = Vector3(5.25, 3.65, 4.6)
+material_override = SubResource("Terracotta")
+mesh = SubResource("UnitBox")
+
+[node name="WingCornice2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.8, 3.7, -9.5)
+scale = Vector3(5.48, 0.23, 4.76)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="WingCoping2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.8, 3.86, -9.5)
+scale = Vector3(5.56, 0.14, 4.85)
+material_override = SubResource("WeatheredRoof")
+mesh = SubResource("UnitBox")
+
+[node name="WingStoneBand2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.8, 1.14, -7.17)
+scale = Vector3(5.28, 0.145, 0.14)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(6.05, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(6.05, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(6.05, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.5, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.5, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(7.5, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(8.91, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(8.91, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(8.91, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowFrame8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(10.1, 2.34, -7.15)
+scale = Vector3(0.58, 0.95, 0.1)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindow8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(10.1, 2.34, -7.09)
+scale = Vector3(0.37, 0.73, 0.03)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="WingWindowCrossbar8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(10.1, 2.34, -7.06)
+scale = Vector3(0.36, 0.055, 0.04)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoStep" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.11, -6.66)
+scale = Vector3(12.6, 0.22, 3.7)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="StepNosing" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.177, -4.828)
+scale = Vector3(12.69, 0.091, 0.097)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoStep2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.22, -6.86)
+scale = Vector3(12.15, 0.44, 3.3)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="StepNosing2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.397, -5.228)
+scale = Vector3(12.24, 0.091, 0.097)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoStep3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.33, -7.04)
+scale = Vector3(11.75, 0.66, 2.8)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="StepNosing3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.617, -5.658)
+scale = Vector3(11.84, 0.091, 0.097)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoStep4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.435, -7.21)
+scale = Vector3(11.4, 0.87, 2.4)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="StepNosing4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 0.827, -6.028)
+scale = Vector3(11.49, 0.091, 0.097)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="MainDoorFrame" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 2.05, -7.16)
+scale = Vector3(1.66, 2.38, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="MainDoor" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 2.05, -7.02)
+scale = Vector3(1.32, 2.18, 0.14)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="DoorSplit" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 2.05, -6.94)
+scale = Vector3(0.073, 2.18, 0.02)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="DoorHandle" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-0.15, 1.98, -6.9)
+scale = Vector3(0.04, 0.22, 0.04)
+material_override = SubResource("Bronze")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindowFrame" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.65, 2.57, -7.18)
+scale = Vector3(0.72, 2.13, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindow" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.65, 2.56, -7.05)
+scale = Vector3(0.49, 1.86, 0.05)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoMullion" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.65, 2.56, -7.02)
+scale = Vector3(0.056, 1.86, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoTransom" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.65, 2.78, -7.02)
+scale = Vector3(0.49, 0.058, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindowFrame2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.85, 2.57, -7.18)
+scale = Vector3(0.72, 2.13, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindow2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.85, 2.56, -7.05)
+scale = Vector3(0.49, 1.86, 0.05)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoMullion2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.85, 2.56, -7.02)
+scale = Vector3(0.056, 1.86, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoTransom2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.85, 2.78, -7.02)
+scale = Vector3(0.49, 0.058, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindowFrame3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.15, 2.57, -7.18)
+scale = Vector3(0.72, 2.13, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindow3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.15, 2.56, -7.05)
+scale = Vector3(0.49, 1.86, 0.05)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoMullion3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.15, 2.56, -7.02)
+scale = Vector3(0.056, 1.86, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoTransom3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.15, 2.78, -7.02)
+scale = Vector3(0.49, 0.058, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="DoorHandle2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0.15, 1.98, -6.9)
+scale = Vector3(0.04, 0.22, 0.04)
+material_override = SubResource("Bronze")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindowFrame4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.65, 2.57, -7.18)
+scale = Vector3(0.72, 2.13, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindow4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.65, 2.56, -7.05)
+scale = Vector3(0.49, 1.86, 0.05)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoMullion4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.65, 2.56, -7.02)
+scale = Vector3(0.056, 1.86, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoTransom4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.65, 2.78, -7.02)
+scale = Vector3(0.49, 0.058, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindowFrame5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.85, 2.57, -7.18)
+scale = Vector3(0.72, 2.13, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindow5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.85, 2.56, -7.05)
+scale = Vector3(0.49, 1.86, 0.05)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoMullion5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.85, 2.56, -7.02)
+scale = Vector3(0.056, 1.86, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoTransom5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.85, 2.78, -7.02)
+scale = Vector3(0.49, 0.058, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindowFrame6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.15, 2.57, -7.18)
+scale = Vector3(0.72, 2.13, 0.22)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoWindow6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.15, 2.56, -7.05)
+scale = Vector3(0.49, 1.86, 0.05)
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoMullion6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.15, 2.56, -7.02)
+scale = Vector3(0.056, 1.86, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="PorticoTransom6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.15, 2.78, -7.02)
+scale = Vector3(0.49, 0.058, 0.03)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.85, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.85, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.85, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.85, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-4.85, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.56, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.56, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.56, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.56, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.56, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.29, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.29, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.29, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.29, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.29, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.01, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.01, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.01, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.01, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.01, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.01, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.01, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.01, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.01, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.01, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.29, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.29, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.29, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.29, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.29, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(3.56, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(3.56, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(3.56, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(3.56, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(3.56, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnPlinth8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.85, 0.97, -5.93)
+scale = Vector3(0.65, 0.22, 0.65)
+material_override = SubResource("Sandstone")
+mesh = SubResource("UnitBox")
+
+[node name="ColumnShaft8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.85, 2.56, -5.93)
+scale = Vector3(0.46, 3, 0.46)
+material_override = SubResource("Limestone")
+mesh = SubResource("Cylinder12Top81")
+
+[node name="ColumnBase8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.85, 1.12, -5.93)
+scale = Vector3(0.56, 0.16, 0.56)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnNecking8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.85, 4.04, -5.93)
+scale = Vector3(0.49, 0.16, 0.49)
+material_override = SubResource("StoneShadow")
+mesh = SubResource("Cylinder12Top100")
+
+[node name="ColumnCapital8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(4.85, 4.21, -5.93)
+scale = Vector3(0.68, 0.2, 0.68)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="Entablature" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 4.48, -6.75)
+scale = Vector3(11.6, 0.44, 2.7)
+material_override = SubResource("Limestone")
+mesh = SubResource("UnitBox")
+
+[node name="CorniceLowerBand" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 4.29, -6.75)
+scale = Vector3(11.75, 0.1, 2.79)
+material_override = SubResource("Bronze")
+mesh = SubResource("UnitBox")
+
+[node name="CorniceCoping" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 4.7, -6.75)
+scale = Vector3(11.95, 0.19, 2.89)
+material_override = SubResource("Moulding")
+mesh = SubResource("UnitBox")
+
+[node name="Pediment" type="MeshInstance3D" parent="Parliament"]
+material_override = SubResource("Limestone")
+mesh = ExtResource("Pediment")
+
+[node name="Tympanum" type="MeshInstance3D" parent="Parliament"]
+cast_shadow = 0
+material_override = SubResource("Sandstone")
+mesh = ExtResource("Tympanum")
+
+[node name="PedimentRake" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-2.8, 5.56, -5.32)
+rotation_degrees = Vector3(74.62375, 90, 0)
+scale = Vector3(0.125, 5.80789, 0.125)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PedimentRake2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(2.8, 5.56, -5.32)
+rotation_degrees = Vector3(105.37625, 90, 0)
+scale = Vector3(0.125, 5.80789, 0.125)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="InscriptionPlaque" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 5.17, -5.29)
+scale = Vector3(3.24, 0.35, 0.066)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="ParliamentName" type="Label3D" parent="Parliament"]
+position = Vector3(0, 5.17, -5.245)
+rotation_degrees = Vector3(0, 0, 0)
+pixel_size = 0.0043
+modulate = Color(0.96863, 0.87451, 0.73725, 1)
+cast_shadow = 0
+text = "SANSAD BHAWAN"
+font_size = 68
+outline_size = 0
+
+[node name="DomeDrum" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 5.79, -8.94)
+scale = Vector3(3.38, 0.93, 3.38)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder24Top100")
+
+[node name="DomeRing" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 6.15, -8.94)
+scale = Vector3(3.58, 0.2, 3.58)
+material_override = SubResource("Moulding")
+mesh = SubResource("Cylinder24Top100")
+
+[node name="CopperDome" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 6.13, -8.94)
+scale = Vector3(3.25, 2.41, 3.25)
+material_override = SubResource("WeatheredRoof")
+mesh = SubResource("UnitSphere")
+
+[node name="DrumWindow" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.69, 5.92, -8.94)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow2" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.46358, 5.92, -8.095)
+rotation_degrees = Vector3(0, 60, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow3" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0.845, 5.92, -7.47642)
+rotation_degrees = Vector3(0, 30, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow4" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 5.92, -7.25)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow5" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-0.845, 5.92, -7.47642)
+rotation_degrees = Vector3(0, -30, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow6" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.46358, 5.92, -8.095)
+rotation_degrees = Vector3(0, -60, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow7" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.69, 5.92, -8.94)
+rotation_degrees = Vector3(0, -90, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow8" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-1.46358, 5.92, -9.785)
+rotation_degrees = Vector3(0, -120, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow9" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-0.845, 5.92, -10.40358)
+rotation_degrees = Vector3(0, -150, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow10" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-0, 5.92, -10.63)
+rotation_degrees = Vector3(0, -180, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow11" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0.845, 5.92, -10.40358)
+rotation_degrees = Vector3(0, -210, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DrumWindow12" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(1.46358, 5.92, -9.785)
+rotation_degrees = Vector3(0, -240, 0)
+scale = Vector3(0.16, 0.33, 0.086)
+cast_shadow = 0
+material_override = SubResource("Windows")
+mesh = SubResource("UnitBox")
+
+[node name="DomeFinial" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 7.46, -8.94)
+scale = Vector3(0.29, 0.4, 0.29)
+material_override = SubResource("Bronze")
+mesh = SubResource("Cylinder10Top32")
+
+[node name="FinialTip" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(0, 7.71, -8.94)
+scale = Vector3(0.15, 0.15, 0.15)
+material_override = SubResource("Bronze")
+mesh = SubResource("UnitSphere")
+
+[node name="FlagMast" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.6, 5.58, -6.46)
+scale = Vector3(0.075, 2.16, 0.075)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="FlagTrim" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.6, 5.64, -6.43)
+scale = Vector3(0.79, 0.79, 0.79)
+cast_shadow = 0
+material_override = SubResource("FlagBlue")
+mesh = ExtResource("FlagTrim")
+
+[node name="FlagField" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.6, 5.64, -6.43)
+scale = Vector3(0.79, 0.79, 0.79)
+cast_shadow = 0
+material_override = SubResource("FlagCrimson")
+mesh = ExtResource("FlagField")
+
+[node name="FlagSymbols" type="MeshInstance3D" parent="Parliament"]
+position = Vector3(-3.6, 5.64, -6.43)
+scale = Vector3(0.79, 0.79, 0.79)
+cast_shadow = 0
+material_override = SubResource("FlagWhite")
+mesh = ExtResource("FlagSymbols")
+
+[node name="StreetFurniture" type="Node3D" parent="."]
+
+[node name="RailPost" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-11.85, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-10.59125, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost3" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-9.3325, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost4" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-8.07375, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost5" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-6.815, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost6" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-5.55625, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost7" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-4.2975, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost8" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-3.03875, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost9" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-1.78, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="Handrail" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-6.815, 0.81, -3.9)
+scale = Vector3(10.19, 0.073, 0.15)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailCrossbar" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-6.815, 0.3645, -3.9)
+scale = Vector3(10.19, 0.028, 0.037)
+cast_shadow = 0
+material_override = SubResource("Bronze")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost10" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(1.78, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost11" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(3.03875, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost12" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(4.2975, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost13" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(5.55625, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost14" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(6.815, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost15" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(8.07375, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost16" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(9.3325, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost17" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(10.59125, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost18" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(11.85, 0.405, -3.9)
+scale = Vector3(0.09, 0.81, 0.09)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="Handrail2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(6.815, 0.81, -3.9)
+scale = Vector3(10.19, 0.073, 0.15)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitBox")
+
+[node name="RailCrossbar2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(6.815, 0.3645, -3.9)
+scale = Vector3(10.19, 0.028, 0.037)
+cast_shadow = 0
+material_override = SubResource("Bronze")
+mesh = SubResource("UnitBox")
+
+[node name="GardenBenchWest" type="Node3D" parent="StreetFurniture"]
+position = Vector3(-6, 0, -2.88)
+
+[node name="Seat" type="MeshInstance3D" parent="StreetFurniture/GardenBenchWest"]
+position = Vector3(0, 0.36, 0)
+scale = Vector3(1.48, 0.11, 0.37)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="Backrest" type="MeshInstance3D" parent="StreetFurniture/GardenBenchWest"]
+position = Vector3(0, 0.62, -0.19)
+rotation_degrees = Vector3(15, 0, 0)
+scale = Vector3(1.48, 0.34, 0.07)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="BenchSupport" type="MeshInstance3D" parent="StreetFurniture/GardenBenchWest"]
+position = Vector3(-0.58, 0.19, 0)
+scale = Vector3(0.09, 0.38, 0.31)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="BenchSupport2" type="MeshInstance3D" parent="StreetFurniture/GardenBenchWest"]
+position = Vector3(0.58, 0.19, 0)
+scale = Vector3(0.09, 0.38, 0.31)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="GardenLightWest" type="Node3D" parent="StreetFurniture"]
+position = Vector3(-4.05, 0, -4.13)
+
+[node name="Foot" type="MeshInstance3D" parent="StreetFurniture/GardenLightWest"]
+position = Vector3(0, 0.08, 0)
+scale = Vector3(0.33, 0.16, 0.33)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Post" type="MeshInstance3D" parent="StreetFurniture/GardenLightWest"]
+position = Vector3(0, 1.35, 0)
+scale = Vector3(0.071, 2.7, 0.071)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Lantern" type="MeshInstance3D" parent="StreetFurniture/GardenLightWest"]
+position = Vector3(0, 2.7, 0)
+scale = Vector3(0.3, 0.37, 0.3)
+material_override = SubResource("LanternGlass")
+mesh = SubResource("Cylinder6Top85")
+
+[node name="Canopy" type="MeshInstance3D" parent="StreetFurniture/GardenLightWest"]
+position = Vector3(0, 2.96, 0)
+scale = Vector3(0.46, 0.23, 0.46)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder6Top32")
+
+[node name="Finial" type="MeshInstance3D" parent="StreetFurniture/GardenLightWest"]
+position = Vector3(0, 3.113, 0)
+scale = Vector3(0.08, 0.08, 0.08)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitSphere")
+
+[node name="OuterLightWest" type="Node3D" parent="StreetFurniture"]
+position = Vector3(-9.25, 0, -4.12)
+
+[node name="Foot" type="MeshInstance3D" parent="StreetFurniture/OuterLightWest"]
+position = Vector3(0, 0.08, 0)
+scale = Vector3(0.33, 0.16, 0.33)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Post" type="MeshInstance3D" parent="StreetFurniture/OuterLightWest"]
+position = Vector3(0, 1.475, 0)
+scale = Vector3(0.071, 2.95, 0.071)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Lantern" type="MeshInstance3D" parent="StreetFurniture/OuterLightWest"]
+position = Vector3(0, 2.95, 0)
+scale = Vector3(0.3, 0.37, 0.3)
+material_override = SubResource("LanternGlass")
+mesh = SubResource("Cylinder6Top85")
+
+[node name="Canopy" type="MeshInstance3D" parent="StreetFurniture/OuterLightWest"]
+position = Vector3(0, 3.21, 0)
+scale = Vector3(0.46, 0.23, 0.46)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder6Top32")
+
+[node name="Finial" type="MeshInstance3D" parent="StreetFurniture/OuterLightWest"]
+position = Vector3(0, 3.363, 0)
+scale = Vector3(0.08, 0.08, 0.08)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-6.9, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-6.9, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenDark")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-8.02, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-8.02, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenMid")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter3" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-9.1, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary3" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-9.1, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenDark")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter4" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-10.38, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary4" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-10.38, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenMid")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenBenchEast" type="Node3D" parent="StreetFurniture"]
+position = Vector3(6, 0, -2.88)
+
+[node name="Seat" type="MeshInstance3D" parent="StreetFurniture/GardenBenchEast"]
+position = Vector3(0, 0.36, 0)
+scale = Vector3(1.48, 0.11, 0.37)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="Backrest" type="MeshInstance3D" parent="StreetFurniture/GardenBenchEast"]
+position = Vector3(0, 0.62, -0.19)
+rotation_degrees = Vector3(15, 0, 0)
+scale = Vector3(1.48, 0.34, 0.07)
+material_override = SubResource("Timber")
+mesh = SubResource("UnitBox")
+
+[node name="BenchSupport" type="MeshInstance3D" parent="StreetFurniture/GardenBenchEast"]
+position = Vector3(-0.58, 0.19, 0)
+scale = Vector3(0.09, 0.38, 0.31)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="BenchSupport2" type="MeshInstance3D" parent="StreetFurniture/GardenBenchEast"]
+position = Vector3(0.58, 0.19, 0)
+scale = Vector3(0.09, 0.38, 0.31)
+material_override = SubResource("Copper")
+mesh = SubResource("UnitBox")
+
+[node name="GardenLightEast" type="Node3D" parent="StreetFurniture"]
+position = Vector3(4.05, 0, -4.13)
+
+[node name="Foot" type="MeshInstance3D" parent="StreetFurniture/GardenLightEast"]
+position = Vector3(0, 0.08, 0)
+scale = Vector3(0.33, 0.16, 0.33)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Post" type="MeshInstance3D" parent="StreetFurniture/GardenLightEast"]
+position = Vector3(0, 1.35, 0)
+scale = Vector3(0.071, 2.7, 0.071)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Lantern" type="MeshInstance3D" parent="StreetFurniture/GardenLightEast"]
+position = Vector3(0, 2.7, 0)
+scale = Vector3(0.3, 0.37, 0.3)
+material_override = SubResource("LanternGlass")
+mesh = SubResource("Cylinder6Top85")
+
+[node name="Canopy" type="MeshInstance3D" parent="StreetFurniture/GardenLightEast"]
+position = Vector3(0, 2.96, 0)
+scale = Vector3(0.46, 0.23, 0.46)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder6Top32")
+
+[node name="Finial" type="MeshInstance3D" parent="StreetFurniture/GardenLightEast"]
+position = Vector3(0, 3.113, 0)
+scale = Vector3(0.08, 0.08, 0.08)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitSphere")
+
+[node name="OuterLightEast" type="Node3D" parent="StreetFurniture"]
+position = Vector3(9.25, 0, -4.12)
+
+[node name="Foot" type="MeshInstance3D" parent="StreetFurniture/OuterLightEast"]
+position = Vector3(0, 0.08, 0)
+scale = Vector3(0.33, 0.16, 0.33)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Post" type="MeshInstance3D" parent="StreetFurniture/OuterLightEast"]
+position = Vector3(0, 1.475, 0)
+scale = Vector3(0.071, 2.95, 0.071)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Lantern" type="MeshInstance3D" parent="StreetFurniture/OuterLightEast"]
+position = Vector3(0, 2.95, 0)
+scale = Vector3(0.3, 0.37, 0.3)
+material_override = SubResource("LanternGlass")
+mesh = SubResource("Cylinder6Top85")
+
+[node name="Canopy" type="MeshInstance3D" parent="StreetFurniture/OuterLightEast"]
+position = Vector3(0, 3.21, 0)
+scale = Vector3(0.46, 0.23, 0.46)
+material_override = SubResource("Iron")
+mesh = SubResource("Cylinder6Top32")
+
+[node name="Finial" type="MeshInstance3D" parent="StreetFurniture/OuterLightEast"]
+position = Vector3(0, 3.363, 0)
+scale = Vector3(0.08, 0.08, 0.08)
+material_override = SubResource("Iron")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter5" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(6.9, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary5" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(6.9, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenDark")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter6" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(8.02, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary6" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(8.02, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenMid")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter7" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(9.1, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary7" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(9.1, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenDark")
+mesh = SubResource("UnitSphere")
+
+[node name="GardenPlanter8" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(10.38, 0.14, -4.77)
+scale = Vector3(0.8, 0.28, 0.8)
+material_override = SubResource("Sandstone")
+mesh = SubResource("Cylinder8Top112")
+
+[node name="Topiary8" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(10.38, 0.53, -4.77)
+scale = Vector3(0.84, 0.83, 0.7)
+material_override = SubResource("GardenMid")
+mesh = SubResource("UnitSphere")

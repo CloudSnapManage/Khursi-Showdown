@@ -1,0 +1,153 @@
+[gd_resource type="AnimationLibrary" format=3]
+
+[sub_resource type="Animation" id="critique"]
+resource_name = "Critique Shout"
+length = 1.0
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/path = NodePath("Pelvis:position")
+tracks/0/interp = 1
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.0045, 0.7739, -0.031), Vector3(-0.012, 0.783, -0.013), Vector3(-0.017, 0.764, -0.026), Vector3(-0.005, 0.774, 0.014), Vector3(0.005, 0.773, 0.026), Vector3(0.005, 0.778, 0.025), Vector3(0.005, 0.776, 0.022), Vector3(0.011, 0.785, 0.014), Vector3(0.0045, 0.7739, -0.031)]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Pelvis:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-5.3413, -13.3243, -0.0), Vector3(-2, -3, -2), Vector3(-3, -7, -3), Vector3(3, 6, 1), Vector3(3, 6, 1), Vector3(3, 6, 1), Vector3(3, 6, 1), Vector3(1, 4, 1), Vector3(-5.3413, -13.3243, -0.0)]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Pelvis/Torso:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(21.2533, 0.064, 0.0724), Vector3(-5, -11, -2), Vector3(-11, -16, -3), Vector3(15, 5, 3), Vector3(18, 4, 3), Vector3(15, 4, 2), Vector3(16, 3, 3), Vector3(5, -1, 1), Vector3(21.2533, 0.064, 0.0724)]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Pelvis/Torso/Head:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-1.6925, 11.0017, -0.2983), Vector3(-7, 8, 2), Vector3(-16, 12, 3), Vector3(-12, -8, -4), Vector3(-15, -8, -4), Vector3(-12, -6, -3), Vector3(-13, -5, -4), Vector3(-1, 1, -2), Vector3(-1.6925, 11.0017, -0.2983)]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Pelvis/Torso/UpperArmL:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(4.3398, -14.9399, -20.0341), Vector3(-45, -6, -14), Vector3(-57, -5, -6), Vector3(-63, -2, -5), Vector3(-62, -2, -5), Vector3(-63, -2, -5), Vector3(-62, -2, -5), Vector3(-48, -5, -14), Vector3(4.3398, -14.9399, -20.0341)]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Pelvis/Torso/UpperArmL/ForearmL:rotation_degrees")
+tracks/5/interp = 1
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-43.7279, 19.0667, -0.0), Vector3(-87, 6, 18), Vector3(-91, 5, 30), Vector3(-88, 3, 31), Vector3(-88, 3, 31), Vector3(-89, 3, 30), Vector3(-88, 3, 30), Vector3(-79, 4, 20), Vector3(-43.7279, 19.0667, -0.0)]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Pelvis/Torso/UpperArmR:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(2.3855, 0.451, 18.3284), Vector3(-25, 12, 35), Vector3(2, 23, 42), Vector3(-97, 9, 10), Vector3(-91, 8, 14), Vector3(-88, 7, 16), Vector3(-91, 7, 14), Vector3(-51, 9, 32), Vector3(2.3855, 0.451, 18.3284)]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Pelvis/Torso/UpperArmR/ForearmR:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-32.5483, -5.4144, 0.9966), Vector3(-90, -8, -10), Vector3(-103, -7, -12), Vector3(-15, -13, -30), Vector3(-20, -14, -34), Vector3(-23, -14, -31), Vector3(-20, -13, -33), Vector3(-67, -8, -18), Vector3(-32.5483, -5.4144, 0.9966)]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Pelvis/ThighL:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(12.9533, -1.4928, -13.5003), Vector3(-16, 1, -9), Vector3(-22, 2, -12), Vector3(-28, -2, -13), Vector3(-28, -2, -13), Vector3(-28, -2, -13), Vector3(-26, -2, -13), Vector3(-19, -1, -9), Vector3(12.9533, -1.4928, -13.5003)]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Pelvis/ThighL/ShinL:rotation_degrees")
+tracks/9/interp = 1
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(14.124, -42.3571, -0.0027), Vector3(32, 0, 0), Vector3(38, 0, 0), Vector3(37, 0, 0), Vector3(35, 0, 0), Vector3(35, 0, 0), Vector3(35, 0, 0), Vector3(31, 0, 0), Vector3(14.124, -42.3571, -0.0027)]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Pelvis/ThighR:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-13.5406, -1.6015, 13.0532), Vector3(-5, -2, 10), Vector3(-12, -2, 13), Vector3(5, 2, 14), Vector3(7, 2, 14), Vector3(7, 2, 14), Vector3(6, 2, 14), Vector3(4, 1, 11), Vector3(-13.5406, -1.6015, 13.0532)]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Pelvis/ThighR/ShinR:rotation_degrees")
+tracks/11/interp = 1
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(21.4468, 13.0867, -0.0047), Vector3(17, 0, 0), Vector3(25, 0, 0), Vector3(20, 0, 0), Vector3(17, 0, 0), Vector3(17, 0, 0), Vector3(18, 0, 0), Vector3(15, 0, 0), Vector3(21.4468, 13.0867, -0.0047)]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Pelvis/Torso/UpperArmR/ForearmR/HandR/Index:rotation_degrees")
+tracks/12/interp = 1
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-98, 0, 0), Vector3(-99, 0, 0), Vector3(-85, 0, 0), Vector3(-2, 0, 0), Vector3(-6, 0, 0), Vector3(-8, 0, 0), Vector3(-6, 0, 0), Vector3(-66, 0, 0), Vector3(-98, 0, 0)]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Pelvis/Torso/PalluTail:rotation_degrees")
+tracks/13/interp = 1
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 1), Vector3(1, -1, 1), Vector3(-2, -1, 2), Vector3(1, 0, 1), Vector3(-1, 1, 0), Vector3(-1, 0, -1), Vector3(1, 0, 1), Vector3(0, 0, 0)]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Pelvis/Torso/Head:blend_shapes/Rebuke")
+tracks/14/interp = 1
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.225, 0.275, 0.41, 0.54, 0.68, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.24, 0.8, 1.0, 0.95, 0.98, 0.92, 0.67, 0.0]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Pelvis/Torso/Head/Mouth:blend_shapes/Voice")
+tracks/15/interp = 1
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 0.12, 0.215, 0.25, 0.3, 0.36, 0.45, 0.49, 0.53, 0.58, 0.63, 0.67, 0.72, 0.79, 0.85, 0.91, 0.96, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.15, 0.035, 0.76, 1.0, 0.92, 0.37, 0.1, 0.66, 0.15, 0.2, 0.88, 0.76, 0.62, 0.38, 0.13, 0.025, 0.0]
+}
+
+[resource]
+_data = { &"critique_shout": SubResource("critique") }

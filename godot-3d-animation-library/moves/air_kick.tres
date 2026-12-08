@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/move_definition.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = &"air_kick"
+display_name = "Air Kick"
+animation = &"air_kick"
+sound = &"kick"
+startup_frames = 6
+active_frames = 5
+recovery_frames = 11
+damage = 60.0
+reach = 87.0
+hit_bottom = 40.0
+hit_top = 112.0
+hitstun_frames = 18
+blockstun_frames = 12
+knockback = 120.0
+meter_gain = 9.0
