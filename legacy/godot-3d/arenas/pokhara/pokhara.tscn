@@ -1,0 +1,2841 @@
+[gd_scene load_steps=77 format=3]
+
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/MountainBlueFacets.obj" id="MountainBlueFacets"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/MountainShadowFaces.obj" id="MountainShadowFaces"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/MountainRidgeFaces.obj" id="MountainRidgeFaces"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/MountainSnowShade.obj" id="MountainSnowShade"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/MountainSnowfields.obj" id="MountainSnowfields"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/MountainSnowHighlights.obj" id="MountainSnowHighlights"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/LakeFoothillsFar.obj" id="LakeFoothillsFar"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/LakeFoothills.obj" id="LakeFoothills"]
+[ext_resource type="Shader" path="res://arenas/pokhara/lake.gdshader" id="LakeRipples"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/PagodaRoof1.obj" id="PagodaRoof1"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/PagodaRoof2.obj" id="PagodaRoof2"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/PagodaRoof3.obj" id="PagodaRoof3"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/BoatHull.obj" id="BoatHull"]
+[ext_resource type="ArrayMesh" path="res://arenas/pokhara/geometry/BoatSail.obj" id="BoatSail"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyGradient"]
+sky_top_color = Color(0.21569, 0.41569, 0.53333, 1)
+sky_horizon_color = Color(0.84706, 0.67843, 0.56863, 1)
+sky_curve = 0.48
+ground_bottom_color = Color(0.55294, 0.63922, 0.72941, 1)
+ground_horizon_color = Color(0.84706, 0.67843, 0.56863, 1)
+sun_angle_max = 8.0
+sun_curve = 0.22
+
+[sub_resource type="Sky" id="StageSky"]
+sky_material = SubResource("SkyGradient")
+
+[sub_resource type="Environment" id="StageEnvironment"]
+background_mode = 2
+sky = SubResource("StageSky")
+ambient_light_source = 2
+ambient_light_color = Color(0.71373, 0.79608, 0.86275, 1)
+ambient_light_energy = 0.64
+ambient_light_sky_contribution = 0.12
+reflected_light_source = 1
+fog_enabled = true
+fog_light_color = Color(0.55294, 0.63922, 0.72941, 1)
+fog_density = 0.0046
+fog_sky_affect = 0.0
+
+[sub_resource type="StandardMaterial3D" id="GraniteBlue"]
+albedo_color = Color(0.39608, 0.50196, 0.52941, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="GraniteShadow"]
+albedo_color = Color(0.35294, 0.43922, 0.54902, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="GraniteRidge"]
+albedo_color = Color(0.51765, 0.56863, 0.63922, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="SnowShadow"]
+albedo_color = Color(0.56863, 0.66667, 0.78039, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="SnowRock"]
+albedo_color = Color(0.74902, 0.81176, 0.85098, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="SunlitSnow"]
+albedo_color = Color(0.90196, 0.8549, 0.79608, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="ForestEdge"]
+albedo_color = Color(0.25098, 0.42353, 0.42745, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="ForestHills"]
+albedo_color = Color(0.4, 0.53725, 0.53725, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="IslandRock"]
+albedo_color = Color(0.36078, 0.41961, 0.40392, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="IslandTop"]
+albedo_color = Color(0.47843, 0.52941, 0.42353, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ConifersDark"]
+albedo_color = Color(0.24314, 0.40784, 0.4, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ConifersMid"]
+albedo_color = Color(0.33333, 0.4902, 0.45098, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ConifersLight"]
+albedo_color = Color(0.38039, 0.53725, 0.48627, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="PineTrunks"]
+albedo_color = Color(0.36471, 0.34902, 0.33725, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="TerraceBasalt"]
+albedo_color = Color(0.31373, 0.36471, 0.38039, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ShoreSlab0"]
+albedo_color = Color(0.41961, 0.47451, 0.46275, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ShoreSlab1"]
+albedo_color = Color(0.41569, 0.46667, 0.46275, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ShoreSlab2"]
+albedo_color = Color(0.47059, 0.51373, 0.4902, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="ShoreSlab3"]
+albedo_color = Color(0.4549, 0.51373, 0.52157, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckBeams"]
+albedo_color = Color(0.39608, 0.30588, 0.28235, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="LacqueredRail"]
+albedo_color = Color(0.50588, 0.40784, 0.32941, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckPlanks0"]
+albedo_color = Color(0.67843, 0.54902, 0.45098, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckPlanks1"]
+albedo_color = Color(0.63137, 0.50588, 0.41569, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckPlanks2"]
+albedo_color = Color(0.68627, 0.58039, 0.47059, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckPlanks3"]
+albedo_color = Color(0.6549, 0.56471, 0.47451, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckPlanks4"]
+albedo_color = Color(0.66667, 0.5451, 0.47451, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckPlanks5"]
+albedo_color = Color(0.6902, 0.59608, 0.4902, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckGrain"]
+albedo_color = Color(0.55294, 0.46275, 0.4, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="WeatheredIron"]
+albedo_color = Color(0.32157, 0.36471, 0.38431, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="DeckBrass"]
+albedo_color = Color(0.82353, 0.66275, 0.46667, 1)
+roughness = 0.84
+metallic = 0.11
+
+[sub_resource type="StandardMaterial3D" id="FlagFabric0"]
+albedo_color = Color(0.28235, 0.53725, 0.73333, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="FlagFabric1"]
+albedo_color = Color(0.88627, 0.82353, 0.72157, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="FlagFabric2"]
+albedo_color = Color(0.78824, 0.36078, 0.45098, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="FlagFabric3"]
+albedo_color = Color(0.41569, 0.68627, 0.56471, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="FlagFabric4"]
+albedo_color = Color(0.87451, 0.64314, 0.39216, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="PagodaTerracotta"]
+albedo_color = Color(0.4549, 0.30588, 0.32549, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="PagodaEdge"]
+albedo_color = Color(0.73725, 0.50196, 0.4, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="PagodaTimber"]
+albedo_color = Color(0.55294, 0.38824, 0.31373, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="PagodaFrame"]
+albedo_color = Color(0.39608, 0.31765, 0.29804, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="PagodaWindow"]
+albedo_color = Color(0.26667, 0.21961, 0.25098, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="InnSign"]
+albedo_color = Color(0.32157, 0.33725, 0.31373, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="FinialMetal"]
+albedo_color = Color(0.91373, 0.72941, 0.45098, 1)
+roughness = 0.84
+metallic = 0.16
+
+[sub_resource type="StandardMaterial3D" id="LampPaper"]
+albedo_color = Color(1, 0.80784, 0.58431, 1)
+roughness = 0.84
+emission_enabled = true
+emission = Color(1, 0.80784, 0.58431, 1)
+emission_energy_multiplier = 0.58
+
+[sub_resource type="StandardMaterial3D" id="LakeBoatTeak"]
+albedo_color = Color(0.56863, 0.38824, 0.3098, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="LakeBoatPaint"]
+albedo_color = Color(0.34118, 0.4902, 0.51373, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="SailLinen"]
+albedo_color = Color(0.9098, 0.87451, 0.78431, 1)
+roughness = 0.84
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="PaleSun"]
+albedo_color = Color(1, 0.76078, 0.5451, 1)
+roughness = 0.84
+emission_enabled = true
+emission = Color(1, 0.76078, 0.5451, 1)
+emission_energy_multiplier = 0.36
+
+[sub_resource type="SphereMesh" id="UnitSphere"]
+radius = 0.5
+height = 1.0
+radial_segments = 16
+rings = 8
+
+[sub_resource type="ShaderMaterial" id="LakeMaterial"]
+shader = ExtResource("LakeRipples")
+
+[sub_resource type="PlaneMesh" id="LakeSurfaceMesh"]
+size = Vector2(160, 133)
+
+[sub_resource type="CylinderMesh" id="Cylinder10Top80"]
+top_radius = 0.4
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder10Top91"]
+top_radius = 0.455
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 10
+rings = 1
+
+[sub_resource type="BoxMesh" id="UnitBox"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="Cylinder6Top100"]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder10Top5"]
+top_radius = 0.025
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder8Top100"]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder9Top10"]
+top_radius = 0.05
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 9
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder6Top85"]
+top_radius = 0.425
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Cylinder6Top32"]
+top_radius = 0.16
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[node name="PokharaLakeside" type="Node3D"]
+
+[node name="Lighting" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Lighting"]
+environment = SubResource("StageEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="Lighting"]
+rotation_degrees = Vector3(-38, -48, 0)
+light_color = Color(1, 0.8902, 0.77255, 1)
+light_energy = 0.76
+shadow_enabled = true
+directional_shadow_max_distance = 27.0
+directional_shadow_blend_splits = true
+directional_shadow_mode = 1
+
+[node name="SkyFill" type="DirectionalLight3D" parent="Lighting"]
+rotation_degrees = Vector3(-18, 149, 0)
+light_color = Color(0.71373, 0.79608, 0.86275, 1)
+light_energy = 0.22
+
+[node name="AnnapurnaRange" type="Node3D" parent="."]
+
+[node name="MountainBlueFacets" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("GraniteBlue")
+mesh = ExtResource("MountainBlueFacets")
+
+[node name="MountainShadowFaces" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("GraniteShadow")
+mesh = ExtResource("MountainShadowFaces")
+
+[node name="MountainRidgeFaces" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("GraniteRidge")
+mesh = ExtResource("MountainRidgeFaces")
+
+[node name="MountainSnowShade" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("SnowShadow")
+mesh = ExtResource("MountainSnowShade")
+
+[node name="MountainSnowfields" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("SnowRock")
+mesh = ExtResource("MountainSnowfields")
+
+[node name="MountainSnowHighlights" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("SunlitSnow")
+mesh = ExtResource("MountainSnowHighlights")
+
+[node name="LakeFoothillsFar" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("ForestHills")
+mesh = ExtResource("LakeFoothillsFar")
+
+[node name="LakeFoothills" type="MeshInstance3D" parent="AnnapurnaRange"]
+cast_shadow = 0
+material_override = SubResource("ForestEdge")
+mesh = ExtResource("LakeFoothills")
+
+[node name="MorningSun" type="MeshInstance3D" parent="AnnapurnaRange"]
+position = Vector3(18.2, 13.2, -64)
+scale = Vector3(5.35, 5.35, 0.26)
+cast_shadow = 0
+material_override = SubResource("PaleSun")
+mesh = SubResource("UnitSphere")
+
+[node name="PhewaLake" type="Node3D" parent="."]
+
+[node name="LakeSurface" type="MeshInstance3D" parent="PhewaLake"]
+position = Vector3(0, -0.68, -68.7)
+cast_shadow = 0
+material_override = SubResource("LakeMaterial")
+mesh = SubResource("LakeSurfaceMesh")
+
+[node name="IslandRockShelf" type="MeshInstance3D" parent="PhewaLake"]
+position = Vector3(-6.82, -0.53, -8)
+scale = Vector3(4.45, 1.25, 3.65)
+material_override = SubResource("IslandRock")
+mesh = SubResource("Cylinder10Top80")
+
+[node name="IslandGrass" type="MeshInstance3D" parent="PhewaLake"]
+position = Vector3(-6.82, 0.1, -8)
+scale = Vector3(3.74, 0.18, 3.22)
+material_override = SubResource("IslandTop")
+mesh = SubResource("Cylinder10Top91")
+
+[node name="LakesidePagoda" type="Node3D" parent="PhewaLake"]
+position = Vector3(-6.47, 0.18, -7.65)
+rotation_degrees = Vector3(0, -13, 0)
+
+[node name="StoneFoundation" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 0.12, 0)
+scale = Vector3(2.83, 0.24, 2.75)
+material_override = SubResource("TerraceBasalt")
+mesh = SubResource("UnitBox")
+
+[node name="StonePlinth" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 0.264, 0)
+scale = Vector3(2.32, 0.11, 2.3)
+material_override = SubResource("ShoreSlab1")
+mesh = SubResource("UnitBox")
+
+[node name="Sanctum" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 0.83, 0)
+scale = Vector3(1.46, 1.06, 1.39)
+material_override = SubResource("PagodaTimber")
+mesh = SubResource("UnitBox")
+
+[node name="Door" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 0.71, 0.702)
+scale = Vector3(0.43, 0.76, 0.048)
+material_override = SubResource("PagodaWindow")
+mesh = SubResource("UnitBox")
+
+[node name="DoorPilaster" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.61, 0.82, 0.725)
+scale = Vector3(0.14, 1.13, 0.13)
+material_override = SubResource("PagodaFrame")
+mesh = SubResource("UnitBox")
+
+[node name="DoorPilaster2" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.61, 0.82, 0.725)
+scale = Vector3(0.14, 1.13, 0.13)
+material_override = SubResource("PagodaFrame")
+mesh = SubResource("UnitBox")
+
+[node name="DoorHeader" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 1.17, 0.735)
+scale = Vector3(1.23, 0.18, 0.14)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="LatticeWindow" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.45, 0.87, 0.716)
+scale = Vector3(0.26, 0.37, 0.045)
+material_override = SubResource("PagodaFrame")
+mesh = SubResource("UnitBox")
+
+[node name="TimberLattice" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.523, 0.87, 0.741)
+scale = Vector3(0.023, 0.34, 0.018)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="TimberLattice2" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.45, 0.87, 0.741)
+scale = Vector3(0.023, 0.34, 0.018)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="TimberLattice3" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.377, 0.87, 0.741)
+scale = Vector3(0.023, 0.34, 0.018)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="LatticeWindow2" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.45, 0.87, 0.716)
+scale = Vector3(0.26, 0.37, 0.045)
+material_override = SubResource("PagodaFrame")
+mesh = SubResource("UnitBox")
+
+[node name="TimberLattice4" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.377, 0.87, 0.741)
+scale = Vector3(0.023, 0.34, 0.018)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="TimberLattice5" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.45, 0.87, 0.741)
+scale = Vector3(0.023, 0.34, 0.018)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="TimberLattice6" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.523, 0.87, 0.741)
+scale = Vector3(0.023, 0.34, 0.018)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("UnitBox")
+
+[node name="PagodaRoof1" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 1.304, 0)
+material_override = SubResource("PagodaTerracotta")
+mesh = ExtResource("PagodaRoof1")
+
+[node name="RoofRidgeTrim" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.675, 1.354, 1.2154)
+rotation_degrees = Vector3(94.2306, 86.9979, 0)
+scale = Vector3(0.05, 1.35555, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim2" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.675, 1.354, 1.2154)
+rotation_degrees = Vector3(85.7694, 93.0021, 0)
+scale = Vector3(0.05, 1.35555, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim3" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.9855, 1.659, 0.8378)
+rotation_degrees = Vector3(62.97661, 133.19262, 0)
+scale = Vector3(0.05, 1.12247, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim4" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(1.3905, 1.354, 0.59)
+rotation_degrees = Vector3(94.83268, 176.07314, 0)
+scale = Vector3(0.05, 1.187, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim5" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(1.3905, 1.354, -0.59)
+rotation_degrees = Vector3(85.16732, -176.07314, 0)
+scale = Vector3(0.05, 1.187, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim6" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.9855, 1.659, 0.8378)
+rotation_degrees = Vector3(62.97661, -133.19262, 0)
+scale = Vector3(0.05, 1.12247, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim7" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.675, 1.354, -1.2154)
+rotation_degrees = Vector3(94.2306, -93.0021, 0)
+scale = Vector3(0.05, 1.35555, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim8" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.675, 1.354, -1.2154)
+rotation_degrees = Vector3(85.7694, -86.9979, 0)
+scale = Vector3(0.05, 1.35555, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim9" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.9855, 1.659, -0.8378)
+rotation_degrees = Vector3(62.97661, -46.80738, 0)
+scale = Vector3(0.05, 1.12247, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim10" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-1.3905, 1.354, -0.59)
+rotation_degrees = Vector3(94.83268, -3.92686, 0)
+scale = Vector3(0.05, 1.187, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim11" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-1.3905, 1.354, 0.59)
+rotation_degrees = Vector3(85.16732, 3.92686, 0)
+scale = Vector3(0.05, 1.187, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim12" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.9855, 1.659, -0.8378)
+rotation_degrees = Vector3(62.97661, 46.80738, 0)
+scale = Vector3(0.05, 1.12247, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="UpperShrine" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 1.782, 0)
+scale = Vector3(1.0764, 0.45, 0.9434)
+material_override = SubResource("PagodaTimber")
+mesh = SubResource("UnitBox")
+
+[node name="PagodaRoof2" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 2.02, 0)
+material_override = SubResource("PagodaTerracotta")
+mesh = ExtResource("PagodaRoof2")
+
+[node name="RoofRidgeTrim13" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.5175, 2.07, 0.9167)
+rotation_degrees = Vector3(95.51141, 87.04649, 0)
+scale = Vector3(0.05, 1.04119, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim14" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.5175, 2.07, 0.9167)
+rotation_degrees = Vector3(84.48859, 92.95351, 0)
+scale = Vector3(0.05, 1.04119, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim15" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.75555, 2.335, 0.6319)
+rotation_degrees = Vector3(60.52542, 132.72557, 0)
+scale = Vector3(0.05, 0.87392, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim16" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(1.06605, 2.07, 0.445)
+rotation_degrees = Vector3(96.39542, 176.00864, 0)
+scale = Vector3(0.05, 0.89775, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim17" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(1.06605, 2.07, -0.445)
+rotation_degrees = Vector3(83.60458, -176.00864, 0)
+scale = Vector3(0.05, 0.89775, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim18" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.75555, 2.335, 0.6319)
+rotation_degrees = Vector3(60.52542, -132.72557, 0)
+scale = Vector3(0.05, 0.87392, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim19" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.5175, 2.07, -0.9167)
+rotation_degrees = Vector3(95.51141, -92.95351, 0)
+scale = Vector3(0.05, 1.04119, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim20" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.5175, 2.07, -0.9167)
+rotation_degrees = Vector3(84.48859, -87.04649, 0)
+scale = Vector3(0.05, 1.04119, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim21" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.75555, 2.335, -0.6319)
+rotation_degrees = Vector3(60.52542, -47.27443, 0)
+scale = Vector3(0.05, 0.87392, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim22" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-1.06605, 2.07, -0.445)
+rotation_degrees = Vector3(96.39542, -3.99136, 0)
+scale = Vector3(0.05, 0.89775, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim23" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-1.06605, 2.07, 0.445)
+rotation_degrees = Vector3(83.60458, 3.99136, 0)
+scale = Vector3(0.05, 0.89775, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim24" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.75555, 2.335, -0.6319)
+rotation_degrees = Vector3(60.52542, 47.27443, 0)
+scale = Vector3(0.05, 0.87392, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="UpperShrine2" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 2.392, 0)
+scale = Vector3(0.7488, 0.45, 0.6731)
+material_override = SubResource("PagodaTimber")
+mesh = SubResource("UnitBox")
+
+[node name="PagodaRoof3" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 2.63, 0)
+material_override = SubResource("PagodaTerracotta")
+mesh = ExtResource("PagodaRoof3")
+
+[node name="RoofRidgeTrim25" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.36, 2.68, 0.65405)
+rotation_degrees = Vector3(97.89625, 86.97092, 0)
+scale = Vector3(0.05, 0.72791, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim26" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.36, 2.68, 0.65405)
+rotation_degrees = Vector3(82.10375, 93.02908, 0)
+scale = Vector3(0.05, 0.72791, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim27" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.5256, 2.9, 0.45085)
+rotation_degrees = Vector3(57.58996, 133.44898, 0)
+scale = Vector3(0.05, 0.63436, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim28" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.7416, 2.68, 0.3175)
+rotation_degrees = Vector3(98.92915, 176.10808, 0)
+scale = Vector3(0.05, 0.64428, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim29" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.7416, 2.68, -0.3175)
+rotation_degrees = Vector3(81.07085, -176.10808, 0)
+scale = Vector3(0.05, 0.64428, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim30" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.5256, 2.9, 0.45085)
+rotation_degrees = Vector3(57.58996, -133.44898, 0)
+scale = Vector3(0.05, 0.63436, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim31" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.36, 2.68, -0.65405)
+rotation_degrees = Vector3(97.89625, -93.02908, 0)
+scale = Vector3(0.05, 0.72791, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim32" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.36, 2.68, -0.65405)
+rotation_degrees = Vector3(82.10375, -86.97092, 0)
+scale = Vector3(0.05, 0.72791, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim33" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0.5256, 2.9, -0.45085)
+rotation_degrees = Vector3(57.58996, -46.55102, 0)
+scale = Vector3(0.05, 0.63436, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim34" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.7416, 2.68, -0.3175)
+rotation_degrees = Vector3(98.92915, -3.89192, 0)
+scale = Vector3(0.05, 0.64428, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim35" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.7416, 2.68, 0.3175)
+rotation_degrees = Vector3(81.07085, 3.89192, 0)
+scale = Vector3(0.05, 0.64428, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="RoofRidgeTrim36" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(-0.5256, 2.9, -0.45085)
+rotation_degrees = Vector3(57.58996, 46.55102, 0)
+scale = Vector3(0.05, 0.63436, 0.05)
+material_override = SubResource("PagodaEdge")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PagodaSpire" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 3.25, 0)
+scale = Vector3(0.33, 0.52, 0.33)
+material_override = SubResource("FinialMetal")
+mesh = SubResource("Cylinder10Top5")
+
+[node name="PagodaFinial" type="MeshInstance3D" parent="PhewaLake/LakesidePagoda"]
+position = Vector3(0, 3.55, 0)
+scale = Vector3(0.085, 0.09, 0.085)
+material_override = SubResource("FinialMetal")
+mesh = SubResource("UnitSphere")
+
+[node name="ShorePine1" type="Node3D" parent="PhewaLake"]
+position = Vector3(-8.87, -0.03, -9.04)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine1"]
+position = Vector3(0, 1.219, 0)
+scale = Vector3(0.2756, 2.438, 0.28885)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine1"]
+position = Vector3(0, 1.219, 0)
+scale = Vector3(1.749, 1.2455, 1.749)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine1"]
+position = Vector3(0, 1.71985, 0)
+scale = Vector3(1.43895, 1.2455, 1.43895)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine1"]
+position = Vector3(0, 2.2207, 0)
+scale = Vector3(1.1289, 1.2455, 1.1289)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="ShorePine2" type="Node3D" parent="PhewaLake"]
+position = Vector3(-5.82, -0.03, -9.2)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine2"]
+position = Vector3(0, 1.173, 0)
+scale = Vector3(0.2652, 2.346, 0.27795)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine2"]
+position = Vector3(0, 1.173, 0)
+scale = Vector3(1.683, 1.1985, 1.683)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine2"]
+position = Vector3(0, 1.65495, 0)
+scale = Vector3(1.38465, 1.1985, 1.38465)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine2"]
+position = Vector3(0, 2.1369, 0)
+scale = Vector3(1.0863, 1.1985, 1.0863)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="ShorePine3" type="Node3D" parent="PhewaLake"]
+position = Vector3(-8.24, -0.03, -7.87)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine3"]
+position = Vector3(0, 1.0672, 0)
+scale = Vector3(0.24128, 2.1344, 0.25288)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine3"]
+position = Vector3(0, 1.0672, 0)
+scale = Vector3(1.5312, 1.0904, 1.5312)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine3"]
+position = Vector3(0, 1.50568, 0)
+scale = Vector3(1.25976, 1.0904, 1.25976)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine3"]
+position = Vector3(0, 1.94416, 0)
+scale = Vector3(0.98832, 1.0904, 0.98832)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="ShorePine4" type="Node3D" parent="PhewaLake"]
+position = Vector3(-8.49, -0.03, -5.89)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine4"]
+position = Vector3(0, 0.7866, 0)
+scale = Vector3(0.17784, 1.5732, 0.18639)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine4"]
+position = Vector3(0, 0.7866, 0)
+scale = Vector3(1.1286, 0.8037, 1.1286)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine4"]
+position = Vector3(0, 1.10979, 0)
+scale = Vector3(0.92853, 0.8037, 0.92853)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine4"]
+position = Vector3(0, 1.43298, 0)
+scale = Vector3(0.72846, 0.8037, 0.72846)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="ShorePine5" type="Node3D" parent="PhewaLake"]
+position = Vector3(-9.4, -0.03, -5.56)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine5"]
+position = Vector3(0, 0.759, 0)
+scale = Vector3(0.1716, 1.518, 0.17985)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine5"]
+position = Vector3(0, 0.759, 0)
+scale = Vector3(1.089, 0.7755, 1.089)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine5"]
+position = Vector3(0, 1.07085, 0)
+scale = Vector3(0.89595, 0.7755, 0.89595)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine5"]
+position = Vector3(0, 1.3827, 0)
+scale = Vector3(0.7029, 0.7755, 0.7029)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="ShorePine6" type="Node3D" parent="PhewaLake"]
+position = Vector3(13.9, -0.03, -16.5)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine6"]
+position = Vector3(0, 1.081, 0)
+scale = Vector3(0.2444, 2.162, 0.25615)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine6"]
+position = Vector3(0, 1.081, 0)
+scale = Vector3(1.551, 1.1045, 1.551)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine6"]
+position = Vector3(0, 1.52515, 0)
+scale = Vector3(1.27605, 1.1045, 1.27605)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine6"]
+position = Vector3(0, 1.9693, 0)
+scale = Vector3(1.0011, 1.1045, 1.0011)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="ShorePine7" type="Node3D" parent="PhewaLake"]
+position = Vector3(16.4, -0.03, -17.6)
+
+[node name="Trunk" type="MeshInstance3D" parent="PhewaLake/ShorePine7"]
+position = Vector3(0, 1.219, 0)
+scale = Vector3(0.2756, 2.438, 0.28885)
+material_override = SubResource("PineTrunks")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Crown" type="MeshInstance3D" parent="PhewaLake/ShorePine7"]
+position = Vector3(0, 1.219, 0)
+scale = Vector3(1.749, 1.2455, 1.749)
+material_override = SubResource("ConifersDark")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown2" type="MeshInstance3D" parent="PhewaLake/ShorePine7"]
+position = Vector3(0, 1.71985, 0)
+scale = Vector3(1.43895, 1.2455, 1.43895)
+material_override = SubResource("ConifersMid")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="Crown3" type="MeshInstance3D" parent="PhewaLake/ShorePine7"]
+position = Vector3(0, 2.2207, 0)
+scale = Vector3(1.1289, 1.2455, 1.1289)
+material_override = SubResource("ConifersLight")
+mesh = SubResource("Cylinder9Top10")
+
+[node name="DhowOffThePier" type="Node3D" parent="PhewaLake"]
+position = Vector3(5.05, -0.67, -6.95)
+rotation_degrees = Vector3(0, -13, 0)
+
+[node name="BoatHull" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+material_override = SubResource("LakeBoatTeak")
+mesh = ExtResource("BoatHull")
+
+[node name="Gunwale" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(-1.105, 0.205, 0.194)
+rotation_degrees = Vector3(87.25198, 51.62653, 0)
+scale = Vector3(0.063, 0.62573, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale2" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(-0.065, 0.215, 0.3915)
+rotation_degrees = Vector3(90.36034, 89.74776, 0)
+scale = Vector3(0.063, 1.59005, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale3" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(1.04, 0.22, 0.1975)
+rotation_degrees = Vector3(88.4416, 122.50108, 0)
+scale = Vector3(0.063, 0.73541, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale4" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(1.04, 0.22, -0.1975)
+rotation_degrees = Vector3(91.5584, -122.50108, 0)
+scale = Vector3(0.063, 0.73541, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale5" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(-0.065, 0.215, -0.3915)
+rotation_degrees = Vector3(89.63966, -89.74776, 0)
+scale = Vector3(0.063, 1.59005, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale6" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(-1.105, 0.205, -0.194)
+rotation_degrees = Vector3(92.74802, -51.62653, 0)
+scale = Vector3(0.063, 0.62573, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Thwart" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(-0.53, 0.119, 0)
+scale = Vector3(0.27, 0.044, 0.66)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="Thwart2" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(0.46, 0.119, 0)
+scale = Vector3(0.27, 0.044, 0.66)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="Mast" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+position = Vector3(-0.41, 0.8, 0)
+scale = Vector3(0.047, 1.64, 0.047)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="BoatSail" type="MeshInstance3D" parent="PhewaLake/DhowOffThePier"]
+material_override = SubResource("SailLinen")
+mesh = ExtResource("BoatSail")
+
+[node name="PhewaRowboat" type="Node3D" parent="PhewaLake"]
+position = Vector3(-2.97, -0.67, -9.43)
+rotation_degrees = Vector3(0, 18, 0)
+
+[node name="BoatHull" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+material_override = SubResource("LakeBoatPaint")
+mesh = ExtResource("BoatHull")
+
+[node name="Gunwale" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(-1.105, 0.205, 0.194)
+rotation_degrees = Vector3(87.25198, 51.62653, 0)
+scale = Vector3(0.063, 0.62573, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale2" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(-0.065, 0.215, 0.3915)
+rotation_degrees = Vector3(90.36034, 89.74776, 0)
+scale = Vector3(0.063, 1.59005, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale3" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(1.04, 0.22, 0.1975)
+rotation_degrees = Vector3(88.4416, 122.50108, 0)
+scale = Vector3(0.063, 0.73541, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale4" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(1.04, 0.22, -0.1975)
+rotation_degrees = Vector3(91.5584, -122.50108, 0)
+scale = Vector3(0.063, 0.73541, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale5" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(-0.065, 0.215, -0.3915)
+rotation_degrees = Vector3(89.63966, -89.74776, 0)
+scale = Vector3(0.063, 1.59005, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale6" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(-1.105, 0.205, -0.194)
+rotation_degrees = Vector3(92.74802, -51.62653, 0)
+scale = Vector3(0.063, 0.62573, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Thwart" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(-0.53, 0.119, 0)
+scale = Vector3(0.27, 0.044, 0.66)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="Thwart2" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(0.46, 0.119, 0)
+scale = Vector3(0.27, 0.044, 0.66)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="Paddle" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(-0.05, 0.215, 0.31)
+rotation_degrees = Vector3(89.61529, 67.91283, 0)
+scale = Vector3(0.068, 1.48933, 0.068)
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PaddleBlade" type="MeshInstance3D" parent="PhewaLake/PhewaRowboat"]
+position = Vector3(0.7, 0.245, 0.6)
+rotation_degrees = Vector3(0, -10, 0)
+scale = Vector3(0.45, 0.041, 0.17)
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="FarWaterTaxi" type="Node3D" parent="PhewaLake"]
+position = Vector3(1.7, -0.67, -14.6)
+rotation_degrees = Vector3(0, 8, 0)
+
+[node name="BoatHull" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+material_override = SubResource("LakeBoatPaint")
+mesh = ExtResource("BoatHull")
+
+[node name="Gunwale" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(-1.105, 0.205, 0.194)
+rotation_degrees = Vector3(87.25198, 51.62653, 0)
+scale = Vector3(0.063, 0.62573, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale2" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(-0.065, 0.215, 0.3915)
+rotation_degrees = Vector3(90.36034, 89.74776, 0)
+scale = Vector3(0.063, 1.59005, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale3" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(1.04, 0.22, 0.1975)
+rotation_degrees = Vector3(88.4416, 122.50108, 0)
+scale = Vector3(0.063, 0.73541, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale4" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(1.04, 0.22, -0.1975)
+rotation_degrees = Vector3(91.5584, -122.50108, 0)
+scale = Vector3(0.063, 0.73541, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale5" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(-0.065, 0.215, -0.3915)
+rotation_degrees = Vector3(89.63966, -89.74776, 0)
+scale = Vector3(0.063, 1.59005, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Gunwale6" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(-1.105, 0.205, -0.194)
+rotation_degrees = Vector3(92.74802, -51.62653, 0)
+scale = Vector3(0.063, 0.62573, 0.063)
+material_override = SubResource("DeckBrass")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="Thwart" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(-0.53, 0.119, 0)
+scale = Vector3(0.27, 0.044, 0.66)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="Thwart2" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(0.46, 0.119, 0)
+scale = Vector3(0.27, 0.044, 0.66)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="Paddle" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(-0.05, 0.215, 0.31)
+rotation_degrees = Vector3(89.61529, 67.91283, 0)
+scale = Vector3(0.068, 1.48933, 0.068)
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PaddleBlade" type="MeshInstance3D" parent="PhewaLake/FarWaterTaxi"]
+position = Vector3(0.7, 0.245, 0.6)
+rotation_degrees = Vector3(0, -10, 0)
+scale = Vector3(0.45, 0.041, 0.17)
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="Terrace" type="Node3D" parent="."]
+
+[node name="RetainingPlatform" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.29, 1.42)
+scale = Vector3(33, 0.49, 8.2)
+material_override = SubResource("TerraceBasalt")
+mesh = SubResource("UnitBox")
+
+[node name="UndersideJoists" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.123, 1.32)
+scale = Vector3(33, 0.13, 8.18)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-16.23, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-16.23, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-16.23, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-16.117, 0.002, 2.74)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-15.63, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank3" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-15.03, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail3" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-15.03, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail4" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-15.03, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank4" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-14.43, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-14.317, 0.002, 2.38)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank5" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-13.83, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail5" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-13.83, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail6" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-13.83, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank6" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-13.23, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank7" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-12.63, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail7" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-12.63, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail8" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-12.63, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak3" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-12.517, 0.002, 2.62)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank8" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-12.03, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank9" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-11.43, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail9" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-11.43, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail10" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-11.43, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank10" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-10.83, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak4" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-10.717, 0.002, 2.26)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank11" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-10.23, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail11" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-10.23, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail12" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-10.23, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank12" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-9.63, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank13" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-9.03, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail13" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-9.03, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail14" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-9.03, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak5" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-8.917, 0.002, 2.5)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank14" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-8.43, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank15" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-7.83, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail15" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-7.83, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail16" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-7.83, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank16" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-7.23, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak6" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-7.117, 0.002, 2.74)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank17" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-6.63, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail17" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-6.63, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail18" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-6.63, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank18" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-6.03, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank19" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-5.43, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail19" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-5.43, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail20" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-5.43, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak7" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-5.317, 0.002, 2.38)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank20" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-4.83, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank21" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-4.23, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail21" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-4.23, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail22" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-4.23, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank22" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-3.63, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak8" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-3.517, 0.002, 2.62)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank23" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-3.03, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail23" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-3.03, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail24" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-3.03, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank24" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-2.43, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank25" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-1.83, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail25" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-1.83, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail26" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-1.83, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak9" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-1.717, 0.002, 2.26)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank26" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-1.23, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank27" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-0.63, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail27" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-0.63, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail28" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-0.63, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank28" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-0.03, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak10" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0.083, 0.002, 2.5)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank29" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0.57, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail29" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0.57, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail30" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0.57, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank30" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(1.17, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank31" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(1.77, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail31" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(1.77, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail32" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(1.77, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak11" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(1.883, 0.002, 2.74)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank32" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(2.37, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank33" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(2.97, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail33" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(2.97, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail34" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(2.97, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank34" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(3.57, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak12" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(3.683, 0.002, 2.38)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank35" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(4.17, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail35" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(4.17, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail36" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(4.17, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank36" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(4.77, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank37" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.37, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail37" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.37, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail38" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.37, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak13" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.483, 0.002, 2.62)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank38" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.97, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank39" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(6.57, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail39" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(6.57, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail40" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(6.57, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank40" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(7.17, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak14" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(7.283, 0.002, 2.26)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank41" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(7.77, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail41" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(7.77, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail42" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(7.77, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank42" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(8.37, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank43" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(8.97, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail43" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(8.97, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail44" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(8.97, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak15" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(9.083, 0.002, 2.5)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank44" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(9.57, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank45" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(10.17, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail45" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(10.17, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail46" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(10.17, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank46" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(10.77, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak16" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(10.883, 0.002, 2.74)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank47" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(11.37, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail47" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(11.37, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail48" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(11.37, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank48" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(11.97, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank49" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(12.57, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail49" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(12.57, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail50" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(12.57, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak17" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(12.683, 0.002, 2.38)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank50" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(13.17, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank51" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(13.77, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail51" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(13.77, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail52" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(13.77, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank52" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(14.37, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak18" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(14.483, 0.002, 2.62)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank53" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(14.97, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks3")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail53" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(14.97, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail54" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(14.97, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank54" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(15.57, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="DeckPlank55" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(16.17, -0.033, 1.21)
+scale = Vector3(0.592, 0.066, 8)
+cast_shadow = 0
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail55" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(16.17, 0.001, -2.48)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="DeckNail56" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(16.17, 0.001, 4.9)
+scale = Vector3(0.033, 0.004, 0.033)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="TimberStreak19" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(16.283, 0.002, 2.26)
+scale = Vector3(0.014, 0.003, 1.71)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="EdgeBeam" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.018, -2.76)
+scale = Vector3(33, 0.12, 0.17)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="EdgeBeam2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.018, 5.15)
+scale = Vector3(33, 0.12, 0.17)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="LaneEdge" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, 0.006, -1.16)
+scale = Vector3(15, 0.012, 0.037)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="LaneEdge2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, 0.006, 1.13)
+scale = Vector3(15, 0.012, 0.037)
+cast_shadow = 0
+material_override = SubResource("DeckGrain")
+mesh = SubResource("UnitBox")
+
+[node name="LaneBrassMarker" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-5.5, 0.008, 0)
+scale = Vector3(0.044, 0.016, 2.24)
+cast_shadow = 0
+material_override = SubResource("DeckBrass")
+mesh = SubResource("UnitBox")
+
+[node name="LaneBrassMarker2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.5, 0.008, 0)
+scale = Vector3(0.044, 0.016, 2.24)
+cast_shadow = 0
+material_override = SubResource("DeckBrass")
+mesh = SubResource("UnitBox")
+
+[node name="JettyStep" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.1, -2.62)
+scale = Vector3(3.04, 0.14, 0.47)
+material_override = SubResource("DeckPlanks4")
+mesh = SubResource("UnitBox")
+
+[node name="JettyStep2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.21, -2.92)
+scale = Vector3(3.04, 0.14, 0.47)
+material_override = SubResource("DeckPlanks5")
+mesh = SubResource("UnitBox")
+
+[node name="JettyStep3" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.32, -3.22)
+scale = Vector3(3.04, 0.14, 0.47)
+material_override = SubResource("DeckPlanks0")
+mesh = SubResource("UnitBox")
+
+[node name="JettyStep4" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.43, -3.52)
+scale = Vector3(3.04, 0.14, 0.47)
+material_override = SubResource("DeckPlanks1")
+mesh = SubResource("UnitBox")
+
+[node name="JettyStep5" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(0, -0.54, -3.82)
+scale = Vector3(3.04, 0.14, 0.47)
+material_override = SubResource("DeckPlanks2")
+mesh = SubResource("UnitBox")
+
+[node name="FoundationStanchion" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-5.6, -0.39, -2.71)
+scale = Vector3(0.2, 0.84, 0.2)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="FoundationStanchion2" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(-0.97, -0.39, -2.71)
+scale = Vector3(0.2, 0.84, 0.2)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="FoundationStanchion3" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(1.02, -0.39, -2.71)
+scale = Vector3(0.2, 0.84, 0.2)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="FoundationStanchion4" type="MeshInstance3D" parent="Terrace"]
+position = Vector3(5.65, -0.39, -2.71)
+scale = Vector3(0.2, 0.84, 0.2)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="StreetFurniture" type="Node3D" parent="."]
+
+[node name="RailPost" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-14.9, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-13.70545, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost3" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-12.51091, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost4" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-11.31636, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost5" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-10.12182, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost6" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-8.92727, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost7" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-7.73273, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost8" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-6.53818, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost9" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-5.34364, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost10" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-4.14909, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost11" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-2.95455, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost12" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-1.76, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="Handrail" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-8.33, 0.57, -2.75)
+scale = Vector3(13.26, 0.073, 0.15)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailCrossbar" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(-8.33, 0.2565, -2.75)
+scale = Vector3(13.26, 0.028, 0.037)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost13" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(1.76, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost14" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(2.95455, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost15" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(4.14909, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost16" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(5.34364, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost17" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(6.53818, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost18" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(7.73273, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost19" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(8.92727, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost20" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(10.12182, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost21" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(11.31636, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost22" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(12.51091, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost23" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(13.70545, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailPost24" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(14.9, 0.285, -2.75)
+scale = Vector3(0.09, 0.57, 0.09)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="Handrail2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(8.33, 0.57, -2.75)
+scale = Vector3(13.26, 0.073, 0.15)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="RailCrossbar2" type="MeshInstance3D" parent="StreetFurniture"]
+position = Vector3(8.33, 0.2565, -2.75)
+scale = Vector3(13.26, 0.028, 0.037)
+cast_shadow = 0
+material_override = SubResource("WeatheredIron")
+mesh = SubResource("UnitBox")
+
+[node name="LakeBench" type="Node3D" parent="StreetFurniture"]
+position = Vector3(-4.71, 0, -2.1)
+
+[node name="Seat" type="MeshInstance3D" parent="StreetFurniture/LakeBench"]
+position = Vector3(0, 0.36, 0)
+scale = Vector3(1.48, 0.11, 0.37)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="Backrest" type="MeshInstance3D" parent="StreetFurniture/LakeBench"]
+position = Vector3(0, 0.62, -0.19)
+rotation_degrees = Vector3(15, 0, 0)
+scale = Vector3(1.48, 0.34, 0.07)
+material_override = SubResource("LacqueredRail")
+mesh = SubResource("UnitBox")
+
+[node name="BenchSupport" type="MeshInstance3D" parent="StreetFurniture/LakeBench"]
+position = Vector3(-0.58, 0.19, 0)
+scale = Vector3(0.09, 0.38, 0.31)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="BenchSupport2" type="MeshInstance3D" parent="StreetFurniture/LakeBench"]
+position = Vector3(0.58, 0.19, 0)
+scale = Vector3(0.09, 0.38, 0.31)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="WestWharfLantern" type="Node3D" parent="StreetFurniture"]
+position = Vector3(-7.6, 0, -3.01)
+
+[node name="Foot" type="MeshInstance3D" parent="StreetFurniture/WestWharfLantern"]
+position = Vector3(0, 0.08, 0)
+scale = Vector3(0.33, 0.16, 0.33)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Post" type="MeshInstance3D" parent="StreetFurniture/WestWharfLantern"]
+position = Vector3(0, 1.42, 0)
+scale = Vector3(0.071, 2.84, 0.071)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Lantern" type="MeshInstance3D" parent="StreetFurniture/WestWharfLantern"]
+position = Vector3(0, 2.84, 0)
+scale = Vector3(0.3, 0.37, 0.3)
+material_override = SubResource("LampPaper")
+mesh = SubResource("Cylinder6Top85")
+
+[node name="Canopy" type="MeshInstance3D" parent="StreetFurniture/WestWharfLantern"]
+position = Vector3(0, 3.1, 0)
+scale = Vector3(0.46, 0.23, 0.46)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder6Top32")
+
+[node name="Finial" type="MeshInstance3D" parent="StreetFurniture/WestWharfLantern"]
+position = Vector3(0, 3.253, 0)
+scale = Vector3(0.08, 0.08, 0.08)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitSphere")
+
+[node name="EastWharfLantern" type="Node3D" parent="StreetFurniture"]
+position = Vector3(7.8, 0, -3.01)
+
+[node name="Foot" type="MeshInstance3D" parent="StreetFurniture/EastWharfLantern"]
+position = Vector3(0, 0.08, 0)
+scale = Vector3(0.33, 0.16, 0.33)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Post" type="MeshInstance3D" parent="StreetFurniture/EastWharfLantern"]
+position = Vector3(0, 1.42, 0)
+scale = Vector3(0.071, 2.84, 0.071)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="Lantern" type="MeshInstance3D" parent="StreetFurniture/EastWharfLantern"]
+position = Vector3(0, 2.84, 0)
+scale = Vector3(0.3, 0.37, 0.3)
+material_override = SubResource("LampPaper")
+mesh = SubResource("Cylinder6Top85")
+
+[node name="Canopy" type="MeshInstance3D" parent="StreetFurniture/EastWharfLantern"]
+position = Vector3(0, 3.1, 0)
+scale = Vector3(0.46, 0.23, 0.46)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder6Top32")
+
+[node name="Finial" type="MeshInstance3D" parent="StreetFurniture/EastWharfLantern"]
+position = Vector3(0, 3.253, 0)
+scale = Vector3(0.08, 0.08, 0.08)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitSphere")
+
+[node name="LandingSign" type="Node3D" parent="StreetFurniture"]
+position = Vector3(5.2, 0, -2.94)
+rotation_degrees = Vector3(0, -9, 0)
+
+[node name="SignSupport" type="MeshInstance3D" parent="StreetFurniture/LandingSign"]
+position = Vector3(-0.67, 0.79, 0)
+scale = Vector3(0.1, 1.58, 0.12)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="SignSupport2" type="MeshInstance3D" parent="StreetFurniture/LandingSign"]
+position = Vector3(0.67, 0.79, 0)
+scale = Vector3(0.1, 1.58, 0.12)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("UnitBox")
+
+[node name="WayfindingBoard" type="MeshInstance3D" parent="StreetFurniture/LandingSign"]
+position = Vector3(0, 1.43, 0.05)
+scale = Vector3(1.64, 0.51, 0.12)
+material_override = SubResource("InnSign")
+mesh = SubResource("UnitBox")
+
+[node name="WayfindingLettering" type="Label3D" parent="StreetFurniture/LandingSign"]
+position = Vector3(0, 1.53, 0.119)
+rotation_degrees = Vector3(0, 0, 0)
+pixel_size = 0.0037
+modulate = Color(0.96863, 0.84314, 0.68627, 1)
+cast_shadow = 0
+text = "PHEWA LAKE"
+font_size = 51
+outline_size = 0
+
+[node name="WayfindingDistrict" type="Label3D" parent="StreetFurniture/LandingSign"]
+position = Vector3(0, 1.3, 0.119)
+rotation_degrees = Vector3(0, 0, 0)
+pixel_size = 0.0035
+modulate = Color(0.87451, 0.75294, 0.6549, 1)
+cast_shadow = 0
+text = "POKHARA"
+font_size = 37
+outline_size = 0
+
+[node name="PrayerFlags" type="Node3D" parent="."]
+
+[node name="FlagMast" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-10.9, 1.8, -3.4)
+scale = Vector3(0.063, 3.6, 0.063)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="FlagMast2" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(10.9, 1.8, -3.4)
+scale = Vector3(0.063, 3.6, 0.063)
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder8Top100")
+
+[node name="PrayerFlagCord" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-8.24, 3.36, -3.36)
+rotation_degrees = Vector3(95.155, 89.13847, 0)
+scale = Vector3(0.022, 5.34221, 0.022)
+cast_shadow = 0
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PrayerFlag" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-10.6606, 3.4804, -3.3784)
+rotation_degrees = Vector3(2, 10, -5)
+scale = Vector3(0.24, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric0")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag2" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-9.9956, 3.391, -3.3684)
+rotation_degrees = Vector3(5, 1, -2)
+scale = Vector3(0.289, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag3" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-9.3306, 3.3016, -3.3584)
+rotation_degrees = Vector3(8, -8, 1)
+scale = Vector3(0.338, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag4" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-8.6656, 3.3004, -3.3484)
+rotation_degrees = Vector3(2, -17, 4)
+scale = Vector3(0.24, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric3")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag5" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-8.0006, 3.211, -3.3384)
+rotation_degrees = Vector3(5, 10, 7)
+scale = Vector3(0.289, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric4")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag6" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-7.3356, 3.1216, -3.3284)
+rotation_degrees = Vector3(8, 1, -5)
+scale = Vector3(0.338, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric0")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag7" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-6.6706, 3.1204, -3.3184)
+rotation_degrees = Vector3(2, -8, -2)
+scale = Vector3(0.24, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag8" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-6.0056, 3.031, -3.3084)
+rotation_degrees = Vector3(5, -17, 1)
+scale = Vector3(0.289, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlagCord2" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-2.79, 3.03, -3.315)
+rotation_degrees = Vector3(91.84761, 89.89732, 0)
+scale = Vector3(0.022, 5.58291, 0.022)
+cast_shadow = 0
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PrayerFlag9" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-5.3289, 2.9845, -3.30155)
+rotation_degrees = Vector3(2, 10, -5)
+scale = Vector3(0.24, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag10" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-4.6314, 2.9326, -3.3003)
+rotation_degrees = Vector3(5, 1, -2)
+scale = Vector3(0.289, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric3")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag11" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-3.9339, 2.9689, -3.29905)
+rotation_degrees = Vector3(8, -8, 1)
+scale = Vector3(0.338, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric4")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag12" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-3.2364, 2.917, -3.2978)
+rotation_degrees = Vector3(2, -17, 4)
+scale = Vector3(0.24, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric0")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag13" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-2.5389, 2.8651, -3.29655)
+rotation_degrees = Vector3(5, 10, 7)
+scale = Vector3(0.289, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag14" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-1.8414, 2.9014, -3.2953)
+rotation_degrees = Vector3(8, 1, -5)
+scale = Vector3(0.338, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag15" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-1.1439, 2.8495, -3.29405)
+rotation_degrees = Vector3(2, -8, -2)
+scale = Vector3(0.24, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric3")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag16" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(-0.4464, 2.7976, -3.2928)
+rotation_degrees = Vector3(5, -17, 1)
+scale = Vector3(0.289, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric4")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlagCord3" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(2.9, 3.03, -3.315)
+rotation_degrees = Vector3(88.22243, 90.09879, 0)
+scale = Vector3(0.022, 5.8028, 0.022)
+cast_shadow = 0
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PrayerFlag17" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(0.261, 2.7913, -3.29245)
+rotation_degrees = Vector3(2, 10, -5)
+scale = Vector3(0.24, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric4")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag18" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(0.986, 2.8726, -3.2937)
+rotation_degrees = Vector3(5, 1, -2)
+scale = Vector3(0.289, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric0")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag19" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(1.711, 2.8657, -3.29495)
+rotation_degrees = Vector3(8, -8, 1)
+scale = Vector3(0.338, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag20" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(2.436, 2.8588, -3.2962)
+rotation_degrees = Vector3(2, -17, 4)
+scale = Vector3(0.24, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag21" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(3.161, 2.9401, -3.29745)
+rotation_degrees = Vector3(5, 10, 7)
+scale = Vector3(0.289, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric3")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag22" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(3.886, 2.9332, -3.2987)
+rotation_degrees = Vector3(8, 1, -5)
+scale = Vector3(0.338, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric4")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag23" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(4.611, 2.9263, -3.29995)
+rotation_degrees = Vector3(2, -8, -2)
+scale = Vector3(0.24, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric0")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag24" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(5.336, 3.0076, -3.3012)
+rotation_degrees = Vector3(5, -17, 1)
+scale = Vector3(0.289, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlagCord4" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(8.35, 3.36, -3.36)
+rotation_degrees = Vector3(84.62395, 90.89868, 0)
+scale = Vector3(0.022, 5.12316, 0.022)
+cast_shadow = 0
+material_override = SubResource("DeckBeams")
+mesh = SubResource("Cylinder6Top100")
+
+[node name="PrayerFlag25" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(6.0295, 3.0436, -3.3056)
+rotation_degrees = Vector3(2, 10, -5)
+scale = Vector3(0.24, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag26" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(6.667, 3.0742, -3.3156)
+rotation_degrees = Vector3(5, 1, -2)
+scale = Vector3(0.289, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag27" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(7.3045, 3.1048, -3.3256)
+rotation_degrees = Vector3(8, -8, 1)
+scale = Vector3(0.338, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric3")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag28" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(7.942, 3.2236, -3.3356)
+rotation_degrees = Vector3(2, -17, 4)
+scale = Vector3(0.24, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric4")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag29" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(8.5795, 3.2542, -3.3456)
+rotation_degrees = Vector3(5, 10, 7)
+scale = Vector3(0.289, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric0")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag30" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(9.217, 3.2848, -3.3556)
+rotation_degrees = Vector3(8, 1, -5)
+scale = Vector3(0.338, 0.32, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric1")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag31" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(9.8545, 3.4036, -3.3656)
+rotation_degrees = Vector3(2, -8, -2)
+scale = Vector3(0.24, 0.2, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric2")
+mesh = SubResource("UnitBox")
+
+[node name="PrayerFlag32" type="MeshInstance3D" parent="PrayerFlags"]
+position = Vector3(10.492, 3.4342, -3.3756)
+rotation_degrees = Vector3(5, -17, 1)
+scale = Vector3(0.289, 0.26, 0.015)
+cast_shadow = 0
+material_override = SubResource("FlagFabric3")
+mesh = SubResource("UnitBox")

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://characters/tamang_miss/visuals/tamang_miss.glb" id="1_model"]
+[ext_resource type="Script" path="res://characters/tamang_miss/visuals/tamang_model.gd" id="2_model_script"]
+[ext_resource type="AnimationLibrary" path="res://presentation/animations/fighter_animations.tres" id="3_common"]
+[ext_resource type="AnimationLibrary" path="res://characters/tamang_miss/visuals/critique_shout.tres" id="4_voice"]
+
+[ext_resource type="PackedScene" path="res://characters/tamang_miss/visuals/pleated_wrap.glb" id="5_wrap"]
+
+[node name="TamangMiss" instance=ExtResource("1_model")]
+script = ExtResource("2_model_script")
+
+[node name="Sari" parent="Pelvis" instance=ExtResource("5_wrap")]
+
+[node name="ShoutOrigin" type="Marker3D" parent="Pelvis/Torso/Head"]
+position = Vector3(0, 0.081, 0.138)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries/ = ExtResource("3_common")
+libraries/tamang = ExtResource("4_voice")

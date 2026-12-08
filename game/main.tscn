@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://4wm813mq5yfh"]
+
+[ext_resource type="Script" uid="uid://wkb3i02wmdts" path="res://main.gd" id="1"]
+[ext_resource type="Script" uid="uid://btwroatjctfup" path="res://presentation/arena_view_3d.gd" id="2"]
+[ext_resource type="Script" uid="uid://l36lak2d2iuw" path="res://presentation/fighter_view_3d.gd" id="3"]
+[ext_resource type="Script" uid="uid://c7iadmo0woh6d" path="res://ui/match_hud.gd" id="4"]
+[ext_resource type="Script" uid="uid://dfk8i45jy53fs" path="res://ui/selection_screen.gd" id="5"]
+[ext_resource type="Script" uid="uid://nu3a2fejel3r" path="res://ui/match_overlay.gd" id="6"]
+[ext_resource type="Script" uid="uid://cpt6gebckdek8" path="res://presentation/combat_audio.gd" id="7"]
+[ext_resource type="Script" uid="uid://cn7o82yuyhn58" path="res://presentation/fight_camera_3d.gd" id="8"]
+[ext_resource type="PackedScene" path="res://presentation/sky_throw_impact.tscn" id="9"]
+
+[node name="Showdown" type="Control" unique_id=553386937]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Arena" type="Node3D" parent="." unique_id=151197602]
+script = ExtResource("2")
+
+[node name="Fighters" type="Node3D" parent="." unique_id=763101384]
+
+[node name="PlayerOne" type="Node3D" parent="Fighters" unique_id=996906754]
+script = ExtResource("3")
+
+[node name="PlayerTwo" type="Node3D" parent="Fighters" unique_id=1144452954]
+script = ExtResource("3")
+
+[node name="SkyThrowImpact" parent="Fighters" instance=ExtResource("9")]
+
+[node name="Camera" type="Camera3D" parent="." unique_id=8068373]
+current = true
+script = ExtResource("8")
+
+[node name="Hud" type="Control" parent="." unique_id=2125626387]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4")
+
+[node name="Selection" type="Control" parent="." unique_id=42184125]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5")
+
+[node name="Overlay" type="Control" parent="." unique_id=2111909541]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6")
+
+[node name="CombatAudio" type="Node" parent="." unique_id=862914913]
+script = ExtResource("7")

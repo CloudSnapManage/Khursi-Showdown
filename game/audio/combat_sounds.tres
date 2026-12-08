@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SoundBank" load_steps=33 format=3]
+
+[ext_resource type="Script" path="res://data/sound_bank.gd" id="1_bank"]
+[ext_resource type="Script" path="res://data/audio_cue.gd" id="2_audio"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/intro.wav" id="intro"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/round_start.wav" id="round_start"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/round_end.wav" id="round_end"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/punch.wav" id="punch"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/kick.wav" id="kick"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/grab.wav" id="grab"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/super.wav" id="super"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/jump.wav" id="jump"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/hit_soft.wav" id="hit_soft"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/hit_hard.wav" id="hit_hard"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/hurt.wav" id="hurt"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/block.wav" id="block"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/parry.wav" id="parry"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/ko.wav" id="ko"]
+[ext_resource type="AudioStreamWAV" path="res://audio/sfx/win.wav" id="win"]
+
+[sub_resource type="Resource" id="AudioCue_intro"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("intro")])
+volume_db = -11.0
+pitch_min = 1.0
+pitch_max = 1.0
+
+[sub_resource type="Resource" id="AudioCue_round_start"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("round_start")])
+volume_db = -10.0
+pitch_min = 1.0
+pitch_max = 1.0
+
+[sub_resource type="Resource" id="AudioCue_round_end"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("round_end")])
+volume_db = -12.0
+pitch_min = 1.0
+pitch_max = 1.0
+
+[sub_resource type="Resource" id="AudioCue_punch"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("punch")])
+volume_db = -13.0
+pitch_min = 0.94
+pitch_max = 1.06
+
+[sub_resource type="Resource" id="AudioCue_kick"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("kick")])
+volume_db = -13.0
+pitch_min = 0.93
+pitch_max = 1.06
+
+[sub_resource type="Resource" id="AudioCue_grab"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("grab")])
+volume_db = -13.0
+pitch_min = 0.97
+pitch_max = 1.05
+
+[sub_resource type="Resource" id="AudioCue_super"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("super")])
+volume_db = -10.0
+pitch_min = 0.98
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_jump"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("jump")])
+volume_db = -17.0
+pitch_min = 0.96
+pitch_max = 1.03
+
+[sub_resource type="Resource" id="AudioCue_hit"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("hit_soft"), ExtResource("hit_hard")])
+volume_db = -10.0
+pitch_min = 0.93
+pitch_max = 1.07
+
+[sub_resource type="Resource" id="AudioCue_sky_throw_impact"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("hit_hard")])
+volume_db = -8.0
+pitch_min = 0.73
+pitch_max = 0.82
+
+[sub_resource type="Resource" id="AudioCue_hurt"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("hurt")])
+volume_db = -17.0
+pitch_min = 0.94
+pitch_max = 1.06
+
+[sub_resource type="Resource" id="AudioCue_block"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("block")])
+volume_db = -12.0
+pitch_min = 0.93
+pitch_max = 1.07
+
+[sub_resource type="Resource" id="AudioCue_parry"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("parry")])
+volume_db = -10.0
+pitch_min = 0.98
+pitch_max = 1.04
+
+[sub_resource type="Resource" id="AudioCue_ko"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("ko")])
+volume_db = -10.0
+pitch_min = 1.0
+pitch_max = 1.0
+
+[sub_resource type="Resource" id="AudioCue_win"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("win")])
+volume_db = -12.0
+pitch_min = 1.0
+pitch_max = 1.0
+
+[resource]
+script = ExtResource("1_bank")
+cues = Dictionary[StringName, ExtResource("2_audio")]({
+&"intro": SubResource("AudioCue_intro"),
+&"round_start": SubResource("AudioCue_round_start"),
+&"round_end": SubResource("AudioCue_round_end"),
+&"punch": SubResource("AudioCue_punch"),
+&"kick": SubResource("AudioCue_kick"),
+&"grab": SubResource("AudioCue_grab"),
+&"super": SubResource("AudioCue_super"),
+&"sky_throw_grab": SubResource("AudioCue_grab"),
+&"sky_throw_launch": SubResource("AudioCue_super"),
+&"sky_throw_whiff": SubResource("AudioCue_punch"),
+&"sky_throw_impact": SubResource("AudioCue_sky_throw_impact"),
+&"jump": SubResource("AudioCue_jump"),
+&"hit": SubResource("AudioCue_hit"),
+&"hurt": SubResource("AudioCue_hurt"),
+&"block": SubResource("AudioCue_block"),
+&"parry": SubResource("AudioCue_parry"),
+&"ko": SubResource("AudioCue_ko"),
+&"win": SubResource("AudioCue_win")
+})

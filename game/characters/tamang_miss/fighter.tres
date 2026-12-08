@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="FighterDefinition" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://data/fighter_definition.gd" id="1_fighter"]
+[ext_resource type="Script" path="res://data/move_definition.gd" id="2_move"]
+[ext_resource type="PackedScene" path="res://characters/tamang_miss/model.tscn" id="3_model"]
+[ext_resource type="Texture2D" path="res://characters/tamang_miss/visuals/portrait.png" id="4_portrait"]
+[ext_resource type="Resource" path="res://characters/tamang_miss/moves/super.tres" id="5_super"]
+[ext_resource type="Script" path="res://data/audio_cue.gd" id="6_cue"]
+[ext_resource type="AudioStream" path="res://characters/tamang_miss/audio/critique_release.wav" id="7_voice"]
+
+[sub_resource type="Resource" id="ReleaseCue"]
+script = ExtResource("6_cue")
+clips = Array[AudioStream]([ExtResource("7_voice")])
+volume_db = -3.0
+
+[resource]
+script = ExtResource("1_fighter")
+id = &"tamang_miss"
+display_name = "Tamang Miss"
+team = "Independent Press"
+style = "Field reporter"
+description = "Tamang Miss has a microphone and one follow-up question. Her Fact Check sends a shout across the stage, damaging opponents and pushing them back."
+sort_order = 9
+primary_color = Color(0.212, 0.365, 0.698, 1)
+accent_color = Color(0.918, 0.725, 0.345, 1)
+walk_speed = 246.0
+jump_speed = 810.0
+body_width = 48.0
+body_height = 147.0
+weight = 0.94
+special_on_w = true
+portrait = ExtResource("4_portrait")
+model_scene = ExtResource("3_model")
+super_animation = &"critique_shout"
+moves = Dictionary[StringName, ExtResource("2_move")]({
+&"super": ExtResource("5_super")
+})
+sounds = Dictionary[StringName, ExtResource("6_cue")]({
+&"critique_release": SubResource("ReleaseCue")
+})
