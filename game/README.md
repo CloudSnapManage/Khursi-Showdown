@@ -5,13 +5,13 @@ Open [project.godot](project.godot) in Godot 4.7 and press **F5**. The project c
 From the repository root, the installed Godot Mono executable can also import and launch the project.
 
 ```sh
-godot-mono --headless --editor --import --path godot-3d-animation-library
-godot-mono --path godot-3d-animation-library
+godot-mono --headless --editor --import --path game
+godot-mono --path game
 ```
 
 ## Play
 
-The fight follows the [2D Godot game](../godot/README.md). Pick **VS CPU** or **Local 2P**, choose two fighters and an arena, then press **FIGHT!**. The first fighter to win two rounds takes the match. Each round has a 60-second clock.
+The fight follows the [2D Godot game](../legacy/godot-2d/README.md). Pick **VS CPU** or **Local 2P**, choose two fighters and an arena, then press **FIGHT!**. The first fighter to win two rounds takes the match. Each round has a 60-second clock.
 
 | Action | Player 1 | Player 2 |
 | --- | --- | --- |

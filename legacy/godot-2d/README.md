@@ -1,12 +1,12 @@
 # Sansad Showdown Nepal in Godot
 
-Open [project.godot](project.godot) in **Godot 4.5 or newer** and press **F5**. This checkout also has a separate browser game at [the repository root](../index.html).
+Open [project.godot](project.godot) in **Godot 4.5 or newer** and press **F5**. This checkout also has a separate browser game at [the original browser game](../web/index.html).
 
 From the repository root, use these commands to import the assets and launch the native game.
 
 ```sh
-godot --headless --editor --import --path godot
-godot --path godot
+godot --headless --editor --import --path legacy/godot-2d
+godot --path legacy/godot-2d
 ```
 
 ## Play
