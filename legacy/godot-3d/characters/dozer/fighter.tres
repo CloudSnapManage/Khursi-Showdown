@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="FighterDefinition" format=3 uid="uid://v7qnfbc1atb8"]
+
+[ext_resource type="Script" uid="uid://bo3tac6tg4kj0" path="res://data/fighter_definition.gd" id="1_fighter"]
+[ext_resource type="Script" uid="uid://c7c030tbl681g" path="res://data/audio_cue.gd" id="2_audio"]
+[ext_resource type="Script" uid="uid://ncd43htqlmkm" path="res://data/move_definition.gd" id="3_move"]
+[ext_resource type="Texture2D" uid="uid://djvfa67mc6n70" path="res://characters/dozer/visuals/portrait.png" id="4_portrait"]
+[ext_resource type="PackedScene" path="res://characters/dozer/model.tscn" id="5_model"]
+[ext_resource type="Resource" path="res://characters/dozer/moves/kick.tres" id="character_move"]
+[ext_resource type="Resource" path="res://characters/dozer/moves/super.tres" id="character_super"]
+[ext_resource type="AudioStream" uid="uid://cpfxp2ort2h80" path="res://characters/dozer/audio/hurt.wav" id="hurt"]
+[ext_resource type="AudioStream" uid="uid://qng2q8ua0qxg" path="res://characters/dozer/audio/intro.wav" id="intro"]
+[ext_resource type="AudioStream" uid="uid://bcr5q18yvbava" path="res://characters/dozer/audio/super.wav" id="super"]
+[ext_resource type="AudioStream" uid="uid://dq5qe4an2u5q" path="res://characters/dozer/audio/win.wav" id="win"]
+
+[sub_resource type="Resource" id="AudioCue_intro"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("intro")])
+volume_db = -12.0
+pitch_min = 0.98
+pitch_max = 1.03
+
+[sub_resource type="Resource" id="AudioCue_super"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("super")])
+volume_db = -9.0
+pitch_min = 0.99
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_win"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("win")])
+volume_db = -12.0
+pitch_min = 0.98
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_hurt"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("hurt")])
+volume_db = -17.0
+pitch_min = 0.95
+pitch_max = 1.06
+
+[resource]
+script = ExtResource("1_fighter")
+id = &"dozer"
+display_name = "Dozer Dai"
+team = "Team Bulldozer"
+style = "Advancing bruiser"
+description = "A mayor who runs the city like a startup. He comes to the floor with a hard hat and a development plan."
+sort_order = 7
+primary_color = Color(0.917647, 0.701961, 0.031373, 1)
+accent_color = Color(1, 0.878431, 0.4, 1)
+jump_speed = 780.0
+body_width = 57.0
+body_height = 144.0
+power_scale = 1.004
+weight = 1.04
+moves = Dictionary[StringName, ExtResource("3_move")]({
+&"kick": ExtResource("character_move"),
+&"super": ExtResource("character_super")
+})
+portrait = ExtResource("4_portrait")
+model_scene = ExtResource("5_model")
+super_animation = &"bulldozer_development"
+sounds = Dictionary[StringName, ExtResource("2_audio")]({
+&"hurt": SubResource("AudioCue_hurt"),
+&"intro": SubResource("AudioCue_intro"),
+&"super": SubResource("AudioCue_super"),
+&"win": SubResource("AudioCue_win")
+})

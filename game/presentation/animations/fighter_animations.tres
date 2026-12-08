@@ -1,0 +1,155 @@
+[gd_resource type="AnimationLibrary" format=3 uid="uid://cgcmaudeq7iif"]
+
+[ext_resource type="Animation" uid="uid://citudj5tdb64i" path="res://presentation/animations/air_kick.tres" id="air_kick"]
+[ext_resource type="Animation" uid="uid://b037vuyyb6owb" path="res://presentation/animations/air_punch.tres" id="air_punch"]
+[ext_resource type="Animation" path="res://presentation/animations/airborne_thrown.tres" id="airborne_thrown"]
+[ext_resource type="Animation" uid="uid://dcboip2x63hfu" path="res://presentation/animations/alliance_flip.tres" id="alliance_flip"]
+[ext_resource type="Animation" uid="uid://dfgh6s60fx5qk" path="res://presentation/animations/block.tres" id="block"]
+[ext_resource type="Animation" uid="uid://cpd5l0oa3d6w8" path="res://presentation/animations/breaking_news_barrage.tres" id="breaking_news_barrage"]
+[ext_resource type="Animation" uid="uid://dnh70d7ibnefw" path="res://presentation/animations/bulldozer_development.tres" id="bulldozer_development"]
+[ext_resource type="Animation" path="res://presentation/animations/carried.tres" id="carried"]
+[ext_resource type="Animation" uid="uid://drx5tfdmg42br" path="res://presentation/animations/coalition_collapse.tres" id="coalition_collapse"]
+[ext_resource type="Animation" uid="uid://ct6fid3huydig" path="res://presentation/animations/crouch_punch.tres" id="crouch_punch"]
+[ext_resource type="Animation" uid="uid://c0gd5mti3rni0" path="res://presentation/animations/gen_z_satyagraha.tres" id="gen_z_satyagraha"]
+[ext_resource type="Animation" uid="uid://dg8kcqxry4fhj" path="res://presentation/animations/grab.tres" id="grab"]
+[ext_resource type="Animation" uid="uid://my684ododkm2" path="res://presentation/animations/kick.tres" id="kick"]
+[ext_resource type="Animation" path="res://presentation/animations/knockdown.tres" id="knockdown"]
+[ext_resource type="Animation" uid="uid://cxuwc7aju63a5" path="res://presentation/animations/launcher.tres" id="launcher"]
+[ext_resource type="Animation" uid="uid://dr4e0okfprchl" path="res://presentation/animations/parry.tres" id="parry"]
+[ext_resource type="Animation" uid="uid://crpasifatbyd2" path="res://presentation/animations/peoples_war_rush.tres" id="peoples_war_rush"]
+[ext_resource type="Animation" path="res://presentation/animations/reset.tres" id="RESET"]
+[ext_resource type="Animation" uid="uid://we3yjssv4fsd" path="res://presentation/animations/royal_decree.tres" id="royal_decree"]
+[ext_resource type="Animation" path="res://presentation/animations/sky_throw_ko.tres" id="sky_throw_ko"]
+[ext_resource type="Animation" uid="uid://uppmcjh6do8c" path="res://presentation/animations/super.tres" id="super"]
+[ext_resource type="Animation" uid="uid://pk8ppo1wbrvk" path="res://presentation/animations/sweep.tres" id="sweep"]
+[ext_resource type="Animation" uid="uid://cg2o55gtqexuk" path="res://presentation/animations/terai_thunder.tres" id="terai_thunder"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/A_TPose.tres" id="pack_A_TPose"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Crouch_Fwd_Loop.tres" id="pack_Crouch_Fwd_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Crouch_Idle_Loop.tres" id="pack_Crouch_Idle_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Dance_Loop.tres" id="pack_Dance_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Death01.tres" id="pack_Death01"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Driving_Loop.tres" id="pack_Driving_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Fixing_Kneeling.tres" id="pack_Fixing_Kneeling"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Hit_Chest.tres" id="pack_Hit_Chest"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Hit_Head.tres" id="pack_Hit_Head"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Idle_Loop.tres" id="pack_Idle_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Idle_Talking_Loop.tres" id="pack_Idle_Talking_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Idle_Torch_Loop.tres" id="pack_Idle_Torch_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Interact.tres" id="pack_Interact"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Jog_Fwd_Loop.tres" id="pack_Jog_Fwd_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Jump_Land.tres" id="pack_Jump_Land"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Jump_Loop.tres" id="pack_Jump_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Jump_Start.tres" id="pack_Jump_Start"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/PickUp_Table.tres" id="pack_PickUp_Table"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Pistol_Aim_Down.tres" id="pack_Pistol_Aim_Down"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Pistol_Aim_Neutral.tres" id="pack_Pistol_Aim_Neutral"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Pistol_Aim_Up.tres" id="pack_Pistol_Aim_Up"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Pistol_Idle_Loop.tres" id="pack_Pistol_Idle_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Pistol_Reload.tres" id="pack_Pistol_Reload"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Pistol_Shoot.tres" id="pack_Pistol_Shoot"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Punch_Cross.tres" id="pack_Punch_Cross"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Punch_Enter.tres" id="pack_Punch_Enter"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Punch_Jab.tres" id="pack_Punch_Jab"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Push_Loop.tres" id="pack_Push_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Roll.tres" id="pack_Roll"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Roll_RM.tres" id="pack_Roll_RM"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sitting_Enter.tres" id="pack_Sitting_Enter"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sitting_Exit.tres" id="pack_Sitting_Exit"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sitting_Idle_Loop.tres" id="pack_Sitting_Idle_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sitting_Talking_Loop.tres" id="pack_Sitting_Talking_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Spell_Simple_Enter.tres" id="pack_Spell_Simple_Enter"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Spell_Simple_Exit.tres" id="pack_Spell_Simple_Exit"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Spell_Simple_Idle_Loop.tres" id="pack_Spell_Simple_Idle_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Spell_Simple_Shoot.tres" id="pack_Spell_Simple_Shoot"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sprint_Loop.tres" id="pack_Sprint_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Swim_Fwd_Loop.tres" id="pack_Swim_Fwd_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Swim_Idle_Loop.tres" id="pack_Swim_Idle_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sword_Attack.tres" id="pack_Sword_Attack"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sword_Attack_RM.tres" id="pack_Sword_Attack_RM"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Sword_Idle.tres" id="pack_Sword_Idle"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Walk_Formal_Loop.tres" id="pack_Walk_Formal_Loop"]
+[ext_resource type="Animation" path="res://presentation/animations/quaternius_standard/Walk_Loop.tres" id="pack_Walk_Loop"]
+
+[resource]
+resource_name = "Fighter Animations"
+_data = {
+&"RESET": ExtResource("RESET"),
+&"air_kick": ExtResource("air_kick"),
+&"air_punch": ExtResource("air_punch"),
+&"airborne_thrown": ExtResource("airborne_thrown"),
+&"alliance_flip": ExtResource("alliance_flip"),
+&"block": ExtResource("block"),
+&"breaking_news_barrage": ExtResource("breaking_news_barrage"),
+&"bulldozer_development": ExtResource("bulldozer_development"),
+&"carried": ExtResource("carried"),
+&"coalition_collapse": ExtResource("coalition_collapse"),
+&"crouch": ExtResource("pack_Crouch_Idle_Loop"),
+&"crouch_punch": ExtResource("crouch_punch"),
+&"forward_punch": ExtResource("pack_Punch_Cross"),
+&"gen_z_satyagraha": ExtResource("gen_z_satyagraha"),
+&"grab": ExtResource("grab"),
+&"hurt": ExtResource("pack_Hit_Chest"),
+&"idle": ExtResource("pack_Idle_Loop"),
+&"intro": ExtResource("pack_Punch_Enter"),
+&"jump": ExtResource("pack_Jump_Loop"),
+&"kick": ExtResource("kick"),
+&"knockdown": ExtResource("knockdown"),
+&"ko": ExtResource("pack_Death01"),
+&"launcher": ExtResource("launcher"),
+&"parry": ExtResource("parry"),
+&"peoples_war_rush": ExtResource("peoples_war_rush"),
+&"punch": ExtResource("pack_Punch_Jab"),
+&"royal_decree": ExtResource("royal_decree"),
+&"sky_throw_ko": ExtResource("sky_throw_ko"),
+&"super": ExtResource("super"),
+&"sweep": ExtResource("sweep"),
+&"terai_thunder": ExtResource("terai_thunder"),
+&"walk": ExtResource("pack_Walk_Loop"),
+&"win": ExtResource("pack_Dance_Loop"),
+&"library_A_TPose": ExtResource("pack_A_TPose"),
+&"library_Crouch_Fwd_Loop": ExtResource("pack_Crouch_Fwd_Loop"),
+&"library_Crouch_Idle_Loop": ExtResource("pack_Crouch_Idle_Loop"),
+&"library_Dance_Loop": ExtResource("pack_Dance_Loop"),
+&"library_Death01": ExtResource("pack_Death01"),
+&"library_Driving_Loop": ExtResource("pack_Driving_Loop"),
+&"library_Fixing_Kneeling": ExtResource("pack_Fixing_Kneeling"),
+&"library_Hit_Chest": ExtResource("pack_Hit_Chest"),
+&"library_Hit_Head": ExtResource("pack_Hit_Head"),
+&"library_Idle_Loop": ExtResource("pack_Idle_Loop"),
+&"library_Idle_Talking_Loop": ExtResource("pack_Idle_Talking_Loop"),
+&"library_Idle_Torch_Loop": ExtResource("pack_Idle_Torch_Loop"),
+&"library_Interact": ExtResource("pack_Interact"),
+&"library_Jog_Fwd_Loop": ExtResource("pack_Jog_Fwd_Loop"),
+&"library_Jump_Land": ExtResource("pack_Jump_Land"),
+&"library_Jump_Loop": ExtResource("pack_Jump_Loop"),
+&"library_Jump_Start": ExtResource("pack_Jump_Start"),
+&"library_PickUp_Table": ExtResource("pack_PickUp_Table"),
+&"library_Pistol_Aim_Down": ExtResource("pack_Pistol_Aim_Down"),
+&"library_Pistol_Aim_Neutral": ExtResource("pack_Pistol_Aim_Neutral"),
+&"library_Pistol_Aim_Up": ExtResource("pack_Pistol_Aim_Up"),
+&"library_Pistol_Idle_Loop": ExtResource("pack_Pistol_Idle_Loop"),
+&"library_Pistol_Reload": ExtResource("pack_Pistol_Reload"),
+&"library_Pistol_Shoot": ExtResource("pack_Pistol_Shoot"),
+&"library_Punch_Cross": ExtResource("pack_Punch_Cross"),
+&"library_Punch_Enter": ExtResource("pack_Punch_Enter"),
+&"library_Punch_Jab": ExtResource("pack_Punch_Jab"),
+&"library_Push_Loop": ExtResource("pack_Push_Loop"),
+&"library_Roll": ExtResource("pack_Roll"),
+&"library_Roll_RM": ExtResource("pack_Roll_RM"),
+&"library_Sitting_Enter": ExtResource("pack_Sitting_Enter"),
+&"library_Sitting_Exit": ExtResource("pack_Sitting_Exit"),
+&"library_Sitting_Idle_Loop": ExtResource("pack_Sitting_Idle_Loop"),
+&"library_Sitting_Talking_Loop": ExtResource("pack_Sitting_Talking_Loop"),
+&"library_Spell_Simple_Enter": ExtResource("pack_Spell_Simple_Enter"),
+&"library_Spell_Simple_Exit": ExtResource("pack_Spell_Simple_Exit"),
+&"library_Spell_Simple_Idle_Loop": ExtResource("pack_Spell_Simple_Idle_Loop"),
+&"library_Spell_Simple_Shoot": ExtResource("pack_Spell_Simple_Shoot"),
+&"library_Sprint_Loop": ExtResource("pack_Sprint_Loop"),
+&"library_Swim_Fwd_Loop": ExtResource("pack_Swim_Fwd_Loop"),
+&"library_Swim_Idle_Loop": ExtResource("pack_Swim_Idle_Loop"),
+&"library_Sword_Attack": ExtResource("pack_Sword_Attack"),
+&"library_Sword_Attack_RM": ExtResource("pack_Sword_Attack_RM"),
+&"library_Sword_Idle": ExtResource("pack_Sword_Idle"),
+&"library_Walk_Formal_Loop": ExtResource("pack_Walk_Formal_Loop"),
+&"library_Walk_Loop": ExtResource("pack_Walk_Loop")
+}

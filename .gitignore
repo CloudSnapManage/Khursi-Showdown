@@ -1,0 +1,10 @@
+/builds/
+.godot/
+__pycache__/
+.DS_Store
+.gradle/
+*.keystore
+*.jks
+*.p12
+*.pfx
+export_credentials.cfg
