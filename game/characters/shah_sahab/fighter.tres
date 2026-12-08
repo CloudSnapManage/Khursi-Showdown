@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="FighterDefinition" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://data/fighter_definition.gd" id="1_fighter"]
+[ext_resource type="Script" path="res://data/move_definition.gd" id="2_move"]
+[ext_resource type="Texture2D" path="res://characters/shah_sahab/visuals/portrait.png" id="3_portrait"]
+[ext_resource type="PackedScene" path="res://characters/shah_sahab/model.tscn" id="4_model"]
+[ext_resource type="Resource" path="res://characters/shah_sahab/moves/super.tres" id="5_super"]
+
+[resource]
+script = ExtResource("1_fighter")
+id = &"shah_sahab"
+display_name = "Shah Sahab"
+team = "Kathmandu"
+style = "Close-range grappler"
+description = "A close-range fighter who hoists opponents overhead and sends them flying with Sky Throw."
+sort_order = 8
+primary_color = Color(0.22, 0.25, 0.29, 1)
+accent_color = Color(0.98, 0.7, 0.35, 1)
+walk_speed = 216.0
+jump_speed = 790.0
+body_width = 55.0
+body_height = 151.0
+weight = 1.04
+portrait = ExtResource("3_portrait")
+model_scene = ExtResource("4_model")
+super_animation = &"sky_throw_lift"
+moves = Dictionary[StringName, ExtResource("2_move")]({
+&"super": ExtResource("5_super")
+})

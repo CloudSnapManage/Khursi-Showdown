@@ -1,0 +1,90 @@
+name: Verify and publish release
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published GitHub Release tag containing the Web ZIP
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  desktop:
+    name: Launch on ${{ matrix.platform }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: windows
+            runner: windows-2025
+          - platform: macos
+            runner: macos-15
+    steps:
+      - name: Fetch the downloadable package
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          PLATFORM: ${{ matrix.platform }}
+        run: gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "khursi-showdown-$PLATFORM.zip"
+      - name: Launch Windows executable
+        if: runner.os == 'Windows'
+        shell: python
+        run: |
+          from pathlib import Path
+          import subprocess, zipfile
+          with zipfile.ZipFile("khursi-showdown-windows.zip") as package:
+              package.extractall("desktop")
+          log = Path("smoke.log").resolve()
+          subprocess.run([str(Path("desktop/KhursiShowdown.exe").resolve()), "--headless",
+                          "--quit-after", "90", "--log-file", str(log)], check=True, timeout=90)
+          output = log.read_text(encoding="utf-8", errors="replace")
+          print(output)
+          if any(line.startswith(("SCRIPT ERROR:", "ERROR:")) for line in output.splitlines()):
+              raise SystemExit("Windows game startup reported errors")
+      - name: Verify and launch macOS app
+        if: runner.os == 'macOS'
+        run: |
+          ditto -x -k khursi-showdown-macos.zip desktop
+          app=$(find desktop -maxdepth 2 -type d -name '*.app' -print -quit)
+          codesign --verify --deep --strict "$app"
+          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Contents/Info.plist")
+          "$app/Contents/MacOS/$executable" --headless --quit-after 90 --log-file "$RUNNER_TEMP/khursi-mac.log"
+          if grep -E '^(SCRIPT ERROR:|ERROR:)' "$RUNNER_TEMP/khursi-mac.log"; then exit 1; fi
+  deploy:
+    runs-on: ubuntu-24.04
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - name: Unpack the published Web build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern khursi-showdown-web.zip --dir "$RUNNER_TEMP"
+          mkdir -p public
+          python3 -m zipfile -e "$RUNNER_TEMP/khursi-showdown-web.zip" public
+          test -s public/index.html
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: public
+      - name: Deploy to GitHub Pages
+        id: pages
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

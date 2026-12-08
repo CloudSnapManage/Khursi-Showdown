@@ -1,0 +1,73 @@
+[gd_resource type="Resource" script_class="FighterDefinition" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://data/fighter_definition.gd" id="1_fighter"]
+[ext_resource type="Script" path="res://data/audio_cue.gd" id="2_audio"]
+[ext_resource type="Script" path="res://data/move_definition.gd" id="3_move"]
+[ext_resource type="Texture2D" path="res://characters/anchor/visuals/portrait.png" id="4_portrait"]
+[ext_resource type="PackedScene" path="res://characters/anchor/model.tscn" id="5_model"]
+[ext_resource type="Resource" path="res://characters/anchor/moves/punch.tres" id="character_move"]
+[ext_resource type="Resource" path="res://characters/anchor/moves/super.tres" id="character_super"]
+[ext_resource type="AudioStreamWAV" path="res://characters/anchor/audio/intro.wav" id="intro"]
+[ext_resource type="AudioStreamWAV" path="res://characters/anchor/audio/super.wav" id="super"]
+[ext_resource type="AudioStreamWAV" path="res://characters/anchor/audio/win.wav" id="win"]
+[ext_resource type="AudioStreamWAV" path="res://characters/anchor/audio/hurt.wav" id="hurt"]
+
+[sub_resource type="Resource" id="AudioCue_intro"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("intro")])
+volume_db = -12.0
+pitch_min = 0.98
+pitch_max = 1.03
+
+[sub_resource type="Resource" id="AudioCue_super"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("super")])
+volume_db = -9.0
+pitch_min = 0.99
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_win"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("win")])
+volume_db = -12.0
+pitch_min = 0.98
+pitch_max = 1.02
+
+[sub_resource type="Resource" id="AudioCue_hurt"]
+script = ExtResource("2_audio")
+clips = Array[AudioStream]([ExtResource("hurt")])
+volume_db = -17.0
+pitch_min = 0.95
+pitch_max = 1.06
+
+[resource]
+script = ExtResource("1_fighter")
+id = &"anchor"
+display_name = "Anchor Aunty"
+team = "Team Broadcast"
+style = "Fast rushdown"
+description = "A prime-time anchor who swapped the desk for the ring. Talks fast, hits faster, never runs out of panels."
+sort_order = 3
+primary_color = Color(0.231373, 0.509804, 0.964706, 1)
+accent_color = Color(1.000000, 0.823529, 0.247059, 1)
+max_health = 1000.0
+walk_speed = 266.0
+jump_speed = 830.0
+body_width = 47.0
+body_height = 139.0
+power_scale = 0.980
+reach_scale = 1.02
+weight = 0.86
+portrait = ExtResource("4_portrait")
+model_scene = ExtResource("5_model")
+super_animation = &"breaking_news_barrage"
+moves = Dictionary[StringName, ExtResource("3_move")]({
+&"punch": ExtResource("character_move"),
+&"super": ExtResource("character_super")
+})
+sounds = Dictionary[StringName, ExtResource("2_audio")]({
+&"intro": SubResource("AudioCue_intro"),
+&"super": SubResource("AudioCue_super"),
+&"win": SubResource("AudioCue_win"),
+&"hurt": SubResource("AudioCue_hurt")
+})

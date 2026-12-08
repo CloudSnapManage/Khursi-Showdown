@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://4o72572ljxi4"
+path="res://.godot/imported/BoatSail.obj-042c51467cd5c30ee9c384828b368ea6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/BoatSail.obj-042c51467cd5c30ee9c384828b368ea6.mesh"]
+
+source_file="res://arenas/pokhara/geometry/BoatSail.obj"
+dest_files=["res://.godot/imported/BoatSail.obj-042c51467cd5c30ee9c384828b368ea6.mesh", "res://.godot/imported/BoatSail.obj-042c51467cd5c30ee9c384828b368ea6.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

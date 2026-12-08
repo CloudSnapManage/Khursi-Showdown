@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/arena_definition.gd" id="1_arena"]
+[ext_resource type="PackedScene" path="res://arenas/pokhara/pokhara.tscn" id="2_scene"]
+
+[resource]
+script = ExtResource("1_arena")
+id = &"pokhara"
+display_name = "Pokhara Lakeside"
+description = "A timber terrace on Phewa Lake with the Annapurna range above the water."
+sort_order = 2
+arena_scene = ExtResource("2_scene")
+floor_height = 0.0

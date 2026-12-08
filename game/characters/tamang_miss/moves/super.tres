@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="SoundWaveMove" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/sound_wave_move.gd" id="1_wave"]
+
+[resource]
+script = ExtResource("1_wave")
+id = &"super"
+display_name = "Fact Check"
+animation = &"critique_shout"
+sound = &"critique_windup"
+release_cue = &"critique_release"
+startup_frames = 15
+active_frames = 27
+recovery_frames = 18
+damage = 155.0
+reach = 425.0
+hit_bottom = 62.0
+hit_top = 167.0
+hitstun_frames = 32
+blockstun_frames = 15
+knockback = 565.0
+launch_speed = 185.0
+cooldown_frames = 300
+meter_gain = 0.0
+chip_scale = 0.8

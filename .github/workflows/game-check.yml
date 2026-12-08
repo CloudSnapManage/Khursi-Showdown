@@ -1,0 +1,43 @@
+name: Game checks
+on:
+  pull_request:
+    branches: [testing, main]
+  push:
+    branches: [testing, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Godot smoke test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check production promotion source
+        if: github.event_name == 'pull_request' && github.base_ref == 'main'
+        env:
+          SOURCE_BRANCH: ${{ github.head_ref }}
+          SOURCE_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          if [[ "$SOURCE_BRANCH" != testing || "$SOURCE_REPOSITORY" != "$GITHUB_REPOSITORY" ]]; then
+            echo "::error::Open production releases from this repository's testing branch."
+            exit 1
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install the Godot 4.7.2 standard editor
+        env:
+          ZIP_SHA256: cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4
+        run: |
+          url=https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          curl --fail --location --retry 3 --silent --show-error "$url" -o "$RUNNER_TEMP/godot.zip"
+          echo "$ZIP_SHA256  $RUNNER_TEMP/godot.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP/khursi-engine"
+          echo "GODOT_BIN=$RUNNER_TEMP/khursi-engine/Godot_v4.7.2-stable_linux.x86_64" >> "$GITHUB_ENV"
+      - name: Import, load the roster and exercise combat
+        run: |
+          set -o pipefail
+          "$GODOT_BIN" --headless --path game --import 2>&1 | tee "$RUNNER_TEMP/khursi-import.log"
+          "$GODOT_BIN" --headless --path game --script "$GITHUB_WORKSPACE/tools/check_game.gd" 2>&1 | tee "$RUNNER_TEMP/khursi-smoke.log"
+          if grep -E '^(SCRIPT ERROR:|ERROR:)' "$RUNNER_TEMP"/khursi-{import,smoke}.log; then exit 1; fi

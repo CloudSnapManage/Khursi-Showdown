@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://4a83y1sc5c15"]
+
+[ext_resource type="Script" uid="uid://dnnqpio62vn1x" path="res://characters/shah_sahab/visuals/shah_model.gd" id="1_pose"]
+[ext_resource type="PackedScene" uid="uid://c8fl5ybm2360e" path="res://characters/shah_sahab/visuals/shah_sahab.glb" id="2_model"]
+[ext_resource type="AnimationLibrary" uid="uid://cgcmaudeq7iif" path="res://presentation/animations/fighter_animations.tres" id="3_moves"]
+[ext_resource type="AnimationLibrary" path="res://characters/shah_sahab/visuals/sky_throw_animations.tres" id="4_sky_throw"]
+
+[node name="ShahSahab" type="Node3D" unique_id=1841799215]
+script = ExtResource("1_pose")
+
+[node name="Model" parent="." unique_id=1868375567 instance=ExtResource("2_model")]
+
+[node name="Pelvis" type="Node3D" parent="." unique_id=1261615750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+
+[node name="Torso" type="Node3D" parent="Pelvis" unique_id=801038367]
+
+[node name="Head" type="Node3D" parent="Pelvis/Torso" unique_id=1197330221]
+
+[node name="UpperArmL" type="Node3D" parent="Pelvis/Torso" unique_id=1482266257]
+
+[node name="ForearmL" type="Node3D" parent="Pelvis/Torso/UpperArmL" unique_id=1866351185]
+
+[node name="UpperArmR" type="Node3D" parent="Pelvis/Torso" unique_id=627403971]
+
+[node name="ForearmR" type="Node3D" parent="Pelvis/Torso/UpperArmR" unique_id=1652092793]
+
+[node name="ThighL" type="Node3D" parent="Pelvis" unique_id=2050948433]
+
+[node name="ShinL" type="Node3D" parent="Pelvis/ThighL" unique_id=437764558]
+
+[node name="ThighR" type="Node3D" parent="Pelvis" unique_id=2102406404]
+
+[node name="ShinR" type="Node3D" parent="Pelvis/ThighR" unique_id=965128856]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=800380336]
+libraries/ = ExtResource("3_moves")
+libraries/shah = ExtResource("4_sky_throw")
+
