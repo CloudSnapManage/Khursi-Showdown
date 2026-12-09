@@ -2,7 +2,7 @@
 
 Khursi Showdown is a keyboard fighting game set in Nepal. Pick one of ten fighters and play against the CPU or a second player on the same keyboard. Satta Saab’s Coalition Collapse is a close-range super. Tamang Miss’s Fact Check sends a sound wave across the arena.
 
-[Play the browser release](https://cloudsnapmanage.github.io/Khursi-Showdown/) · [Download for Windows or macOS](https://github.com/CloudSnapManage/Khursi-Showdown/releases/latest)
+[Play the browser release](https://lfgsikk.itch.io/khursi-showdown) · [Download for Windows or macOS](https://github.com/CloudSnapManage/Khursi-Showdown/releases/latest)
 
 ## Run the game
 
